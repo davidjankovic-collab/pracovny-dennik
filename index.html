@@ -651,7 +651,7 @@ html[data-ds=neo] #bd{margin:0!important;background:none!important;padding:0!imp
 html[data-ds=neo] #dsw{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:10px 0 12px}
 html[data-ds=neo] #dsw button{height:60px;border-radius:18px;background:rgba(255,255,255,.05);border:0;color:var(--mu);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10.5px;font-weight:700;font-family:inherit;cursor:pointer;padding:0;position:relative}
 html[data-ds=neo] #dsw b{font-size:18px;color:var(--tx);font-weight:800}
-html[data-ds=neo] #dsw .w{box-shadow:inset 0 -3px 0 var(--g)}
+html[data-ds=neo] #dsw button[style]::before{content:"";position:absolute;left:9px;right:9px;bottom:5px;height:4px;border-radius:3px;background:var(--ub)}html[data-ds=neo] #dsw .on[style]::before{box-shadow:0 0 0 1.5px rgba(4,18,26,.55)}
 html[data-ds=neo] #dsw .a{box-shadow:inset 0 -3px 0 #a66bff}
 html[data-ds=neo] #dsw .h b{color:#ff6b6b}
 html[data-ds=neo] #dsw .td::after{content:"";position:absolute;top:6px;right:7px;width:5px;height:5px;border-radius:50%;background:var(--g)}
@@ -914,7 +914,7 @@ if(tt)tt.innerHTML=`<small>${f(tot)} h ${hu?"megrendeléseken":"na zákazkách"}
 el.hidden=!NEO()||!L.length||!!$("sq").value.trim();
 el.innerHTML=`<h2>${hu?"Legtöbb óra":"Najviac hodín"}</h2>`+L.map(([k,v])=>`<div class="ntr"><span><b>${E(k)}</b>${v.t?" · "+E(v.t):""}</span><em>${f(v.h)} h</em></div><div class="npg"><i style="width:${(v.h/mx*100).toFixed(1)}%"></i></div>`).join("")}
 function neoDay(d,c){const w=$("dsw"),tl=$("tlb"),sp=$("tsp");if(!w||!tl||!sp)return;if(!NEO()){w.innerHTML=tl.innerHTML=sp.textContent="";return}const hu=LG=="hu",t0=new Date(day.getFullYear(),day.getMonth(),day.getDate()),m0=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()-(t0.getDay()+6)%7),n=new Date(),tk=new Date(n.getFullYear(),n.getMonth(),n.getDate()).getTime();let h="";
-for(let i=0;i<7;i++){const dt=new Date(m0.getFullYear(),m0.getMonth(),m0.getDate()+i),r=store[dt.getFullYear()+"-"+(dt.getMonth()+1)+"-"+dt.getDate()],wk=r&&calc(r,dt).net>0,ab=r&&r.a&&r.a.some(x=>x<4);h+=`<button type="button" class="${dt.getTime()==t0.getTime()?"on":""}${wk?" w":ab?" a":""}${holName(dt)?" h":""}${dt.getTime()==tk?" td":""}" onclick="openDay(${dt.getFullYear()},${dt.getMonth()},${dt.getDate()})"><span>${NM[LG].hd[i]}</span><b>${dt.getDate()}</b></button>`}
+for(let i=0;i<7;i++){const dt=new Date(m0.getFullYear(),m0.getMonth(),m0.getDate()+i),r=store[dt.getFullYear()+"-"+(dt.getMonth()+1)+"-"+dt.getDate()],cc=r?calc(r,dt):null,on=dt.getTime()==t0.getTime(),G="#34d399",O="#fb923c",AC=["#a66bff","#38bdf8","#f472b6","#facc15"];let A="",B="";if(cc&&cc.net>0){A=cc.ot&&cc.net>cc.ot?G:cc.ot?O:G;B=cc.ot&&cc.net>cc.ot?O:A}else if(r&&r.a){const q=r.a.find(x=>x<4);if(q!==undefined)A=B=AC[q];else if(r.a.includes(4)||(r.cu&&r.cu.length))A=B="#cbd5e1"}if(!A&&VN(dt.getFullYear(),dt.getMonth(),dt.getDate()).length)A=B="#cbd5e1";const st=A?` style="--ub:linear-gradient(90deg,${A} 50%,${B} 50%)"`:"";h+=`<button type="button"${st} class="${on?"on":""}${holName(dt)?" h":""}${dt.getTime()==tk?" td":""}" onclick="openDay(${dt.getFullYear()},${dt.getMonth()},${dt.getDate()})"><span>${NM[LG].hd[i]}</span><b>${dt.getDate()}</b></button>`}
 w.innerHTML=h;let sg="";if(d.s&&d.e&&m(d.e)>m(d.s))for(const[u,v,ot]of neoSeg(d,c,isOff(day)))sg+=`<i class="${ot?"o":""}" style="left:${(u/14.4).toFixed(2)}%;width:${((v-u)/14.4).toFixed(2)}%"></i>`;
 tl.innerHTML=`<div class="ntt">${sg}</div><div class="ntl"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>`;sp.textContent=c.span?hm(c.span)+(hu?" bent":" v práci"):""}
 function neoLayout(){const on=NEO(),pv=$("pvw"),od=$("odz");if(!pv||!od)return;const mv=(id,to,bf)=>{const el=$(id);if(el&&el.parentNode!==to)to.insertBefore(el,bf||null)};
@@ -1558,14 +1558,15 @@ const CL=[["2.43",[["Odstránený Zoznam (skener textu)","A Lista (szövegszkenn
 ["4.13",[["Dizajn Neo je teraz jediný dizajn aplikácie, výber dizajnu v Nastaveniach je odstránený","A Neo dizájn mostantól az app egyetlen dizájnja, a dizájnválasztás eltávolítva a Beállításokból"]]],
 ["4.14",[["Prezývka je odstránená z Nastavení","A becenév eltávolítva a Beállításokból"]]],
 ["4.15",[["Sezónne ozdoby: na jar padajú ružové lupienky, na jeseň farebné lístie","Évszakos díszek: tavasszal rózsaszín szirmok, ősszel színes levelek hullanak"]]],
-["4.16",[["Jednorazové oznámenie o novom dizajne s možnosťou zapnúť alebo vypnúť sezónne ozdoby","Egyszeri értesítés az új dizájnról az évszakos díszek be- vagy kikapcsolásának lehetőségével"]]]];
+["4.16",[["Jednorazové oznámenie o novom dizajne s možnosťou zapnúť alebo vypnúť sezónne ozdoby","Egyszeri értesítés az új dizájnról az évszakos díszek be- vagy kikapcsolásának lehetőségével"]]],
+["4.17",[["Neo: farby pod dňami v detaile dňa podľa legendy kalendára (odpracované, nadčas, dovolenka, lekár, lekár+, PN, poznámka)","Neo: a napok alatti színek a nap részleteinél a naptár jelmagyarázata szerint"]]]];
 function wnew(){try{try{localStorage.setItem("pdseen",VER)}catch(e){}return;let sn=null;try{sn=localStorage.getItem("pdseen")}catch(e){}const sv=v=>{try{localStorage.setItem("pdseen",v)}catch(e){}};
 if($("lp")){sv(VER);return}if(sn==VER)return;const cv=v=>v.split(".").map(Number),gt=(a,b)=>{const x=cv(a),y=cv(b);return x[0]!=y[0]?x[0]>y[0]:x[1]>y[1]};
 let L=sn?CL.filter(c=>gt(c[0],sn)):CL.slice(-4);if(!L.length){sv(VER);return}const hu=LG=="hu",E=x=>String(x).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 $("dNwt").textContent=hu?"Újdonságok":"Čo je nové";$("dNwo").textContent=hu?"Rendben":"Rozumiem";
 $("dNwb").innerHTML=L.slice().reverse().map(c=>`<div style="margin:10px 0"><div style="font-size:12px;color:var(--mu);font-weight:700;letter-spacing:.04em">${hu?"VERZIÓ":"VERZIA"} ${c[0]}</div>${c[1].map(t=>`<div style="display:flex;gap:8px;margin-top:4px;font-size:15px;line-height:1.35"><span style="color:var(--g)">●</span><span>${E(t[hu?1:0])}</span></div>`).join("")}</div>`).join("");
 $("dNwo").onclick=()=>{sv(VER);$("dNw").close();try{bdgSoon()}catch(e){}};$("dNw").addEventListener("cancel",()=>sv(VER),{once:true});$("dNw").showModal()}catch(e){}}
-const VER="4.16",VERD="29. 11. 2026";
+const VER="4.17",VERD="29. 11. 2026";
 $("ver").textContent=(LG=="hu"?"Verzió ":"Verzia ")+VER+" · "+VERD;
 let mxI=null,mxC=null;
 function mxStop(){clearInterval(mxI);mxI=null;if(mxC){mxC.remove();mxC=null}}
