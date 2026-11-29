@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#07090d"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Denník"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-:root{--bg:#07090d;--card:rgba(255,255,255,.055);--card2:rgba(255,255,255,.04);--bd:rgba(255,255,255,.09);--tx:#f5f7fa;--mu:#8b95a3;--g:#34d399;--o:#fb923c;--y:#f1c40f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--wk:#34d399;--bg:#07090d;--card:rgba(255,255,255,.055);--card2:rgba(255,255,255,.04);--bd:rgba(255,255,255,.09);--tx:#f5f7fa;--mu:#8b95a3;--g:#34d399;--o:#fb923c;--y:#f1c40f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,"Segoe UI",Roboto,sans-serif}
 .app{max-width:440px;margin:0 auto;padding:14px 14px 24px}
 header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
@@ -246,211 +246,200 @@ html[data-th=elektro] .abs button span,html[data-th=elektro] .oi{filter:drop-sha
 #wr .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:340px}#wr .grid div{background:rgba(0,0,0,.22);border-radius:16px;padding:12px 8px;font-size:13px;opacity:.95}#wr .grid b{display:block;font-size:22px;margin-bottom:2px}#wr .grid small{opacity:.75;font-size:11px}
 #wr .btn{border:0;border-radius:14px;padding:13px 22px;font-weight:800;font-size:15px;background:#fff;color:#111;font-family:inherit}
 
-/* ===== NOVÉ ROZHRANIE (iOS) ===== */
-html[data-ui=ios]{--bg:#f2f2f7;--card:#fff;--card2:rgba(118,118,128,.12);--bd:rgba(60,60,67,.13);--tx:#000;--mu:#8a8a8e;--g:#34c759;--o:#ff9500;--ac:#007aff;--pu:#af52de;--sep:rgba(60,60,67,.18);color-scheme:light}
-@media (prefers-color-scheme:dark){html[data-ui=ios]{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--bd:rgba(84,84,88,.45);--tx:#fff;--mu:#98989f;--g:#30d158;--o:#ff9f0a;--ac:#0a84ff;--pu:#bf5af2;--sep:rgba(84,84,88,.6);color-scheme:dark}}
-html[data-ui=ios],html[data-ui=ios] body{background:var(--bg)!important;color:var(--tx);font-family:-apple-system,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif!important;-webkit-font-smoothing:antialiased}
-html[data-ui=ios] .app{padding:10px 16px 130px}
-html[data-ui=ios] .card{background:var(--card)!important;border:0!important;border-radius:16px!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;padding:14px 16px}
-html[data-ui=ios] .card::before,html[data-ui=ios] .card::after{display:none!important}
-html[data-ui=ios] h2{font-size:20px;font-weight:700;letter-spacing:-.01em;color:var(--tx);background:none;-webkit-text-fill-color:currentColor}
-html[data-ui=ios] header{min-height:44px}
-html[data-ui=ios] header h1{font-size:17px;font-weight:600;color:var(--tx);letter-spacing:0;text-shadow:none;background:none;-webkit-text-fill-color:currentColor;animation:none}
-html[data-ui=ios] header h1::before,html[data-ui=ios] header h1::after{display:none}
-html[data-ui=ios] #odz>header,html[data-ui=ios] #other>header{justify-content:flex-start;padding:6px 4px 4px}
-html[data-ui=ios] #odz>header>span,html[data-ui=ios] #other>header>span{display:none}
-html[data-ui=ios] #odz>header h1,html[data-ui=ios] #other>header h1{font-size:34px;font-weight:800;letter-spacing:-.02em;text-align:left}
-html[data-ui=ios] .ic{background:transparent!important;border:0!important;color:var(--ac)!important;font-size:28px;box-shadow:none!important}
-html[data-ui=ios] .card .ic{font-size:26px}
-html[data-ui=ios] .ok,html[data-ui=ios] .add,html[data-ui=ios] #kb,html[data-ui=ios] dialog .ok{background:var(--ac)!important;color:#fff!important;border:0!important;border-radius:14px!important;box-shadow:none!important;font-weight:700;text-shadow:none}
-html[data-ui=ios] .cn,html[data-ui=ios] dialog .cn{background:var(--card2)!important;color:var(--tx)!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
-html[data-ui=ios] input,html[data-ui=ios] select,html[data-ui=ios] textarea,html[data-ui=ios] dialog input{background:var(--card2)!important;border:0!important;color:var(--tx)!important;border-radius:10px;box-shadow:none!important;text-shadow:none!important;font-family:inherit!important}
-html[data-ui=ios] input:focus{box-shadow:0 0 0 3px color-mix(in srgb,var(--ac) 35%,transparent)!important;outline:none}
-html[data-ui=ios] dialog{background:var(--card)!important;color:var(--tx)!important;border:0!important;border-radius:22px!important;box-shadow:0 20px 50px rgba(0,0,0,.3)!important}
-html[data-ui=ios] dialog::backdrop{background:rgba(0,0,0,.4)!important;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
-html[data-ui=ios] dialog h2{color:var(--tx)}html[data-ui=ios] dialog label,html[data-ui=ios] dialog small{color:var(--mu)}
-html[data-ui=ios] .stat{background:var(--card2)!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
-html[data-ui=ios] .stat div{color:var(--mu)}
-html[data-ui=ios] .badge{background:var(--card2)!important;color:var(--tx)!important;border-radius:999px}
-html[data-ui=ios] .row{border-color:var(--sep)!important}
-html[data-ui=ios] .date{font-weight:700}
-html[data-ui=ios] #mt,html[data-ui=ios] #pt,html[data-ui=ios] #oyt{font-size:20px;font-weight:700}
-/* kalendár */
-html[data-ui=ios] .c{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:50%!important;aspect-ratio:1/1;font-weight:500;position:relative;animation:none}
-html[data-ui=ios] .c small{font-size:9px}
-html[data-ui=ios] .c.w{background:color-mix(in srgb,var(--g) 14%,transparent)!important}
-html[data-ui=ios] .c.o{background:color-mix(in srgb,var(--o) 16%,transparent)!important}
-html[data-ui=ios] .c.m{background:linear-gradient(135deg,color-mix(in srgb,var(--g) 16%,transparent) 50%,color-mix(in srgb,var(--o) 18%,transparent) 50%)!important}
-html[data-ui=ios] .c.v{background:color-mix(in srgb,var(--pu) 16%,transparent)!important}
-html[data-ui=ios] .c.t{background:var(--ac)!important;color:#fff!important;font-weight:700;box-shadow:none!important}
-html[data-ui=ios] .c.t small{color:#fff!important}
-html[data-ui=ios] .c.h{color:#ff3b30}
-html[data-ui=ios] .wh div,html[data-ui=ios] .wk.wh>*{font-size:11px;font-weight:600;color:var(--mu);text-transform:uppercase}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* domov */
-#ihi{display:none}html[data-ui=ios] #hi{display:none!important}
-html[data-ui=ios] body:not(:has(#work:not([hidden]) #home:not([hidden]))) :is(#info,#ioh,#ihi){display:none!important}
-html[data-ui=ios] #ihi:not([hidden]){display:block;text-align:left;font-size:30px;font-weight:800;letter-spacing:-.02em;margin:8px 4px 14px;line-height:1.1}
-html[data-ui=ios] #ihi::before{content:attr(data-d);display:block;font-size:13px;font-weight:600;color:var(--mu);letter-spacing:.02em;margin-bottom:4px;text-transform:uppercase}
-html[data-ui=ios] #hi-old:not([hidden]){text-align:left!important;font-size:30px!important;font-weight:800!important;letter-spacing:-.02em;margin:6px 4px 14px!important;line-height:1.1}
-html[data-ui=ios] #hi::before{content:attr(data-d);display:block;font-size:13px;font-weight:600;color:var(--mu);letter-spacing:.02em;margin-bottom:4px;text-transform:uppercase}
-html[data-ui=ios] #info{background:transparent!important;padding:0!important;display:grid!important;grid-template-columns:1fr 1fr 1fr!important;gap:10px!important;align-items:stretch}
-html[data-ui=ios] #info>.tm{display:none!important}
-html[data-ui=ios] #info>.nd,html[data-ui=ios] #info>#wx{background:var(--card);border-radius:16px;padding:12px 8px;margin:0!important;min-height:92px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-html[data-ui=ios] #info>.nd{order:1}html[data-ui=ios] #info>#wx{order:2}html[data-ui=ios] #info>.nd~.nd{order:3}
-html[data-ui=ios] #info .nl{color:var(--mu)!important;letter-spacing:.02em!important;font-size:10px!important}
-html[data-ui=ios] #info .nl::before{display:none}
-html[data-ui=ios] #info .nn{color:var(--tx)!important;font-size:16px!important;font-weight:700!important}
-html[data-ui=ios] #info #qd{order:4;grid-column:1/-1;background:var(--card);border:0!important;border-radius:16px;margin:0!important;padding:14px 16px!important;text-align:left!important}
-html[data-ui=ios] #qd .ql{color:var(--mu)!important;font-size:12px}
-html[data-ui=ios] #qd .qt{color:var(--tx)!important;font-size:15px;font-weight:500}
+#ihi{display:none}#ioh,#ihi){display:none!important}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #ioh,#iof{display:none}
-html[data-ui=ios] #ioh:not([hidden]){display:flex;align-items:center;gap:16px;background:linear-gradient(135deg,var(--ac),color-mix(in srgb,var(--ac) 55%,#5e5ce6));color:#fff;border-radius:22px;padding:18px;margin-bottom:12px;box-shadow:0 10px 24px color-mix(in srgb,var(--ac) 25%,transparent);cursor:pointer}
-html[data-ui=ios] #ioh.off{background:linear-gradient(135deg,#5e5ce6,#bf5af2)}
-html[data-ui=ios] #ioh.va{background:linear-gradient(135deg,#af52de,#ff2d55)}
-html[data-ui=ios] #ioh .rg{width:78px;height:78px;flex:none;position:relative}
-html[data-ui=ios] #ioh .rg svg{transform:rotate(-90deg);display:block}
-html[data-ui=ios] #ioh .rg div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:18px}
-html[data-ui=ios] #ioh .rg small{font-size:10px;opacity:.85;font-weight:600}
-html[data-ui=ios] #ioh .tx small{font-size:12px;opacity:.85;font-weight:700;letter-spacing:.03em}
-html[data-ui=ios] #ioh .tx b{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;margin:2px 0;font-variant-numeric:tabular-nums}
-html[data-ui=ios] #ioh .tx span{font-size:14px;opacity:.92;line-height:1.3;display:block}
-html[data-ui=ios] body:has(#work:not([hidden]) #home:not([hidden])) #iof{display:flex}
+
+
+
+
+
+
+
+
+
+
+
 #iof{position:fixed;right:max(18px,calc(50% - 202px));bottom:calc(env(safe-area-inset-bottom,0px) + 92px);z-index:4;align-items:center;gap:6px;background:var(--ac);color:#fff;border:0;border-radius:999px;padding:14px 20px;font:700 16px -apple-system,system-ui,sans-serif;box-shadow:0 10px 24px color-mix(in srgb,var(--ac) 40%,transparent);cursor:pointer}
-/* lišta */
-html[data-ui=ios] #nav{background:color-mix(in srgb,var(--card) 82%,transparent)!important;backdrop-filter:blur(20px) saturate(1.8)!important;-webkit-backdrop-filter:blur(20px) saturate(1.8)!important;border-top:.5px solid var(--sep)!important;box-shadow:none!important;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))!important}
-html[data-ui=ios] #nav button{flex-direction:column;gap:2px;height:50px;background:transparent!important;color:var(--mu)!important;border-radius:10px}
-html[data-ui=ios] #nav button.on{color:var(--ac)!important}
-html[data-ui=ios] #nav button svg{filter:none!important;stroke-width:1.8;width:25px;height:25px}
+
+
+
+
 #nav .nlb{display:none}
-html[data-ui=ios] #nav .nlb{display:block;font-size:10px;font-weight:600;letter-spacing:0}
-html[data-ui=ios] .lg button,html[data-ui=ios] .mpk button{background:var(--card2)!important;border:0!important;color:var(--tx)!important}
-html[data-ui=ios] .lg button.on,html[data-ui=ios] .mpk button.on{background:var(--ac)!important;color:#fff!important}
-html[data-ui=ios] .card:has(.thg){display:none}
-html[data-ui=ios] #splash{background:var(--bg)}
-html[data-ui=ios] #tutC .bb{font-family:-apple-system,system-ui,sans-serif}
-/* ===== ANDROID (Material) ===== */
-html[data-ui=md]{--bg:#f2f2f7;--card:#fff;--card2:rgba(118,118,128,.12);--bd:rgba(60,60,67,.13);--tx:#000;--mu:#8a8a8e;--g:#34c759;--o:#ff9500;--ac:#007aff;--pu:#af52de;--sep:rgba(60,60,67,.18);color-scheme:light}
-@media (prefers-color-scheme:dark){html[data-ui=md]{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--bd:rgba(84,84,88,.45);--tx:#fff;--mu:#98989f;--g:#30d158;--o:#ff9f0a;--ac:#0a84ff;--pu:#bf5af2;--sep:rgba(84,84,88,.6);color-scheme:dark}}
-html[data-ui=md],html[data-ui=md] body{background:var(--bg)!important;color:var(--tx);font-family:-apple-system,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif!important;-webkit-font-smoothing:antialiased}
-html[data-ui=md] .app{padding:10px 16px 130px}
-html[data-ui=md] .card{background:var(--card)!important;border:0!important;border-radius:16px!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;padding:14px 16px}
-html[data-ui=md] .card::before,html[data-ui=md] .card::after{display:none!important}
-html[data-ui=md] h2{font-size:20px;font-weight:700;letter-spacing:-.01em;color:var(--tx);background:none;-webkit-text-fill-color:currentColor}
-html[data-ui=md] header{min-height:44px}
-html[data-ui=md] header h1{font-size:17px;font-weight:600;color:var(--tx);letter-spacing:0;text-shadow:none;background:none;-webkit-text-fill-color:currentColor;animation:none}
-html[data-ui=md] header h1::before,html[data-ui=md] header h1::after{display:none}
-html[data-ui=md] #odz>header,html[data-ui=md] #other>header{justify-content:flex-start;padding:6px 4px 4px}
-html[data-ui=md] #odz>header>span,html[data-ui=md] #other>header>span{display:none}
-html[data-ui=md] #odz>header h1,html[data-ui=md] #other>header h1{font-size:34px;font-weight:800;letter-spacing:-.02em;text-align:left}
-html[data-ui=md] .ic{background:transparent!important;border:0!important;color:var(--ac)!important;font-size:28px;box-shadow:none!important}
-html[data-ui=md] .card .ic{font-size:26px}
-html[data-ui=md] .ok,html[data-ui=md] .add,html[data-ui=md] #kb,html[data-ui=md] dialog .ok{background:var(--ac)!important;color:#fff!important;border:0!important;border-radius:14px!important;box-shadow:none!important;font-weight:700;text-shadow:none}
-html[data-ui=md] .cn,html[data-ui=md] dialog .cn{background:var(--card2)!important;color:var(--tx)!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
-html[data-ui=md] input,html[data-ui=md] select,html[data-ui=md] textarea,html[data-ui=md] dialog input{background:var(--card2)!important;border:0!important;color:var(--tx)!important;border-radius:10px;box-shadow:none!important;text-shadow:none!important;font-family:inherit!important}
-html[data-ui=md] input:focus{box-shadow:0 0 0 3px color-mix(in srgb,var(--ac) 35%,transparent)!important;outline:none}
-html[data-ui=md] dialog{background:var(--card)!important;color:var(--tx)!important;border:0!important;border-radius:22px!important;box-shadow:0 20px 50px rgba(0,0,0,.3)!important}
-html[data-ui=md] dialog::backdrop{background:rgba(0,0,0,.4)!important;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
-html[data-ui=md] dialog h2{color:var(--tx)}html[data-ui=md] dialog label,html[data-ui=md] dialog small{color:var(--mu)}
-html[data-ui=md] .stat{background:var(--card2)!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
-html[data-ui=md] .stat div{color:var(--mu)}
-html[data-ui=md] .badge{background:var(--card2)!important;color:var(--tx)!important;border-radius:999px}
-html[data-ui=md] .row{border-color:var(--sep)!important}
-html[data-ui=md] .date{font-weight:700}
-html[data-ui=md] #mt,html[data-ui=md] #pt,html[data-ui=md] #oyt{font-size:20px;font-weight:700}
-/* kalendár */
-html[data-ui=md] .c{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:50%!important;aspect-ratio:1/1;font-weight:500;position:relative;animation:none}
-html[data-ui=md] .c small{font-size:9px}
-html[data-ui=md] .c.w{background:color-mix(in srgb,var(--g) 14%,transparent)!important}
-html[data-ui=md] .c.o{background:color-mix(in srgb,var(--o) 16%,transparent)!important}
-html[data-ui=md] .c.m{background:linear-gradient(135deg,color-mix(in srgb,var(--g) 16%,transparent) 50%,color-mix(in srgb,var(--o) 18%,transparent) 50%)!important}
-html[data-ui=md] .c.v{background:color-mix(in srgb,var(--pu) 16%,transparent)!important}
-html[data-ui=md] .c.t{background:var(--ac)!important;color:#fff!important;font-weight:700;box-shadow:none!important}
-html[data-ui=md] .c.t small{color:#fff!important}
-html[data-ui=md] .c.h{color:#ff3b30}
-html[data-ui=md] .wh div,html[data-ui=md] .wk.wh>*{font-size:11px;font-weight:600;color:var(--mu);text-transform:uppercase}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* domov */
-#ihi{display:none}html[data-ui=md] #hi{display:none!important}
-html[data-ui=md] body:not(:has(#work:not([hidden]) #home:not([hidden]))) :is(#info,#ioh,#ihi){display:none!important}
-html[data-ui=md] #ihi:not([hidden]){display:block;text-align:left;font-size:30px;font-weight:800;letter-spacing:-.02em;margin:8px 4px 14px;line-height:1.1}
-html[data-ui=md] #ihi::before{content:attr(data-d);display:block;font-size:13px;font-weight:600;color:var(--mu);letter-spacing:.02em;margin-bottom:4px;text-transform:uppercase}
-html[data-ui=md] #hi-old:not([hidden]){text-align:left!important;font-size:30px!important;font-weight:800!important;letter-spacing:-.02em;margin:6px 4px 14px!important;line-height:1.1}
-html[data-ui=md] #hi::before{content:attr(data-d);display:block;font-size:13px;font-weight:600;color:var(--mu);letter-spacing:.02em;margin-bottom:4px;text-transform:uppercase}
-html[data-ui=md] #info{background:transparent!important;padding:0!important;display:grid!important;grid-template-columns:1fr 1fr 1fr!important;gap:10px!important;align-items:stretch}
-html[data-ui=md] #info>.tm{display:none!important}
-html[data-ui=md] #info>.nd,html[data-ui=md] #info>#wx{background:var(--card);border-radius:16px;padding:12px 8px;margin:0!important;min-height:92px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-html[data-ui=md] #info>.nd{order:1}html[data-ui=md] #info>#wx{order:2}html[data-ui=md] #info>.nd~.nd{order:3}
-html[data-ui=md] #info .nl{color:var(--mu)!important;letter-spacing:.02em!important;font-size:10px!important}
-html[data-ui=md] #info .nl::before{display:none}
-html[data-ui=md] #info .nn{color:var(--tx)!important;font-size:16px!important;font-weight:700!important}
-html[data-ui=md] #info #qd{order:4;grid-column:1/-1;background:var(--card);border:0!important;border-radius:16px;margin:0!important;padding:14px 16px!important;text-align:left!important}
-html[data-ui=md] #qd .ql{color:var(--mu)!important;font-size:12px}
-html[data-ui=md] #qd .qt{color:var(--tx)!important;font-size:15px;font-weight:500}
-html[data-ui=md] #ioh:not([hidden]){display:flex;align-items:center;gap:16px;background:linear-gradient(135deg,#0a84ff,#5e5ce6);color:#fff;border-radius:22px;padding:18px;margin-bottom:12px;box-shadow:0 10px 24px color-mix(in srgb,var(--ac) 25%,transparent);cursor:pointer}
-html[data-ui=md] #ioh.off{background:linear-gradient(135deg,#5e5ce6,#bf5af2)}
-html[data-ui=md] #ioh.va{background:linear-gradient(135deg,#af52de,#ff2d55)}
-html[data-ui=md] #ioh .rg{width:78px;height:78px;flex:none;position:relative}
-html[data-ui=md] #ioh .rg svg{transform:rotate(-90deg);display:block}
-html[data-ui=md] #ioh .rg div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:18px}
-html[data-ui=md] #ioh .rg small{font-size:10px;opacity:.85;font-weight:600}
-html[data-ui=md] #ioh .tx small{font-size:12px;opacity:.85;font-weight:700;letter-spacing:.03em}
-html[data-ui=md] #ioh .tx b{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;margin:2px 0;font-variant-numeric:tabular-nums}
-html[data-ui=md] #ioh .tx span{font-size:14px;opacity:.92;line-height:1.3;display:block}
-html[data-ui=md] body:has(#work:not([hidden]) #home:not([hidden])) #iof{display:flex}
-/* lišta */
-html[data-ui=md] #nav{background:color-mix(in srgb,var(--card) 82%,transparent)!important;backdrop-filter:blur(20px) saturate(1.8)!important;-webkit-backdrop-filter:blur(20px) saturate(1.8)!important;border-top:.5px solid var(--sep)!important;box-shadow:none!important;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))!important}
-html[data-ui=md] #nav button{flex-direction:column;gap:2px;height:50px;background:transparent!important;color:var(--mu)!important;border-radius:10px}
-html[data-ui=md] #nav button.on{color:var(--ac)!important}
-html[data-ui=md] #nav button svg{filter:none!important;stroke-width:1.8;width:25px;height:25px}
-html[data-ui=md] #nav .nlb{display:block;font-size:10px;font-weight:600;letter-spacing:0}
-html[data-ui=md] .lg button,html[data-ui=md] .mpk button{background:var(--card2)!important;border:0!important;color:var(--tx)!important}
-html[data-ui=md] .lg button.on,html[data-ui=md] .mpk button.on{background:var(--ac)!important;color:#fff!important}
-html[data-ui=md] .card:has(.thg){display:none}
-html[data-ui=md] #splash{background:var(--bg)}
-html[data-ui=md] #tutC .bb{font-family:-apple-system,system-ui,sans-serif}
-html[data-ui=md]{--bg:#f2f2f7;--card:#fff;--card2:rgba(118,118,128,.12);--bd:transparent;--tx:#000;--mu:#8a8a8e;--g:#34c759;--o:#ff9500;--ac:#28a745;--onac:#fff;--pc:#28a745;--onpc:#fff;--sc:color-mix(in srgb,var(--ac) 18%,transparent);--onsc:#1b7a35;--pu:#af52de;--sep:rgba(60,60,67,.18);color-scheme:light}
-@media (prefers-color-scheme:dark){html[data-ui=md]{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--tx:#fff;--mu:#98989f;--g:#30d158;--o:#ff9f0a;--ac:#30d158;--onac:#fff;--pc:var(--ac);--onpc:#fff;--sc:color-mix(in srgb,var(--ac) 22%,transparent);--onsc:var(--ac);--pu:#bf5af2;--sep:rgba(84,84,88,.6);color-scheme:dark}}
-html[data-ui=md],html[data-ui=md] body{font-family:Roboto,"Google Sans","Segoe UI",system-ui,-apple-system,sans-serif!important}
-html[data-ui=md] .card{border-radius:28px!important;padding:16px 18px}
-html[data-ui=md] .ok,html[data-ui=md] .add,html[data-ui=md] #kb,html[data-ui=md] dialog .ok{background:var(--ac)!important;color:var(--onac)!important;border-radius:999px!important;font-weight:600;letter-spacing:.01em}
-html[data-ui=md] .cn,html[data-ui=md] dialog .cn{background:var(--sc)!important;color:var(--onsc)!important;border-radius:999px!important}
-html[data-ui=md] input,html[data-ui=md] select,html[data-ui=md] textarea,html[data-ui=md] dialog input{background:transparent!important;border:1px solid color-mix(in srgb,var(--tx) 35%,transparent)!important;border-radius:6px!important}
-html[data-ui=md] input:focus{border:2px solid var(--ac)!important;box-shadow:none!important}
-html[data-ui=md] dialog{border-radius:28px!important;background:var(--card)!important;box-shadow:0 8px 30px rgba(0,0,0,.25)!important}
-html[data-ui=md] dialog::backdrop{background:rgba(0,0,0,.32)!important;backdrop-filter:none;-webkit-backdrop-filter:none}
-html[data-ui=md] .stat{background:var(--bg)!important;border-radius:20px!important}
-html[data-ui=md] .ic{color:var(--tx)!important;font-size:26px}
-html[data-ui=md] .card .ic{color:var(--ac)!important}
-html[data-ui=md] header h1{font-size:22px;font-weight:500}
-html[data-ui=md] #odz>header h1,html[data-ui=md] #other>header h1{font-size:32px;font-weight:500;letter-spacing:0}
-html[data-ui=md] #ihi:not([hidden]){font-weight:500!important;font-size:30px;letter-spacing:0}
-html[data-ui=md] #ihi::before{text-transform:none;font-weight:500;font-size:14px}
-html[data-ui=md] .c{border-radius:50%!important}
-html[data-ui=md] .c.t{background:var(--ac)!important;color:var(--onac)!important}
-html[data-ui=md] .c.t small{color:var(--onac)!important}
-html[data-ui=md] #ioh:not([hidden]){background:linear-gradient(135deg,var(--ac),color-mix(in srgb,var(--ac) 72%,#000))!important;box-shadow:0 10px 24px color-mix(in srgb,var(--ac) 28%,transparent)!important;color:var(--onpc)!important;border-radius:28px;box-shadow:none}
-html[data-ui=md] #ioh.off{background:var(--sc)!important;color:var(--onsc)!important}
-html[data-ui=md] #ioh.va{background:color-mix(in srgb,var(--pu) 30%,var(--card))!important;color:var(--tx)!important}
-html[data-ui=md] #ioh .rg circle{stroke:currentColor}html[data-ui=md] #ioh .rg circle:first-child{opacity:.22}
-html[data-ui=md] #ioh .tx b{font-weight:500;font-size:30px;letter-spacing:0}
-html[data-ui=md] #info>.nd,html[data-ui=md] #info>#wx,html[data-ui=md] #info #qd{border-radius:24px!important}
-html[data-ui=md] #info .nn,html[data-ui=md] #qd .qt{font-weight:500!important}
-html[data-ui=md] body:has(#work:not([hidden]) #home:not([hidden])) #iof{display:flex}
-html[data-ui=md] #iof{background:var(--ac);color:#fff;border-radius:16px;font-family:Roboto,system-ui,sans-serif;font-weight:500;padding:16px 20px;box-shadow:0 4px 8px rgba(0,0,0,.18),0 1px 3px rgba(0,0,0,.2)}
-html[data-ui=md] #nav{background:var(--card)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-top:0!important;padding:10px 4px calc(12px + env(safe-area-inset-bottom,0px))!important}
-html[data-ui=md] #nav button{height:56px;gap:4px;color:var(--mu)!important}
-html[data-ui=md] #nav button{min-width:0;overflow:hidden}html[data-ui=md] #nav button svg{width:22px;height:22px;padding:4px 14px;border-radius:999px;box-sizing:content-box;transition:background .2s}
-html[data-ui=md] #nav button.on{color:var(--tx)!important}
-html[data-ui=md] #nav button.on svg{background:var(--sc);color:var(--ac)}
-html[data-ui=md] #nav .nlb{display:block;font-size:11px;font-weight:500;white-space:nowrap}
-html[data-ui=md] #nav button.on .nlb{font-weight:700}
-html[data-ui=md] .lg button.on,html[data-ui=md] .mpk button.on{background:var(--sc)!important;color:var(--onsc)!important}
-html[data-ui=md] .lg button{border-radius:999px!important}
-html[data-ui=md] #tutC .bb{font-family:Roboto,system-ui,sans-serif}
+#ihi{display:none}#ioh,#ihi){display:none!important}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #cdn{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px;padding:0;margin:0 0 12px}#cdn::-webkit-scrollbar{display:none}
 #cdn.g4{grid-auto-flow:row;grid-template-columns:1fr 1fr}#cdn .cd{min-width:0;align-items:center;justify-content:flex-start;text-align:center;min-height:96px;padding-top:12px!important;background:var(--card2,rgba(255,255,255,.06));border:1px solid var(--bd);border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
 #cdn .cd .e{font-size:20px;line-height:1}#cdn .cd b{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:4px}#cdn .cd span{overflow-wrap:anywhere;font-size:11px;color:var(--mu);font-weight:600;line-height:1.25}
-html[data-ui] #cdn .cd{background:var(--card)!important;border:0}html[data-ui=ios] #cdn .cd{border-radius:16px}html[data-ui=md] #cdn .cd{border-radius:24px}
+
 
 #cfx{position:fixed;inset:0;width:100%;height:100%;z-index:99995;pointer-events:none}
 #sdeco{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;display:none}
@@ -460,8 +449,8 @@ body:has(#work:not([hidden]) #home:not([hidden])) #sdeco.on{display:block}
 #fsg button{flex:1}#fsg button[data-f=s]{font-size:13px}#fsg button[data-f=l]{font-size:19px}
 html[data-fs=s] .app,html[data-fs=s] dialog{zoom:.9}html[data-fs=l] .app,html[data-fs=l] dialog{zoom:1.13}
 
-html[data-ui] #nav .nlb{font-size:9.5px!important;letter-spacing:-.1px}
-html[data-ui=md] #nav button svg{padding:4px 10px!important}
+
+
 html,body,button,a,input,select,label,[role=button]{touch-action:manipulation}
 /* klasické: dátum + pozdrav + dnešná zmena */
 html:not([data-ui]) #ihi{display:block;text-align:left;font-size:26px;font-weight:800;letter-spacing:-.02em;margin:6px 4px 12px;line-height:1.15;color:var(--tx)}
@@ -490,63 +479,349 @@ img,svg,canvas{-webkit-touch-callout:none;-webkit-user-select:none;user-select:n
 #dR{width:min(calc(100vw - 32px),400px)!important}
 #v7w{min-width:0}#v9{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;-webkit-appearance:none;appearance:none;text-align:center;min-height:46px}#v9::-webkit-date-and-time-value{text-align:center}
 #uig button{flex:1}
-/* iba tmavý režim */
-html[data-ui=ios]{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--bd:rgba(84,84,88,.45);--tx:#fff;--mu:#98989f;--g:#30d158;--o:#ff9f0a;--ac:#0a84ff;--pu:#bf5af2;--sep:rgba(84,84,88,.6);color-scheme:dark}
-html[data-ui=md]{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--tx:#fff;--mu:#98989f;--g:#30d158;--o:#ff9f0a;--ac:#30d158;--onac:#fff;--pc:var(--ac);--onpc:#fff;--sc:color-mix(in srgb,var(--ac) 22%,transparent);--onsc:var(--ac);--pu:#bf5af2;--sep:rgba(84,84,88,.6);color-scheme:dark}
-/* iOS: sklenená plávajúca lišta */
-html[data-ui=ios] #nav{transform:none!important;left:12px!important;right:12px!important;bottom:calc(env(safe-area-inset-bottom,0px) + 8px)!important;width:auto!important;max-width:520px;margin:0 auto;border-radius:30px!important;padding:6px 6px!important;background:rgba(40,40,48,.45)!important;border:1px solid rgba(255,255,255,.14)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 12px 34px rgba(0,0,0,.5)!important;backdrop-filter:blur(28px) saturate(1.8)!important;-webkit-backdrop-filter:blur(28px) saturate(1.8)!important}
-html[data-ui=ios] #nav button.on{background:rgba(255,255,255,.1)!important;border-radius:22px}
-html[data-ui=ios] #nav button.on svg .k{stroke:#33343c}
-html[data-ui] .c.w{background:color-mix(in srgb,#34d399 22%,transparent)!important}
-html[data-ui] .c.o{background:color-mix(in srgb,var(--o) 22%,transparent)!important}
-html[data-ui] .c.m{background:linear-gradient(135deg,color-mix(in srgb,#34d399 22%,transparent) 50%,color-mix(in srgb,var(--o) 24%,transparent) 50%)!important}
-html[data-ui] .c.v{background:color-mix(in srgb,#a66bff 22%,transparent)!important}
-html[data-ui] .c.v1{background:color-mix(in srgb,#38bdf8 22%,transparent)!important}
-html[data-ui] .c.v2{background:color-mix(in srgb,#f472b6 22%,transparent)!important}
-html[data-ui] .c.v3{background:color-mix(in srgb,#facc15 26%,transparent)!important}
-html[data-ui] .c.v4{background:color-mix(in srgb,#cbd5e1 30%,transparent)!important}
-html[data-ui] .c.h,html[data-ui] .c.h.we{color:#f87171!important}
-html[data-ui] .c.w small{color:#34d399}html[data-ui] .c.v small{color:#a66bff}html[data-ui] .c.v1 small{color:#38bdf8}html[data-ui] .c.v2 small{color:#f472b6}html[data-ui] .c.v3 small{color:#e0b400}html[data-ui] .c.v4 small{color:#94a3b8}
-html[data-ui] .c.t{background:var(--ac)!important}
-html[data-ui=ios] #splash{--g:var(--ac);background:radial-gradient(80% 45% at 50% 32%,color-mix(in srgb,var(--ac) 22%,transparent),transparent 70%),var(--bg)!important}
-html[data-ui=md] #splash{--g:var(--ac);background:radial-gradient(80% 45% at 50% 32%,color-mix(in srgb,var(--ac) 22%,transparent),transparent 70%),var(--bg)!important}
-html[data-ui] #splash .ld{background:var(--card2)!important}
-html[data-ui] #splash .ld i{background:linear-gradient(90deg,var(--g),color-mix(in srgb,var(--g) 40%,var(--bg)))!important}
-html[data-ui] #splash svg{filter:drop-shadow(0 0 12px color-mix(in srgb,var(--g) 55%,transparent))}
-html[data-ui] :is(#tutC,#dR) .bb{background:var(--card)!important;border-color:var(--ac)!important;box-shadow:0 10px 30px rgba(0,0,0,.25)!important}
-html[data-ui] :is(#tutC,#dR) .bb::before{border-right-color:var(--ac)!important}
-html[data-ui] :is(#tutC,#dR) .bb::after{border-right-color:var(--card)!important}
-html[data-ui] :is(#tutC,#dR) .bt{color:var(--tx)!important}
-html[data-ui] :is(#tutC,#dR) .bx{color:var(--tx)!important;opacity:.8}
-html[data-ui] :is(#tutC,#dR) .st{color:var(--ac)!important}
-html[data-ui] #tutH{border-color:var(--ac)!important}
-html[data-ui] :is(#tutC,#dR) .br button{background:var(--card)!important;color:var(--tx)!important;border:0!important}
-html[data-ui] #nav button svg .f{transition:fill .2s}
-html[data-ui] #nav button.on svg .f{fill:currentColor}
-html[data-ui=ios] #nav button.on svg .k{stroke:var(--card)}
-html[data-ui=md] #nav button.on svg .k{stroke:var(--card)}
-html[data-ui=md] #nav button.on svg .k[r]{fill:var(--card)}
-html[data-ui=ios] #nav button.on svg path.k[d^="M12 6.3"]{fill:var(--card);stroke:none}
-html[data-ui=md] header>.ic{font-size:0!important;width:44px;height:44px;border-radius:50%}
-html[data-ui=md] header>.ic::before{content:"";display:block;width:24px;height:24px;margin:auto;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z'/%3E%3C/svg%3E") center/contain no-repeat}
-html[data-ui=ios] header>.ic{font-size:0!important;width:44px;height:44px}
-html[data-ui=ios] header>.ic::before{content:"";display:block;width:13px;height:22px;margin:auto 0 auto 8px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 22'%3E%3Cpath d='M11 2 2 11l9 9' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 13 22'%3E%3Cpath d='M11 2 2 11l9 9' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#dR) .bb{background:var(--card)!important;border-color:var(--ac)!important;box-shadow:0 10px 30px rgba(0,0,0,.25)!important}#dR) .bb::before{border-right-color:var(--ac)!important}#dR) .bb::after{border-right-color:var(--card)!important}#dR) .bt{color:var(--tx)!important}#dR) .bx{color:var(--tx)!important;opacity:.8}#dR) .st{color:var(--ac)!important}
+#dR) .br button{background:var(--card)!important;color:var(--tx)!important;border:0!important}
+
+
+
+
+
+
+
+
+
+
 #tutB{padding:13px 10px;font-size:15px;border-radius:14px;font-weight:700}
-</style><script id="early">(function(){try{var d=document.documentElement,t=localStorage.getItem("pdth");var fs=localStorage.getItem("pdfs");if(fs)d.dataset.fs=fs;if(t){d.dataset.th=t;if(t=="seasons"){var m=new Date().getMonth();d.dataset.season=m==11||m<2?"winter":m<5?"spring":m<8?"summer":"autumn"}}if(localStorage.getItem("pdlang")=="hu")d.dataset.lg="hu";if(localStorage.getItem("pdlang")===null&&localStorage.getItem("pd")===null&&localStorage.getItem("pdlim")===null)d.dataset.fresh="1"}catch(e){}})()</script></head><body><div id="splash" data-nt><svg viewBox="0 0 120 120"><circle class="rg" cx="60" cy="60" r="48"/><line class="tk" x1="60" y1="14" x2="60" y2="22" transform="rotate(0 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(30 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(60 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="22" transform="rotate(90 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(120 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(150 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="22" transform="rotate(180 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(210 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(240 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="22" transform="rotate(270 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(300 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(330 60 60)"/><line class="hh" x1="60" y1="60" x2="60" y2="38"/><line class="mh" x1="60" y1="60" x2="60" y2="27"/><circle class="cd" cx="60" cy="60" r="4.5"/></svg><div class="tt"><span class="sk">Pracovný denník</span><span class="hu">Munkanapló</span></div><div class="ld"><i></i></div></div><div class="app">
+
+/* ===================== DIZAJN NEO ===================== */
+html[data-ds=neo]{--bg:#07090d;--card:rgba(255,255,255,.05);--card2:rgba(255,255,255,.055);--bd:rgba(255,255,255,.09);--tx:#f4f4f0;--mu:#8e98a3;--g:#34d399;--t:#06b6d4;--o:#fb923c;--wk:#34d399;--ink:#04121a;--gr:linear-gradient(135deg,#34d399,#06b6d4);--gl:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.025));color-scheme:dark;background:#07090d!important}
+html[data-ds=neo] body{background:transparent!important;font-family:"Inter","SF Pro Display","SF Pro Text",-apple-system,system-ui,"Segoe UI",Roboto,sans-serif!important;-webkit-font-smoothing:antialiased}
+html[data-ds=neo] body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(360px 360px at -8% -6%,rgba(52,211,153,.22),transparent 70%),radial-gradient(340px 340px at 112% 20%,rgba(6,182,212,.22),transparent 70%),radial-gradient(440px 440px at 15% 112%,rgba(59,130,246,.13),transparent 70%),radial-gradient(130% 70% at 50% -12%,#12353f 0,#07090d 64%)}
+html[data-ds=neo] body::after{content:"";position:fixed;left:0;right:0;top:0;height:440px;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+html[data-ds=neo] .app{padding:10px 16px 130px}
+/* karty */
+html[data-ds=neo] .card{background:var(--gl)!important;border:1px solid rgba(255,255,255,.09)!important;border-radius:28px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 20px 50px -24px rgba(0,0,0,.65)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;padding:16px;margin-bottom:12px}
+html[data-ds=neo] .card::before,html[data-ds=neo] .card::after{display:none!important}
+html[data-ds=neo] .app h2{font-size:11px!important;font-weight:700!important;letter-spacing:.16em;text-transform:uppercase;color:var(--mu)!important;margin:0 0 12px!important;text-align:left!important}
+html[data-ds=neo] .app h2 small{text-transform:none;letter-spacing:0}
+html[data-ds=neo] .app h2 span[id],html[data-ds=neo] .app h2 [style*="font-size:16px"]{text-transform:none;letter-spacing:-.01em;color:var(--g)!important;font-size:15px!important}
+html[data-ds=neo] header{min-height:44px;margin-bottom:10px;gap:12px}
+html[data-ds=neo] header h1{flex:1;text-align:left;font-size:32px;font-weight:800;letter-spacing:-.045em;line-height:1.05;color:var(--tx);background:none;-webkit-text-fill-color:currentColor;text-shadow:none;margin:0 0 0 4px}
+html[data-ds=neo] header>span[style*="width"]{display:none}
+html[data-ds=neo] .ic{width:40px;height:40px;flex:none;display:flex;align-items:center;justify-content:center;padding:0;line-height:1;font-size:22px;background:rgba(255,255,255,.08)!important;border:0!important;color:var(--tx)!important;border-radius:50%!important;box-shadow:none!important}
+html[data-ds=neo] .ic:disabled{opacity:.3}
+/* domov – pozdrav */
+html[data-ds=neo] #ihi{font-size:34px!important;font-weight:800!important;letter-spacing:-.045em!important;line-height:1.04!important;margin:8px 4px 14px!important;color:var(--tx)!important}
+html[data-ds=neo] #ihi::before{color:var(--g)!important;font-size:11px!important;letter-spacing:.16em!important;margin-bottom:8px!important;font-weight:700!important}
+/* hero – ciferník dnešnej zmeny */
+html[data-ds=neo] #ioh:not([hidden]){display:block!important;padding:16px!important;border-radius:28px!important;margin-bottom:12px!important;cursor:pointer;color:var(--tx)!important;background:linear-gradient(160deg,rgba(255,255,255,.085),rgba(255,255,255,.025))!important;border:1px solid rgba(255,255,255,.1)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 26px 60px -30px rgba(52,211,153,.45)!important}
+html[data-ds=neo] #ioh .nhd{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+html[data-ds=neo] #ioh .nlv{color:var(--g)}
+html[data-ds=neo] #ioh .nlv i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--g);margin-right:6px;vertical-align:1px;animation:nbl 1.6s ease-in-out infinite}
+@keyframes nbl{50%{opacity:.25}}
+html[data-ds=neo] .ndl{position:relative;width:min(240px,68vw);aspect-ratio:1;margin:6px auto 10px}
+html[data-ds=neo] .ndl svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+html[data-ds=neo] .nct{position:absolute;inset:19%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+html[data-ds=neo] .nbg{font-size:42px;font-weight:800;letter-spacing:-.055em;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+html[data-ds=neo] .nbg small{font-size:.5em;opacity:.7;margin-left:1px;letter-spacing:0}
+html[data-ds=neo] .nbg.tx{font-size:19px;letter-spacing:-.025em;white-space:normal;line-height:1.15}
+html[data-ds=neo] .nbg .ne{display:block;font-size:40px;line-height:1;margin-bottom:6px;letter-spacing:0}
+html[data-ds=neo] .nsb{font-size:12px;color:var(--mu);font-weight:600;margin-top:6px;line-height:1.3}
+html[data-ds=neo] .ntg{margin-top:9px;font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--ink);background:var(--g);padding:5px 10px;border-radius:999px;white-space:nowrap}
+html[data-ds=neo] .ntg.o{background:var(--o)}
+html[data-ds=neo] .nk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:14px 0 4px}
+html[data-ds=neo] .nk3>div{padding:2px 4px;text-align:center;min-width:0}html[data-ds=neo] .nk3>div+div{border-left:1px solid rgba(255,255,255,.09)}
+html[data-ds=neo] .nk3 span{display:block;line-height:1.6;font-size:9.5px;color:var(--mu);font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-ds=neo] .nk3 b{display:block;font-size:19px;font-weight:800;letter-spacing:-.04em;margin-top:3px;font-variant-numeric:tabular-nums}
+html[data-ds=neo] .nk3 b.o{color:var(--o)}
+/* meniny + počasie */
+html[data-ds=neo] #info{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin-bottom:12px!important}
+html[data-ds=neo] #info:not(.hasw){grid-template-columns:1fr 1fr!important}
+html[data-ds=neo] #info.mini{display:none!important}
+html[data-ds=neo] #info>.tm{display:none!important}
+html[data-ds=neo] #info>.nd,html[data-ds=neo] #info>#wx:not([hidden]){background:var(--gl);border:1px solid rgba(255,255,255,.09);border-radius:24px;padding:12px 6px;min-height:100px;margin:0!important;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}
+html[data-ds=neo] #info .nn{color:var(--tx)!important;font-size:15px!important;font-weight:800!important;letter-spacing:-.02em}
+html[data-ds=neo] #info .nl{color:var(--mu)!important;letter-spacing:.1em!important;font-size:9.5px!important;font-weight:700!important}
+html[data-ds=neo] #wx .wt{font-size:20px}html[data-ds=neo] #wx .wr,html[data-ds=neo] #wx .wl,html[data-ds=neo] #wx .wp{color:var(--mu)}
+/* odpočítavanie */
+html[data-ds=neo] #cdn{gap:10px!important;margin-bottom:12px!important}
+html[data-ds=neo] #cdn .cd{background:var(--gl)!important;border:1px solid rgba(255,255,255,.09)!important;border-radius:24px!important;min-height:100px;justify-content:center!important;padding:12px 6px!important}
+html[data-ds=neo] #cdn .cd .e{font-size:22px}
+html[data-ds=neo] #cdn .cd b{font-size:21px!important;font-weight:800!important;letter-spacing:-.04em}
+html[data-ds=neo] #cdn .cd span{color:var(--mu)!important;font-size:9.5px!important;letter-spacing:.08em;text-transform:uppercase;font-weight:700!important}
+/* tento týždeň */
+html[data-ds=neo] .nhd2{display:flex;justify-content:space-between;align-items:center;gap:10px}
+html[data-ds=neo] .nhd2 h2{margin:0!important}
+html[data-ds=neo] .npill{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.08);font-size:12px;font-weight:700;color:var(--tx);white-space:nowrap;letter-spacing:0;text-transform:none}
+html[data-ds=neo] .nwk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:12px}
+html[data-ds=neo] .nwk button{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:0;color:var(--tx);font:inherit;cursor:pointer;min-width:0}
+html[data-ds=neo] .nwk .br{width:100%;max-width:30px;height:72px;border-radius:12px;background:rgba(255,255,255,.05);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+html[data-ds=neo] .nwk .br i{display:block;width:100%;flex:none;background:linear-gradient(180deg,#34d399,#0ea5a4)}
+html[data-ds=neo] .nwk .br i.o{background:var(--o)}
+html[data-ds=neo] .nwk .hh{font-size:10.5px;font-weight:700;color:#cfd6dc;font-variant-numeric:tabular-nums;line-height:1.2}
+html[data-ds=neo] .nwk .dn{font-size:11px;font-weight:700;color:var(--mu);padding:2px 7px;border-radius:999px}
+html[data-ds=neo] .nwk .t .dn{background:var(--g);color:var(--ink)}
+html[data-ds=neo] .nwk .t .br{box-shadow:inset 0 0 0 1.5px var(--g)}
+/* mesiac + kalendár */
+html[data-ds=neo] .card.date{padding:8px!important;border-radius:999px!important;display:flex;align-items:center}
+html[data-ds=neo] #mt,html[data-ds=neo] #pt{font-size:17px;font-weight:800;letter-spacing:-.03em}
+html[data-ds=neo] .wh{font-size:10px!important;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mu)!important;margin-bottom:8px}
+html[data-ds=neo] #cal{gap:5px}
+html[data-ds=neo] .c{aspect-ratio:1!important;background:rgba(255,255,255,.04)!important;border:0!important;border-radius:13px!important;box-shadow:none!important;font-weight:700;font-size:14px;gap:1px;font-variant-numeric:tabular-nums;position:relative}
+html[data-ds=neo] .c small{font-size:8.5px!important;line-height:1.1;font-weight:700!important}
+html[data-ds=neo] .c.w{background:rgba(52,211,153,.3)!important}
+html[data-ds=neo] .c.o{background:rgba(251,146,60,.32)!important}
+html[data-ds=neo] .c.m{background:linear-gradient(135deg,rgba(52,211,153,.45) 50%,rgba(251,146,60,.5) 50%)!important}
+html[data-ds=neo] .c small span[style*="--g"]{color:#c3f7e0!important}
+html[data-ds=neo] .c small span[style*="--o"]{color:#ffd5b3!important}
+html[data-ds=neo] .c.v0{background:rgba(166,107,255,.38)!important}
+html[data-ds=neo] .c.v1{background:rgba(56,189,248,.32)!important}
+html[data-ds=neo] .c.v2{background:rgba(244,114,182,.32)!important}
+html[data-ds=neo] .c.v3{background:rgba(250,204,21,.28)!important}
+html[data-ds=neo] .c.v4{background:rgba(203,213,225,.12)!important}
+html[data-ds=neo] .c.v small{color:#fff!important}
+html[data-ds=neo] .c.t{background:#fff!important;color:#04121a!important}
+html[data-ds=neo] .c.t small,html[data-ds=neo] .c.t small *{color:#04121a!important}
+html[data-ds=neo] .c.h{color:#ff6b6b}
+html[data-ds=neo] .c.cu::after{content:"";position:absolute;top:5px;right:5px;width:5px;height:5px;border-radius:50%;background:#cbd5e1}
+html[data-ds=neo] .c.t.cu::after{background:#04121a}
+html[data-ds=neo] .leg{font-size:10.5px!important;color:var(--mu);font-weight:600;justify-content:center}
+html[data-ds=neo] .leg i{width:8px!important;height:8px!important;margin-right:5px!important}
+/* zoznamy */
+html[data-ds=neo] .list{background:none!important;border-radius:0!important;padding:0!important}
+html[data-ds=neo] .row{padding:11px 2px!important;font-size:14.5px!important;border-color:rgba(255,255,255,.07)!important}
+html[data-ds=neo] #detail .list .row,html[data-ds=neo] .pb .row{background:rgba(255,255,255,.045);border:0!important;border-radius:16px;margin-top:8px;padding:12px 14px!important;font-weight:700}
+/* obedy, výplata */
+html[data-ds=neo] #obc{padding:10px!important}
+html[data-ds=neo] #obB{display:flex!important;align-items:center;gap:12px;text-align:left!important;background:none!important;color:var(--tx)!important;padding:2px 4px!important;font-size:15px!important;box-shadow:none!important;border-radius:0!important}
+html[data-ds=neo] #obB::after{content:"↗";margin-left:auto;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;font-size:16px;flex:none}
+html[data-ds=neo] #pay [style*="font-size:30px"]{font-size:38px!important;letter-spacing:-.05em;color:var(--tx)!important}
+html[data-ds=neo] #payB{padding:9px 18px!important;font-size:14px!important}
+/* štatistiky */
+html[data-ds=neo] .stat{background:rgba(255,255,255,.05)!important;border:0!important;border-radius:18px!important;box-shadow:none!important;padding:11px 4px!important}
+html[data-ds=neo] .stat b{font-size:19px!important;font-weight:800!important;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+html[data-ds=neo] .stat div{color:var(--mu)!important;font-weight:700!important;font-size:9.5px!important;letter-spacing:.08em;text-transform:uppercase}
+html[data-ds=neo] #ych>div:first-child{background:rgba(255,255,255,.05);border-radius:999px;padding:4px;gap:4px!important}
+html[data-ds=neo] #ych>div:first-child button{white-space:nowrap;font-size:11px!important;padding:9px 2px!important;border:0!important;border-radius:999px!important;font-weight:700!important;background:transparent!important;color:var(--mu)!important}
+html[data-ds=neo] #ych>div:first-child button[style*="background:var(--card2)"]{background:var(--g)!important;color:var(--ink)!important}
+html[data-ds=neo] .nbars{display:flex;align-items:stretch;gap:5px;height:150px;margin:4px 0 6px}
+html[data-ds=neo] .nbars>div{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+html[data-ds=neo] .nbars em{flex:1;width:100%;display:flex;flex-direction:column;justify-content:flex-end}
+html[data-ds=neo] .nbars i{display:block;width:100%;border-radius:7px 7px 3px 3px;background:linear-gradient(180deg,#34d399,#0891b2)}
+html[data-ds=neo] .nbars i.cur{background:linear-gradient(180deg,#fff,#34d399);box-shadow:0 0 18px rgba(52,211,153,.6)}
+html[data-ds=neo] .nbars b{font-size:8px;color:var(--mu);font-weight:700;font-variant-numeric:tabular-nums;min-height:10px;white-space:nowrap}
+html[data-ds=neo] .nbars span{font-size:9.5px;color:var(--mu);font-weight:700}
+/* tlačidlá */
+html[data-ds=neo] .ok,html[data-ds=neo] dialog .ok,html[data-ds=neo] .add{background:var(--gr)!important;color:var(--ink)!important;border:0!important;border-radius:999px!important;font-weight:800!important;box-shadow:0 14px 34px -16px rgba(52,211,153,.7)!important;text-shadow:none!important}
+html[data-ds=neo] #bAdd{background:none!important;border:1.5px dashed rgba(52,211,153,.5)!important;color:var(--g)!important;box-shadow:none!important;height:44px}
+html[data-ds=neo] #ycb{background:rgba(255,255,255,.07)!important;color:var(--tx)!important;border:1px solid rgba(255,255,255,.09)!important;box-shadow:none!important}
+html[data-ds=neo] #wrB{background:var(--gr)!important;color:var(--ink)!important;border-radius:999px!important;box-shadow:0 14px 34px -16px rgba(52,211,153,.7)!important}
+html[data-ds=neo] .cn:not([style*="ff6b6b"]){background:rgba(255,255,255,.07)!important;color:var(--tx)!important;border:1px solid rgba(255,255,255,.09)!important;border-radius:999px!important;box-shadow:none!important}
+html[data-ds=neo] .cn[style*="ff6b6b"],html[data-ds=neo] .mb button{border-radius:999px!important}
+html[data-ds=neo] .lg{background:rgba(255,255,255,.05);border-radius:999px;padding:4px;gap:4px;border:0}
+html[data-ds=neo] .lg button{flex:1 1 0;height:40px;background:transparent!important;border:0!important;border-radius:999px!important;color:var(--mu)!important;font-weight:700!important;box-shadow:none!important}
+html[data-ds=neo] .lg button.on{background:var(--g)!important;color:var(--ink)!important}
+html[data-ds=neo] #iof{display:none!important}
+/* deň */
+html[data-ds=neo] #detail header{margin-bottom:2px}
+html[data-ds=neo] #detail header h1{visibility:hidden}
+html[data-ds=neo] #detail>.card.date{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:6px;background:none!important;border:0!important;box-shadow:none!important;padding:0 4px!important;border-radius:0!important;margin:0 0 4px!important}
+html[data-ds=neo] #dt{font-size:28px;font-weight:800;letter-spacing:-.04em;line-height:1.05}
+html[data-ds=neo] #bd{margin:0!important;background:none!important;padding:0!important;border:0!important;color:var(--g)!important;font-size:11px!important;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+html[data-ds=neo] #dsw{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:10px 0 12px}
+html[data-ds=neo] #dsw button{height:60px;border-radius:18px;background:rgba(255,255,255,.05);border:0;color:var(--mu);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10.5px;font-weight:700;font-family:inherit;cursor:pointer;padding:0;position:relative}
+html[data-ds=neo] #dsw b{font-size:18px;color:var(--tx);font-weight:800}
+html[data-ds=neo] #dsw .w{box-shadow:inset 0 -3px 0 var(--g)}
+html[data-ds=neo] #dsw .a{box-shadow:inset 0 -3px 0 #a66bff}
+html[data-ds=neo] #dsw .h b{color:#ff6b6b}
+html[data-ds=neo] #dsw .td::after{content:"";position:absolute;top:6px;right:7px;width:5px;height:5px;border-radius:50%;background:var(--g)}
+html[data-ds=neo] #dsw .on{background:var(--g);color:var(--ink)}html[data-ds=neo] #dsw .on b{color:var(--ink)}html[data-ds=neo] #dsw .on.td::after{background:var(--ink)}
+html[data-ds=neo] .shift{justify-content:space-between!important;font-size:11px!important;font-weight:700!important;letter-spacing:.16em;color:var(--mu);margin-bottom:0!important}
+html[data-ds=neo] #tsp:not(:empty){display:inline-flex}
+html[data-ds=neo] #tlb{display:block;margin:12px 0}
+html[data-ds=neo] .ntt{position:relative;height:46px;border-radius:16px;background:rgba(255,255,255,.04);overflow:hidden}
+html[data-ds=neo] .ntt i{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,#34d399,#06b6d4)}
+html[data-ds=neo] .ntt i.o{background:var(--o)}
+html[data-ds=neo] .ntl{display:flex;justify-content:space-between;font-size:10px;color:var(--mu);font-weight:700;margin-top:6px}
+html[data-ds=neo] .times{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}
+html[data-ds=neo] .times .mid{display:none!important}
+html[data-ds=neo] .times>div{background:rgba(255,255,255,.05);border-radius:22px;padding:12px 8px;text-align:center;min-width:0}
+html[data-ds=neo] .times small{font-size:10.5px!important;letter-spacing:.14em!important;font-weight:700}
+html[data-ds=neo] input.tm{width:100%;max-width:none!important;font-size:40px!important;font-weight:800!important;letter-spacing:-.06em;background:none!important;border:0!important;padding:4px 0 0!important;text-align:center!important;color:var(--tx)!important;font-variant-numeric:tabular-nums;box-shadow:none!important;height:auto!important}
+html[data-ds=neo] #detail .bar,html[data-ds=neo] #detail .card>.leg{display:none!important}
+html[data-ds=neo] #detail .three{margin-top:10px}
+html[data-ds=neo] #detail .stat b{font-size:22px!important}
+html[data-ds=neo] .badge{font-weight:700}
+html[data-ds=neo] .abs button{background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.07)!important;border-radius:20px!important;box-shadow:none!important;font-weight:700}
+html[data-ds=neo] .abs button span{font-size:22px!important;margin-bottom:3px}
+html[data-ds=neo] .abs button.on{border-color:var(--g)!important;background:rgba(52,211,153,.1)!important}
+html[data-ds=neo] .abs button.on small{color:var(--g)!important}
+html[data-ds=neo] .act .add{height:54px}
+/* práca – zákazky */
+html[data-ds=neo] #pttl{display:block;margin:6px 4px 12px}
+html[data-ds=neo] .nttl small{display:block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--g);margin-bottom:6px}
+html[data-ds=neo] .nttl b{display:block;font-size:34px;font-weight:800;letter-spacing:-.045em;line-height:1}
+html[data-ds=neo] #prace>.card:has(#sq){border-radius:999px!important;padding:4px 16px!important}
+html[data-ds=neo] #sq{background:transparent!important;border:0!important;text-align:left!important}
+html[data-ds=neo] #ptop:not([hidden]){display:block}
+html[data-ds=neo] .ntr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 14px;border-radius:16px;background:rgba(255,255,255,.045);margin-top:8px;font-weight:600;font-size:13.5px}
+html[data-ds=neo] .ntr span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-ds=neo] .ntr em{font-style:normal;color:var(--g);font-weight:800;flex:none}
+html[data-ds=neo] .npg{height:7px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden;margin:7px 2px 0}
+html[data-ds=neo] .npg i{display:block;height:100%;border-radius:999px;background:var(--gr)}
+html[data-ds=neo] #pth{margin:18px 6px 8px!important}
+html[data-ds=neo] .pd{background:var(--gl)!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:20px!important;margin-bottom:8px}
+html[data-ds=neo] .pd.op{border-color:rgba(52,211,153,.5)!important}
+html[data-ds=neo] .ph{font-size:15px!important;font-weight:700!important;padding:13px 16px!important}
+/* prehľad */
+html[data-ds=neo] #pvw{display:block}
+html[data-ds=neo] #str{display:none!important}
+html[data-ds=neo] #other>.card.date{background:none!important;border:0!important;box-shadow:none!important;padding:0 2px!important;border-radius:0!important;margin:-6px 0 8px!important;gap:8px}
+html[data-ds=neo] #oyt{order:-1;text-align:left!important;font-size:72px!important;font-weight:900!important;letter-spacing:-.07em!important;line-height:1!important;padding-bottom:4px;background:linear-gradient(120deg,#fff,#34d399 55%,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+html[data-ds=neo] .oc{padding:16px!important}
+html[data-ds=neo] .oh b{font-size:16px!important;font-weight:800}
+html[data-ds=neo] .oi{font-size:20px!important}
+html[data-ds=neo] .ov{font-size:40px!important;letter-spacing:-.05em!important}
+html[data-ds=neo] .ov2{letter-spacing:-.03em}
+html[data-ds=neo] .ol2{border-radius:999px!important;font-size:11.5px!important;padding:6px 10px!important;background:rgba(255,255,255,.07)!important;font-weight:700}
+html[data-ds=neo] .ob{border-radius:999px!important;background:rgba(255,255,255,.07)!important}
+html[data-ds=neo] #pvh{display:block;text-align:center;font-size:12px;font-weight:600;color:var(--mu);margin:2px 0 6px;cursor:pointer}
+html[data-ds=neo] #pvh b{color:var(--tx)}
+/* nastavenia */
+html[data-ds=neo] #settings>.card{padding:14px 16px!important;margin-top:0!important;margin-bottom:10px!important}
+html[data-ds=neo] #settings>.card>h2{display:flex;align-items:center;gap:12px;font-size:15.5px!important;font-weight:700!important;letter-spacing:-.01em!important;text-transform:none!important;color:var(--tx)!important;margin:0 0 12px!important}
+html[data-ds=neo] #settings h2[data-si]::before{content:attr(data-si);width:34px;height:34px;border-radius:11px;background:rgba(52,211,153,.15);display:flex;align-items:center;justify-content:center;font-size:17px;flex:none}
+html[data-ds=neo] #settings>.card>h2+div[style*="font-size:12px"]{text-align:left!important;margin:-6px 0 12px 46px!important}
+html[data-ds=neo] #settings>.card[data-sg]{margin-top:30px!important;position:relative}
+html[data-ds=neo] #settings>.card[data-sg]::before{content:attr(data-sg);display:block!important;position:absolute;left:8px;top:-22px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+html[data-ds=neo][data-lg=hu] #settings>.card[data-sgh]::before{content:attr(data-sgh)}
+html[data-ds=neo] #nk{text-align:left!important}
+html[data-ds=neo] .card:has(.thg){display:none!important}
+/* polia, dialógy */
+html[data-ds=neo] input:not(.tm),html[data-ds=neo] select,html[data-ds=neo] textarea,html[data-ds=neo] .cs{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:16px!important;color:var(--tx)!important;box-shadow:none!important}
+html[data-ds=neo] input:focus,html[data-ds=neo] select:focus{border-color:var(--g)!important;outline:none}
+html[data-ds=neo] dialog{background:#0e1419!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:30px!important;box-shadow:0 40px 90px rgba(0,0,0,.8)!important;color:var(--tx)!important}
+html[data-ds=neo] dialog::backdrop{background:rgba(3,6,9,.6)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+html[data-ds=neo] dialog h2{font-size:20px!important;font-weight:800!important;letter-spacing:-.03em!important;text-transform:none!important;color:var(--tx)!important}
+html[data-ds=neo] .dpg .sel{background:var(--g)!important;border-color:var(--g)!important;color:var(--ink)!important}
+html[data-ds=neo] button:focus{outline:none}html[data-ds=neo] button:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+/* spodný dock */
+html[data-ds=neo] #nav{display:flex!important;align-items:center;justify-content:space-around;left:16px!important;right:16px!important;transform:none!important;width:auto!important;max-width:420px;margin:0 auto;bottom:max(6px,calc(env(safe-area-inset-bottom,0px) - 14px))!important;height:68px;padding:0 8px!important;border-radius:999px!important;background:rgba(16,24,30,.8)!important;border:1px solid rgba(255,255,255,.1)!important;border-top:1px solid rgba(255,255,255,.1)!important;backdrop-filter:blur(26px) saturate(1.5)!important;-webkit-backdrop-filter:blur(26px) saturate(1.5)!important;box-shadow:0 24px 50px rgba(0,0,0,.6)!important}
+html[data-ds=neo] #nav button{width:48px;height:48px!important;flex:none;border-radius:50%!important;background:transparent!important;color:#8e98a3!important;padding:0;box-shadow:none!important}
+html[data-ds=neo] #nav button.on{background:rgba(255,255,255,.11)!important;color:#fff!important}
+html[data-ds=neo] #nav button svg{width:24px;height:24px}
+html[data-ds=neo] #nav [data-t=d]{display:none!important}
+html[data-ds=neo] #nav [data-t=h]{order:1}html[data-ds=neo] #nav [data-t=w]{order:2}html[data-ds=neo] #nav #npl{order:3}html[data-ds=neo] #nav [data-t=o]{order:4}html[data-ds=neo] #nav [data-t=s]{order:5}
+html[data-ds=neo] #nav #npl{display:flex;width:62px;height:62px!important;margin-top:-30px;background:var(--gr)!important;color:var(--ink)!important;box-shadow:0 14px 34px -6px rgba(52,211,153,.6),0 0 0 6px #07090d!important}
+html[data-ds=neo] #npl svg{width:30px;height:30px;stroke-width:2.6}
+/* úvodná obrazovka, tutoriál */
+html[data-ds=neo] #splash{background:radial-gradient(60% 40% at 50% 40%,rgba(52,211,153,.18),transparent 70%),radial-gradient(130% 70% at 50% -12%,#12353f,#07090d 64%)!important}
+html[data-ds=neo] :is(#tutC,#dR) .bb{background:#0e1419!important;border:1px solid rgba(52,211,153,.55)!important;border-radius:26px!important;box-shadow:0 30px 70px rgba(0,0,0,.7)!important}
+html[data-ds=neo] :is(#tutC,#dR) .bt{color:var(--tx)!important;font-weight:800;letter-spacing:-.03em}
+html[data-ds=neo] #tutH{border-radius:24px!important}
+#wkc,#pvh,#ptop,#pttl,#dsw,#tlb,#tsp,#pvw,#nav #npl{display:none}
+html[data-ds=neo] #info{display:none!important}
+html[data-ds=neo] #cdn{display:none!important}
+html[data-ds=neo] .ncd{display:flex;justify-content:center;margin:0 0 4px}
+html[data-ds=neo] .ncd>div{flex:1;min-width:0;text-align:center;padding:2px 6px;display:flex;flex-direction:column;align-items:center;gap:2px}
+html[data-ds=neo] .ncd>div+div{border-left:1px solid rgba(255,255,255,.09)}
+html[data-ds=neo] .ncd .e{font-size:18px;line-height:1.1}
+html[data-ds=neo] .ncd b{font-size:17px;font-weight:800;letter-spacing:-.03em}
+html[data-ds=neo] .ncd small{font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);line-height:1.35;overflow-wrap:anywhere}
+
+html[data-ds=neo] #ihw{flex-direction:column;align-items:stretch;gap:0}
+html[data-ds=neo] body:not(:has(#work:not([hidden]) #home:not([hidden]))) #ntk{margin:10px 0 12px}
+html[data-ds=neo] #ihi{display:none!important}
+html[data-ds=neo] #ndt{display:block;margin:8px 4px 0;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
+html[data-ds=neo] #ntk{display:block;margin:10px 0 2px;height:34px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);overflow:hidden;cursor:pointer;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+html[data-ds=neo] #ntk .nt2{display:flex;width:max-content;height:100%;align-items:center;animation:ntk var(--ntd,30s) linear infinite}
+html[data-ds=neo] #ntk .nt2>span{display:flex;align-items:center;gap:10px;padding-right:28px;white-space:nowrap;font-size:13px;font-weight:600;color:var(--mu)}
+html[data-ds=neo] #ntk b{color:var(--tx);font-weight:800}
+html[data-ds=neo] #ntk svg{flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+html[data-ds=neo] #ntk i{font-style:normal;color:var(--g);opacity:.7}
+@keyframes ntk{to{transform:translateX(-50%)}}
+#ndt,#ntk{display:none}
+#dNeo{max-width:380px;width:calc(100% - 32px);padding:22px 20px 18px}
+#dNeo .nnI{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:conic-gradient(from 200deg,#34d399,#06b6d4 70%,rgba(255,255,255,.08) 70%);display:flex;align-items:center;justify-content:center;box-shadow:0 0 30px rgba(52,211,153,.45)}
+#dNeo .nnI i{width:48px;height:48px;border-radius:50%;background:#0e1419;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:22px}
+#dNeo h2{text-align:center;margin:0 0 8px}
+#dNeo p{margin:0;font-size:14px;line-height:1.5;color:var(--mu);text-align:center}
+#dNeo .nnS{margin-top:16px;padding:14px;border-radius:20px;background:rgba(255,255,255,.05)}
+#dNeo .nnS b{display:block;font-size:15px;margin-bottom:4px}
+#dNeo .nnS p{text-align:left;font-size:12.5px;margin-bottom:12px}
+#dNeo button:focus{outline:none!important;box-shadow:none}#dNeo .ok{width:100%;height:50px;margin-top:16px;font-size:16px}
+
+#splash .nsp{display:none}
+html[data-ds=neo] #splash>svg,html[data-ds=neo] #splash .ld{display:none!important}
+html[data-ds=neo] #splash{gap:30px}
+html[data-ds=neo] #splash::after{content:"";position:absolute;left:50%;top:50%;width:460px;height:460px;margin:-260px 0 0 -230px;border-radius:50%;background:radial-gradient(closest-side,rgba(52,211,153,.22),rgba(6,182,212,.08) 55%,transparent);z-index:-1;animation:nsb 2.6s ease-in-out infinite;pointer-events:none}
+@keyframes nsb{50%{transform:scale(1.12);opacity:.7}}
+html[data-ds=neo] #splash .nsp{display:block;position:relative;width:230px;height:230px;animation:nsi .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes nsi{from{opacity:0;transform:scale(.86)}}
+html[data-ds=neo] #splash .nsp svg{width:230px;height:230px;filter:none;overflow:visible}
+#splash .nsp .tr{fill:none;stroke:rgba(255,255,255,.07);stroke-width:12}
+#splash .nsp .tks line{stroke:rgba(255,255,255,.22);stroke-width:1.2;stroke-linecap:round;opacity:0;animation:spt .3s ease forwards}
+#splash .nsp .tks line.M{stroke:rgba(255,255,255,.6);stroke-width:2}
+#splash .nsp .ar,#splash .nsp .gw{fill:none;stroke:url(#nspg);stroke-width:12;stroke-linecap:round;stroke-dasharray:527.79;stroke-dashoffset:527.79;transform:rotate(-90deg);transform-origin:100px 100px;animation:nsa 1.25s cubic-bezier(.65,0,.25,1) .2s forwards}
+#splash .nsp .gw{filter:url(#nspf);opacity:.7}
+@keyframes nsa{to{stroke-dashoffset:0}}
+#splash .nsp .kn{fill:#fff;transform-origin:100px 100px;animation:nsk 1.25s cubic-bezier(.65,0,.25,1) .2s both}
+#splash .nsp .kn .kr{fill:none;stroke:#fff;stroke-opacity:.35;stroke-width:2}
+@keyframes nsk{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+#splash .nsp .nsc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+#splash .nsp .nsc b{font-size:44px;font-weight:800;letter-spacing:-.05em;color:#fff;font-variant-numeric:tabular-nums;line-height:1}
+#splash .nsp .nsc small{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#34d399}
+html[data-ds=neo] #splash .tt{font-size:12.5px!important;font-weight:700!important;letter-spacing:.34em!important;color:rgba(244,244,240,.7)!important}
+@media (prefers-reduced-motion:reduce){#splash .nsp,#splash .nsp *,html[data-ds=neo] #splash::after{animation:none!important}#splash .nsp .ar,#splash .nsp .gw{stroke-dashoffset:0}#splash .nsp .tks line{opacity:1}}
+
+
+/* výber dizajnu */
+.dsg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dsg button{display:flex;flex-direction:column;gap:10px;padding:10px;border-radius:20px;border:1px solid var(--bd);background:var(--card2);color:var(--tx);font:700 14px inherit;font-family:inherit;cursor:pointer;text-align:center}
+.dsg button.on{border-color:var(--g);box-shadow:0 0 0 1px var(--g)}
+.dsg .pv{display:block;height:92px;border-radius:14px;position:relative;overflow:hidden}
+.dsg .pv0{background:radial-gradient(120% 70% at 50% -10%,#12353f,#07090d 70%)}
+.dsg .pv0::before{content:"";position:absolute;left:10px;right:10px;top:12px;height:28px;border-radius:9px;background:linear-gradient(135deg,#34d399,#0d8f63)}
+.dsg .pv0::after{content:"";position:absolute;left:10px;right:10px;top:46px;height:36px;border-radius:9px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.dsg .pv1{background:radial-gradient(80% 60% at 0 0,rgba(52,211,153,.4),transparent 70%),radial-gradient(70% 60% at 100% 30%,rgba(6,182,212,.4),transparent 70%),#07090d}
+.dsg .pv1::before{content:"";position:absolute;left:50%;top:10px;width:44px;height:44px;transform:translateX(-50%) rotate(-30deg);border-radius:50%;border:6px solid #34d399;border-left-color:rgba(255,255,255,.12);border-bottom-color:#06b6d4}
+.dsg .pv1::after{content:"";position:absolute;left:14px;right:14px;bottom:9px;height:18px;border-radius:999px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.dsg small{display:block;font-size:11px;font-weight:600;color:var(--mu);margin-top:-6px}
+</style><script id="early">(function(){try{var d=document.documentElement,t=localStorage.getItem("pdth");var fs=localStorage.getItem("pdfs");if(fs)d.dataset.fs=fs;d.dataset.ds="neo";t="";if(t){d.dataset.th=t;if(t=="seasons"){var m=new Date().getMonth();d.dataset.season=m==11||m<2?"winter":m<5?"spring":m<8?"summer":"autumn"}}if(localStorage.getItem("pdlang")=="hu")d.dataset.lg="hu";if(localStorage.getItem("pdlang")===null&&localStorage.getItem("pd")===null&&localStorage.getItem("pdlim")===null)d.dataset.fresh="1"}catch(e){}})()</script></head><body><div id="splash" data-nt><div class="nsp" data-nt><svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="nspg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#06b6d4"/></linearGradient><filter id="nspf" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter></defs><circle class="tr" cx="100" cy="100" r="84"/><g class="tks"><line x1="100.0" y1="36.0" x2="100.0" y2="28.0" style="animation-delay:0.250s" class="M"/><line x1="117.6" y1="34.3" x2="118.6" y2="30.5" style="animation-delay:0.275s" class=""/><line x1="134.0" y1="41.1" x2="136.0" y2="37.6" style="animation-delay:0.300s" class=""/><line x1="148.1" y1="51.9" x2="150.9" y2="49.1" style="animation-delay:0.325s" class=""/><line x1="158.9" y1="66.0" x2="162.4" y2="64.0" style="animation-delay:0.350s" class=""/><line x1="165.7" y1="82.4" x2="169.5" y2="81.4" style="animation-delay:0.375s" class=""/><line x1="164.0" y1="100.0" x2="172.0" y2="100.0" style="animation-delay:0.400s" class="M"/><line x1="165.7" y1="117.6" x2="169.5" y2="118.6" style="animation-delay:0.425s" class=""/><line x1="158.9" y1="134.0" x2="162.4" y2="136.0" style="animation-delay:0.450s" class=""/><line x1="148.1" y1="148.1" x2="150.9" y2="150.9" style="animation-delay:0.475s" class=""/><line x1="134.0" y1="158.9" x2="136.0" y2="162.4" style="animation-delay:0.500s" class=""/><line x1="117.6" y1="165.7" x2="118.6" y2="169.5" style="animation-delay:0.525s" class=""/><line x1="100.0" y1="164.0" x2="100.0" y2="172.0" style="animation-delay:0.550s" class="M"/><line x1="82.4" y1="165.7" x2="81.4" y2="169.5" style="animation-delay:0.575s" class=""/><line x1="66.0" y1="158.9" x2="64.0" y2="162.4" style="animation-delay:0.600s" class=""/><line x1="51.9" y1="148.1" x2="49.1" y2="150.9" style="animation-delay:0.625s" class=""/><line x1="41.1" y1="134.0" x2="37.6" y2="136.0" style="animation-delay:0.650s" class=""/><line x1="34.3" y1="117.6" x2="30.5" y2="118.6" style="animation-delay:0.675s" class=""/><line x1="36.0" y1="100.0" x2="28.0" y2="100.0" style="animation-delay:0.700s" class="M"/><line x1="34.3" y1="82.4" x2="30.5" y2="81.4" style="animation-delay:0.725s" class=""/><line x1="41.1" y1="66.0" x2="37.6" y2="64.0" style="animation-delay:0.750s" class=""/><line x1="51.9" y1="51.9" x2="49.1" y2="49.1" style="animation-delay:0.775s" class=""/><line x1="66.0" y1="41.1" x2="64.0" y2="37.6" style="animation-delay:0.800s" class=""/><line x1="82.4" y1="34.3" x2="81.4" y2="30.5" style="animation-delay:0.825s" class=""/></g><circle class="gw" cx="100" cy="100" r="84"/><circle class="ar" cx="100" cy="100" r="84"/><g class="kn"><circle cx="100" cy="16" r="12" class="kr"/><circle cx="100" cy="16" r="7"/></g></svg><div class="nsc"><b id="nspT">--:--</b><small id="nspD"></small></div></div><svg viewBox="0 0 120 120"><circle class="rg" cx="60" cy="60" r="48"/><line class="tk" x1="60" y1="14" x2="60" y2="22" transform="rotate(0 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(30 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(60 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="22" transform="rotate(90 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(120 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(150 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="22" transform="rotate(180 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(210 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(240 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="22" transform="rotate(270 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(300 60 60)"/><line class="tk" x1="60" y1="14" x2="60" y2="19" transform="rotate(330 60 60)"/><line class="hh" x1="60" y1="60" x2="60" y2="38"/><line class="mh" x1="60" y1="60" x2="60" y2="27"/><circle class="cd" cx="60" cy="60" r="4.5"/></svg><div class="tt"><span class="sk">Pracovný denník</span><span class="hu">Munkanapló</span></div><div class="ld"><i></i></div></div><script>try{(function(){var n=new Date(),z=function(x){return(x<10?"0":"")+x},hu=localStorage.getItem("pdlang")=="hu";document.getElementById("nspT").textContent=z(n.getHours())+":"+z(n.getMinutes());document.getElementById("nspD").textContent=hu?["vasárnap","hétfő","kedd","szerda","csütörtök","péntek","szombat"][n.getDay()]+" · "+(n.getMonth()+1)+". "+n.getDate()+".":["Nedeľa","Pondelok","Utorok","Streda","Štvrtok","Piatok","Sobota"][n.getDay()]+" · "+n.getDate()+". "+(n.getMonth()+1)+"."})()}catch(e){}</script><div class="app">
 <div id="xb" hidden role="button">Exportuj si dáta!</div>
-<div id="ihw"><div id="ihi" data-nt></div></div><div id="ioh" data-nt hidden role="button"></div><div id="info" class="card" data-nt><div class="nd"><svg width="24" height="16" viewBox="0 0 24 16"><rect width="24" height="5.34" fill="#fff"/><rect y="5.33" width="24" height="5.34" fill="#0b4ea2"/><rect y="10.66" width="24" height="5.34" fill="#ee1c25"/><path d="M5 3.2h6.2v5.4c0 2.2-1.6 3.4-3.1 4C6.6 12 5 10.8 5 8.6z" fill="#ee1c25" stroke="#fff" stroke-width=".7"/><path d="M8.1 4.6v6.6M6.4 6.2h3.4M6.7 8h2.8" stroke="#fff" stroke-width=".8"/></svg><span id="nsk"></span></div><div class="tm" id="tm">--:--:--</div><div id="wx" data-nt hidden role="button" aria-label="Počasie"></div><div class="nd"><svg width="24" height="16" viewBox="0 0 24 16"><rect width="24" height="5.34" fill="#ce2939"/><rect y="5.33" width="24" height="5.34" fill="#fff"/><rect y="10.66" width="24" height="5.34" fill="#477050"/></svg><span id="nhu"></span></div></div>
-<div id="work"><div id="home"><div id="cdn" data-nt></div><div id="hi" data-nt hidden style="text-align:center;font-size:17px;font-weight:700;margin:-4px 0 12px"></div>
+<div id="ihw"><div id="ndt" data-nt></div><div id="ntk" data-nt role="button"></div><div id="ihi" data-nt></div></div><div id="ioh" data-nt hidden role="button"></div><div id="info" class="card" data-nt><div class="nd"><svg width="24" height="16" viewBox="0 0 24 16"><rect width="24" height="5.34" fill="#fff"/><rect y="5.33" width="24" height="5.34" fill="#0b4ea2"/><rect y="10.66" width="24" height="5.34" fill="#ee1c25"/><path d="M5 3.2h6.2v5.4c0 2.2-1.6 3.4-3.1 4C6.6 12 5 10.8 5 8.6z" fill="#ee1c25" stroke="#fff" stroke-width=".7"/><path d="M8.1 4.6v6.6M6.4 6.2h3.4M6.7 8h2.8" stroke="#fff" stroke-width=".8"/></svg><span id="nsk"></span></div><div class="tm" id="tm">--:--:--</div><div id="wx" data-nt hidden role="button" aria-label="Počasie"></div><div class="nd"><svg width="24" height="16" viewBox="0 0 24 16"><rect width="24" height="5.34" fill="#ce2939"/><rect y="5.33" width="24" height="5.34" fill="#fff"/><rect y="10.66" width="24" height="5.34" fill="#477050"/></svg><span id="nhu"></span></div></div>
+<div id="work"><div id="home"><div id="cdn" data-nt></div><div class="card" id="wkc" data-nt></div><div id="hi" data-nt hidden style="text-align:center;font-size:17px;font-weight:700;margin:-4px 0 12px"></div>
 <div class="card date"><button class="ic" id="mp">‹</button><span id="mt" style="flex:1;text-align:center"></span><button class="ic" id="mn">›</button></div>
 <div class="card"><div class="wk wh" id="wh"></div><div class="wk" id="cal"></div>
 <div class="leg" style="margin:12px 0 0;flex-wrap:wrap;gap:8px 14px"><span><i style="background:#34d399"></i>Odpracované</span><span><i style="background:var(--o)"></i>Nadčas</span><span><i style="background:#a66bff"></i>Dovolenka</span><span><i style="background:#38bdf8"></i>Lekár</span><span><i style="background:#f472b6"></i>Lekár+</span><span><i style="background:#facc15"></i>PN-ka</span><span><i style="background:#cbd5e1"></i>Poznámka</span><span><i style="background:#f87171"></i>Sviatok</span><span><i style="background:#7dd3fc"></i>Σ týždeň</span></div></div>
 <div class="card" id="obc" data-nt style="padding:12px"><a class="ok" id="obB" href="https://www.gratis.sk/obedy/cely-tyzden?idRestauracia=11" target="_blank" rel="noopener" style="display:block;box-sizing:border-box;width:100%;text-align:center;text-decoration:none;border-radius:14px;padding:13px 8px;font-size:15px;font-weight:700"></a></div>
 <div class="card" id="vln" hidden><h2>Poznámky</h2><div class="list" id="vlnl"></div></div>
-<div class="card" id="pay" data-nt></div><div class="card"><h2 style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><span>Súhrn mesiaca</span><small id="smt" style="color:var(--mu);font-weight:500;font-size:13px"></small></h2><div class="three" style="grid-template-columns:repeat(3,1fr);gap:8px"><div class="stat"><b style="color:#34d399" id="sh"></b><div>Odpracované</div></div><div class="stat"><b style="color:var(--o)" id="so"></b><div>Nadčas</div></div><div class="stat"><b style="color:#7dd3fc" id="sd"></b><div>Odpracované dni</div></div></div><button class="ok" onclick="openCmp('m')" style="width:100%;margin-top:16px">Porovnať mesiace</button></div><div class="card" id="yst"><h2 style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><span>Ročné štatistiky</span><small id="ysy" data-nt style="color:var(--mu);font-weight:500;font-size:13px"></small></h2><div class="three" style="grid-template-columns:repeat(3,1fr);gap:8px"><div class="stat"><b style="color:#34d399" id="yh"></b><div>Odpracované</div></div><div class="stat"><b style="color:var(--o)" id="yo"></b><div>Nadčas</div></div><div class="stat"><b style="color:#7dd3fc" id="yd"></b><div>Odpracované dni</div></div></div><div id="ych" style="margin-top:16px"></div><button class="ok" id="ycb" onclick="openCmp('y')" style="width:100%;margin-top:16px">Porovnať roky</button><button class="ok" id="wrB" data-nt type="button" onclick="wrOpen(cm.getFullYear())" style="width:100%;margin-top:10px;border:0;border-radius:14px;padding:14px 10px;font-size:16px;font-weight:800;font-family:inherit;background:linear-gradient(120deg,#7c3aed,#db2777,#f59e0b);color:#fff;box-shadow:0 6px 20px rgba(219,39,119,.3)"></button></div>
+<i id="payA" hidden></i><div class="card" id="pay" data-nt></div><div class="card"><h2 style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><span>Súhrn mesiaca</span><small id="smt" style="color:var(--mu);font-weight:500;font-size:13px"></small></h2><div class="three" style="grid-template-columns:repeat(3,1fr);gap:8px"><div class="stat"><b style="color:#34d399" id="sh"></b><div>Odpracované</div></div><div class="stat"><b style="color:var(--o)" id="so"></b><div>Nadčas</div></div><div class="stat"><b style="color:#7dd3fc" id="sd"></b><div>Odpracované dni</div></div></div><button class="ok" onclick="openCmp('m')" style="width:100%;margin-top:16px">Porovnať mesiace</button></div><i id="ysA" hidden></i><div class="card" id="yst"><h2 style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><span>Ročné štatistiky</span><small id="ysy" data-nt style="color:var(--mu);font-weight:500;font-size:13px"></small></h2><div class="three" style="grid-template-columns:repeat(3,1fr);gap:8px"><div class="stat"><b style="color:#34d399" id="yh"></b><div>Odpracované</div></div><div class="stat"><b style="color:var(--o)" id="yo"></b><div>Nadčas</div></div><div class="stat"><b style="color:#7dd3fc" id="yd"></b><div>Odpracované dni</div></div></div><div id="ych" style="margin-top:16px"></div><button class="ok" id="ycb" onclick="openCmp('y')" style="width:100%;margin-top:16px">Porovnať roky</button><button class="ok" id="wrB" data-nt type="button" onclick="wrOpen(ysY())" style="width:100%;margin-top:10px;border:0;border-radius:14px;padding:14px 10px;font-size:16px;font-weight:800;font-family:inherit;background:linear-gradient(120deg,#7c3aed,#db2777,#f59e0b);color:#fff;box-shadow:0 6px 20px rgba(219,39,119,.3)"></button></div><div id="pvh" data-nt role="button" onclick="document.querySelector('#nav [data-t=o]').click()"></div>
 </div>
 <div id="detail" hidden><header><button class="ic" id="prev">‹</button><h1>Pracovný denník</h1><span style="width:34px"></span></header>
-<div class="card date"><span id="dt"></span><span class="badge" id="bd">Odpracovaný deň</span></div>
+<div class="card date"><span id="dt"></span><span class="badge" id="bd">Odpracovaný deň</span></div><div id="dsw" data-nt></div>
 <div class="card">
- <div class="shift" style="justify-content:center">PRACOVNÁ ZMENA</div>
+ <div class="shift" style="justify-content:center">PRACOVNÁ ZMENA<span id="tsp" class="npill" data-nt></span></div><div id="tlb" data-nt></div>
  <div class="times"><div><small>ZAČIATOK</small><input type="text" readonly inputmode="none" class="tm" id="st" data-t="Začiatok" placeholder="--:--" style="cursor:pointer"></div><div class="mid">→<br><span id="tot"></span></div><div><small>KONIEC</small><input type="text" readonly inputmode="none" class="tm" id="en" data-t="Koniec" placeholder="--:--" style="cursor:pointer"></div></div>
  <div class="bar" id="bar"></div>
  <div class="leg"><span><i style="background:var(--g)"></i>Bežný čas</span><span><i style="background:var(--o)"></i>Nadčas</span></div>
@@ -556,8 +831,8 @@ html[data-ui=ios] header>.ic::before{content:"";display:block;width:13px;height:
 <div class="card"><h2>Poznámky</h2><div class="list" id="nt"></div></div><div class="card"><h2 style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><span>Zákazky <small style="color:var(--mu);font-weight:500;font-size:12px">· len informácia</small></span><span id="ordT" hidden style="color:var(--g);font-size:16px;font-weight:700"></span></h2><div class="list" id="ord"></div></div>
 <div class="abs" id="abs"></div>
 <div class="act"><button class="add" id="ba">Pridať zákazku</button></div></div>
-<div id="prace" hidden><div class="card" style="padding:10px 14px"><input type="search" id="sq" inputmode="numeric" placeholder="Vyhľadať číslo zákazky" autocomplete="off" style="text-align:center;font-size:15px;height:44px"></div><div id="pmc" class="card date"><button class="ic" id="pp">‹</button><span id="pt" style="flex:1;text-align:center"></span><button class="ic" id="pn">›</button></div><h2 id="pth" style="margin:6px 4px 10px;text-align:center">Zapísané zákazky</h2><div id="pl"></div></div><div id="odz" hidden data-nt><header><span style="width:34px"></span><h1 id="odh"></h1><span style="width:34px"></span></header><div class="card" id="lvc" data-nt></div><div class="card" id="str" data-nt></div></div></div>
-<div id="other" hidden><header><span style="width:34px"></span><h1>Informácie</h1><span style="width:34px"></span></header><div class="card date"><button class="ic" id="oy1">‹</button><span id="oyt" style="flex:1;text-align:center"></span><button class="ic" id="oy2">›</button></div><div id="ol"></div></div>
+<div id="prace" hidden><div id="pttl" class="nttl" data-nt></div><div class="card" style="padding:10px 14px"><input type="search" id="sq" inputmode="numeric" placeholder="Vyhľadať číslo zákazky" autocomplete="off" style="text-align:center;font-size:15px;height:44px"></div><div id="pmc" class="card date"><button class="ic" id="pp">‹</button><span id="pt" style="flex:1;text-align:center"></span><button class="ic" id="pn">›</button></div><div class="card" id="ptop" data-nt hidden></div><h2 id="pth" style="margin:6px 4px 10px;text-align:center">Zapísané zákazky</h2><div id="pl"></div></div><div id="odz" hidden data-nt><header><span style="width:34px"></span><h1 id="odh"></h1><span style="width:34px"></span></header><div class="card" id="lvc" data-nt></div><div class="card" id="str" data-nt></div></div></div>
+<div id="other" hidden><header><span style="width:34px"></span><h1>Informácie</h1><span style="width:34px"></span></header><div class="card date"><button class="ic" id="oy1">‹</button><span id="oyt" style="flex:1;text-align:center"></span><button class="ic" id="oy2">›</button></div><div id="pvw"></div><div id="ol"></div></div>
 <div id="cmp" hidden><header><button class="ic" onclick="closeCmp()" aria-label="Späť">‹</button><h1 id="cmH">Porovnanie rokov</h1><span style="width:40px"></span></header>
 <div class="card" style="padding:16px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><div><label id="cmLa" style="display:block;font-size:12px;color:var(--mu);margin-bottom:6px;text-align:center">Prvý rok</label><select id="cmA" class="cs"></select></div><div><label id="cmLb" style="display:block;font-size:12px;color:var(--mu);margin-bottom:6px;text-align:center">Druhý rok</label><select id="cmB" class="cs"></select></div></div></div>
 <div class="card" style="padding:16px"><div id="cmT" data-nt></div></div>
@@ -565,13 +840,14 @@ html[data-ui=ios] header>.ic::before{content:"";display:block;width:13px;height:
 <div style="height:30px"></div></div>
 <div id="wxv" data-nt hidden><div class="app"><header><button class="ic" id="wxBk" aria-label="Späť">‹</button><h1 id="wxT"></h1><span style="width:40px"></span></header><div id="wxB"></div></div></div>
 <div id="settings" hidden><header><button class="ic" onclick="closeSet()" aria-label="Späť">‹</button><h1>Nastavenia</h1><span style="width:40px"></span></header>
-<div class="card" style="padding:20px 16px"><h2 style="text-align:center;margin-bottom:14px">Jazyk</h2><div class="lg" id="lg" data-nt><button data-l="sk">Slovenčina</button><button data-l="hu">Magyar</button></div></div>
-<div class="card" style="padding:20px 16px;margin-top:16px"><h2 style="text-align:center;margin-bottom:6px">Prezývka</h2><div style="font-size:12px;color:var(--mu);text-align:center;margin-bottom:12px">Ako ťa má aplikácia oslovovať</div><input id="nk" maxlength="20" autocomplete="off" placeholder="Napr. Dávid" style="text-align:center"></div>
-<div class="card" style="padding:18px 16px;margin-top:16px"><h2 style="text-align:center;margin-bottom:12px">Vzhľad</h2><div class="thg"><button class="thb" data-th=""><i style="background:linear-gradient(135deg,#12353f,#34d399 60%,#06b6d4)"></i>Predvolený</button><button class="thb" data-th="starfield"><i style="background:linear-gradient(135deg,#05070b,#0e1620 55%,#ff7a2e)"></i>Starfield</button><button class="thb" data-th="seasons"><i style="background:linear-gradient(90deg,#8fd3ff 25%,#ff9ec7 25% 50%,#ffd23f 50% 75%,#e76f2e 75%)"></i>Ročné obdobia</button><button class="thb" data-th="elektro"><i style="background:linear-gradient(135deg,#0b121b 38%,#ffd400 38% 62%,#38bdf8 62%)"></i>Elektrikár</button></div></div>
-<div class="card" style="padding:20px 16px;margin-top:16px"><h2 style="text-align:center;margin-bottom:6px">Veľkosť písma</h2><div style="font-size:12px;color:var(--mu);text-align:center;margin-bottom:12px">Zväčší alebo zmenší texty v aplikácii.</div><div class="lg" id="fsg"><button data-f="s">Malé</button><button data-f="">Stredné</button><button data-f="l">Veľké</button></div></div>
-<div class="card" style="padding:20px 16px;margin-top:16px"><h2 style="text-align:center;margin-bottom:6px">Sezónne ozdoby</h2><div style="font-size:12px;color:var(--mu);text-align:center;margin-bottom:12px">V decembri sneží, v lete svieti slniečko na Domove.</div><div class="lg" id="dcg"><button data-d="1">Zapnuté</button><button data-d="0">Vypnuté</button></div></div>
-<div class="card" style="padding:20px 16px;margin-top:16px"><h2 style="text-align:center;margin-bottom:6px">Tutoriál</h2><div style="font-size:12px;color:var(--mu);text-align:center;margin-bottom:14px">Aplikácia ti krok za krokom vysvetlí všetky časti.</div><button class="ok" id="tutB" style="width:100%">Spustiť tutoriál</button></div>
-<div class="card" style="padding:20px 16px;margin-top:16px"><h2 style="text-align:center;margin-bottom:6px">Záloha dát</h2><div style="font-size:12px;color:var(--mu);text-align:center;margin-bottom:14px">Export uloží všetky dni do súboru. Na novom zariadení ho cez Import načítaš späť.</div><div class="mb"><button class="ok" id="bkE">Export</button><button class="cn" id="bkL">Import</button></div><input type="file" id="bkI" accept=".json,.txt,application/json,text/plain" hidden><div id="bkM" style="font-size:13px;text-align:center;min-height:18px;margin-top:10px"></div></div>
+<div class="card" data-sg="Všeobecné" data-sgh="Általános" style="padding:20px 16px"><h2 data-si="🌐" style="text-align:center;margin-bottom:14px">Jazyk</h2><div class="lg" id="lg" data-nt><button data-l="sk">Slovenčina</button><button data-l="hu">Magyar</button></div></div>
+
+
+<div class="card" style="padding:18px 16px;margin-top:16px"><h2 data-si="🎨" style="text-align:center;margin-bottom:12px">Vzhľad</h2><div class="thg"><button class="thb" data-th=""><i style="background:linear-gradient(135deg,#12353f,#34d399 60%,#06b6d4)"></i>Predvolený</button><button class="thb" data-th="starfield"><i style="background:linear-gradient(135deg,#05070b,#0e1620 55%,#ff7a2e)"></i>Starfield</button><button class="thb" data-th="seasons"><i style="background:linear-gradient(90deg,#8fd3ff 25%,#ff9ec7 25% 50%,#ffd23f 50% 75%,#e76f2e 75%)"></i>Ročné obdobia</button><button class="thb" data-th="elektro"><i style="background:linear-gradient(135deg,#0b121b 38%,#ffd400 38% 62%,#38bdf8 62%)"></i>Elektrikár</button></div></div>
+<div class="card" data-sg="Vzhľad" data-sgh="Megjelenés" style="padding:20px 16px;margin-top:16px"><h2 data-si="🔠" style="text-align:center;margin-bottom:6px">Veľkosť písma</h2><div style="font-size:12px;color:var(--mu);text-align:center;margin-bottom:12px">Zväčší alebo zmenší texty v aplikácii.</div><div class="lg" id="fsg"><button data-f="s">Malé</button><button data-f="">Stredné</button><button data-f="l">Veľké</button></div></div>
+<div class="card" style="padding:20px 16px;margin-top:16px"><h2 data-si="❄️" style="text-align:center;margin-bottom:6px">Sezónne ozdoby</h2><div style="font-size:12px;color:var(--mu);text-align:center;margin-bottom:12px">Na jar padajú lupienky, v lete svieti slniečko, na jeseň padá lístie a v decembri sneží.</div><div class="lg" id="dcg"><button data-d="1">Zapnuté</button><button data-d="0">Vypnuté</button></div></div>
+<div class="card" data-sg="Pomoc" data-sgh="Súgó" style="padding:20px 16px;margin-top:16px"><h2 data-si="🎓" style="text-align:center;margin-bottom:6px">Tutoriál</h2><div style="font-size:12px;color:var(--mu);text-align:center;margin-bottom:14px">Aplikácia ti krok za krokom vysvetlí všetky časti.</div><button class="ok" id="tutB" style="width:100%">Spustiť tutoriál</button></div>
+<div class="card" data-sg="Dáta" data-sgh="Adatok" style="padding:20px 16px;margin-top:16px"><h2 data-si="💾" style="text-align:center;margin-bottom:6px">Záloha dát</h2><div style="font-size:12px;color:var(--mu);text-align:center;margin-bottom:14px">Export uloží všetky dni do súboru. Na novom zariadení ho cez Import načítaš späť.</div><div class="mb"><button class="ok" id="bkE">Export</button><button class="cn" id="bkL">Import</button></div><input type="file" id="bkI" accept=".json,.txt,application/json,text/plain" hidden><div id="bkM" style="font-size:13px;text-align:center;min-height:18px;margin-top:10px"></div></div>
 <div id="ver" data-nt style="text-align:center;font-size:11px;color:var(--mu);opacity:.8;margin:6px 0 2px"></div><div data-nt style="text-align:center;font-size:11px;color:var(--mu);opacity:.8;margin:0 0 18px">Created by Dávid Jankovič</div>
 </div>
 </div>
@@ -594,6 +870,57 @@ html[data-ui=ios] header>.ic::before{content:"";display:block;width:13px;height:
 <dialog id="dP" data-nt><div class="date" style="display:flex;align-items:center;justify-content:space-between"><button class="ic" id="dPp">‹</button><b id="dPt" style="font-size:18px"></b><button class="ic" id="dPn">›</button></div><div class="dpg" id="dPg"></div><div class="dpl" id="dPl"></div><div class="mb" style="margin-top:12px"><button class="cn" id="dPx">✕</button></div></dialog><dialog id="dNw" data-nt><h2 id="dNwt"></h2><div id="dNwb" style="max-height:60vh;overflow:auto;-webkit-overflow-scrolling:touch"></div><div class="mb"><button class="ok" id="dNwo"></button></div></dialog>
 <dialog id="d4"><h2 id="d4t"></h2><div class="r2"><div><label>Dátum od</label><input type="text" readonly id="v1t" class="dpi" data-nt onclick="dpOpen('v1')"><input type="hidden" id="v1"></div><div><label>Dátum do</label><input type="text" readonly id="v2t" class="dpi" data-nt onclick="dpOpen('v2')"><input type="hidden" id="v2"></div></div><div class="r2" id="v34"><div><label>Čas od</label><input type="time" id="v3"></div><div><label>Čas do</label><input type="time" id="v4"></div></div><div id="vhw" hidden data-nt><label id="vhl"></label><select id="vh" style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card2);color:var(--tx);font-size:16px"></select></div><div id="v7w" hidden data-nt><label id="v7l"></label><select id="v7" style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card2);color:var(--tx);font-size:16px"></select><input type="text" id="v8" maxlength="40" style="margin-top:8px" hidden><label id="v9l" style="margin-top:10px;display:block"></label><input type="time" id="v9"><div id="v9s" style="font-size:11px;color:var(--mu);margin-top:4px"></div></div><div id="v5w" hidden><label>Poznámka</label><input type="text" id="v5" maxlength="80"></div><div id="v6w" hidden data-nt><label id="v6l"></label><select id="v6" style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card2);color:var(--tx);font-size:16px"></select></div><div class="mb"><button class="cn" autofocus onclick="d4.close()">Zrušiť</button><button class="ok" id="vs">Uložiť</button></div><div class="mb"><button class="cn" id="vx" style="color:#ff6b6b;border:1px solid #ff6b6b88;background:#ff6b6b1a;font-weight:700">Odstrániť</button></div></dialog>
 <script>
+function NEO(){return document.documentElement.dataset.ds=="neo"}
+function ncdH(){const c=document.querySelectorAll("#cdn .cd");if(!c.length)return"";return'<div class="ncd">'+[...c].map(x=>{const e=x.querySelector(".e"),b=x.querySelector("b"),t=x.querySelector("span");return`<div><span class="e">${e?e.textContent:""}</span><b>${b?b.textContent:""}</b><small>${t?t.textContent:""}</small></div>`}).join("")+"</div>"}
+function ncdR(){if(!NEO())return;const h=$("ioh");if(!h)return;const o=h.querySelector(".ncd"),n=ncdH();if(o)o.outerHTML=n;else{const d=h.querySelector(".ndl");if(d)d.insertAdjacentHTML("afterend",n)}}
+function ntkR(){const el=$("ntk"),dt=$("ndt");if(!el)return;if(!NEO()){el.innerHTML="";return}const hu=LG=="hu";try{dt.textContent=$("ihi").dataset.d||""}catch(e){}
+const fl=document.querySelectorAll("#info .nd svg"),it=[],sk=$("nsk"),hn=$("nhu"),T=x=>x?x.textContent.trim():"";
+if(sk){const l=T(sk.querySelector(".nl")),n=T(sk.querySelector(".nn"));it.push((fl[0]?fl[0].outerHTML:"")+(hu?"Ma névnap (SK): ":l+" ")+(n?"<b>"+n+"</b>":""))}
+try{if(wxD){const c=WXC[wxD.c]||WXC[wxD.c<4?wxD.c:3]||WXC[3],r=Math.round;it.push(`${wxD.d?c[0]:c[1]} <b>${r(wxD.t)}°</b> ${wxD.n?String(wxD.n).replace(/[<>&]/g,"")+" · ":""}↓${r(wxD.mn)}° ↑${r(wxD.mx)}° · ${c[hu?3:2]}`)}}catch(e){}
+if(hn){const l=T(hn.querySelector(".nl")),n=T(hn.querySelector(".nn"));it.push((fl[1]?fl[1].outerHTML:"")+l+" "+(n?"<b>"+n+"</b>":""))}
+const h=it.join("<i>•</i>");if(el.dataset.h===h)return;el.dataset.h=h;el.style.setProperty("--ntd",Math.max(18,Math.round(h.replace(/<[^>]+>/g,"").length*.32))+"s");el.innerHTML=`<div class="nt2"><span>${h}<i>•</i></span><span aria-hidden="true">${h}<i>•</i></span></div>`}
+
+const NVN={h:'<path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',w:'<rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',o:'<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>'};
+function neoSeg(d,c,off){let P=[[m(d.s),m(d.e)]];for(const x of d.b||[]){const[p,q]=String(x).split("-").map(v=>m(v));if(isNaN(p)||isNaN(q))continue;P=P.flatMap(([a,b])=>q<=a||p>=b?[[a,b]]:[[a,Math.min(b,p)],[Math.max(a,q),b]].filter(([u,v])=>v>u))}const cut=off?[]:[390,c.E],R=[];for(const[a,b]of P){const pts=[a,...cut.filter(x=>x>a&&x<b),b];for(let i=0;i<pts.length-1;i++){const u=pts[i],v=pts[i+1],md=(u+v)/2;R.push([u,v,off||md<390||md>=c.E])}}return R}
+function neoHero(d,t0,nm,ab,hu,lab,sub,cls,pct){const el=$("ioh");if(!el)return;const R=104,CC=2*Math.PI*R,fm=x=>String(Math.floor(x/60)).padStart(2,"0")+":"+String(x%60).padStart(2,"0"),A=x=>x/1440*2*Math.PI-Math.PI/2,Q=x=>x.toFixed(1);
+const arc=(a,b,col,op)=>{if(b-a<1)return"";const L=(b-a)/1440*CC;return`<circle cx="125" cy="125" r="${R}" fill="none" stroke="${col}" stroke-width="18" stroke-dasharray="${L.toFixed(2)} ${(CC-L).toFixed(2)}" transform="rotate(${(a/1440*360-90).toFixed(2)} 125 125)" opacity="${op}"/>`};
+let tk="";for(let h=0;h<24;h++){const a=A(h*60),M=h%6==0,r1=M?83:87;tk+=`<line x1="${Q(125+r1*Math.cos(a))}" y1="${Q(125+r1*Math.sin(a))}" x2="${Q(125+91*Math.cos(a))}" y2="${Q(125+91*Math.sin(a))}" stroke="rgba(255,255,255,${M?.5:.18})" stroke-width="${M?2:1.2}" stroke-linecap="round"/>`+(M?`<text x="${Q(125+73*Math.cos(a))}" y="${Q(125+73*Math.sin(a)+3.5)}" text-anchor="middle" fill="rgba(255,255,255,.45)" font-size="10" font-weight="700">${h}</text>`:"")}
+let arcs="",knob="",ctr="",cc="",nsub=sub,tag="",tc="",tiles="",live=false;
+const dd=x=>{x=Math.max(0,Math.round(x));const a=Math.floor(x/60),b=x%60;return a?a+"<small>h</small>"+(b?" "+b+"<small>m</small>":""):b+"<small>m</small>"};
+if(d&&d.s){const s=m(d.s),c=calc(d,t0),e=d.e?m(d.e):Math.max(c.E,s+60),off=isOff(t0);
+ for(const[u,v,ot]of neoSeg(Object.assign({},d,{e:fm(e)}),c,off)){const col=ot?"#fb923c":"url(#ngr)",dn=Math.min(v,Math.max(u,nm));arcs+=arc(u,dn,col,1)+arc(dn,v,col,.3)}
+ live=nm>=s&&nm<e;if(nm>=s&&nm<=e){const g=A(nm),x=Q(125+R*Math.cos(g)),y=Q(125+R*Math.sin(g));knob=`<circle cx="${x}" cy="${y}" r="15" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><circle cx="${x}" cy="${y}" r="9" fill="#fff"/>`}
+ if(nm<s){ctr=dd(s-nm);nsub=hu?"a műszak kezdetéig":"do začiatku zmeny";tag=(hu?"KEZDÉS ":"ZAČIATOK ")+d.s}
+ else if(nm<e){ctr=dd(e-nm);nsub=hu?"a műszak végéig":"do konca zmeny";tag=pct+(hu?" % KÉSZ":" % HOTOVO")}
+ else{const r=calc(Object.assign({},d,{e:fm(e)}),t0);ctr=dd(r.net);nsub=hu?"ma ledolgozva":"dnes odpracované";if(r.ot){tag="+ "+hm(r.ot)+(hu?" TÚLÓRA":" NADČAS");tc=" o"}else tag=hu?"KÉSZ ✓":"HOTOVO ✓"}
+ tiles=`<div class="nk3"><div><span>${hu?"Kezdés":"Začiatok"}</span><b>${d.s}</b></div><div><span>${hu?"Vége":"Koniec"}</span><b>${d.e||fm(e)}</b></div><div><span>${hu?"Túlóra":"Nadčas od"}</span><b class="o">${off?(hu?"egész":"celý deň"):fm(c.E)}</b></div></div>`}
+else{const AC=["#a66bff","#38bdf8","#f472b6","#facc15"];cc=" tx";
+ if(ab!==undefined){arcs=arc(0,1439.9,AC[ab],.85);ctr=`<span class="ne">${ABS[ab][1]}</span>${hu?["Szabadság","Orvos","Orvos+","Betegállomány"][ab]:ABS[ab][0]}`}
+ else if(isOff(t0)){arcs=arc(0,1439.9,"url(#ngr)",.35);ctr=`<span class="ne">😌</span>${holName(t0)||(hu?"Szabadnap":"Voľný deň")}`}
+ else ctr=`<span class="ne">＋</span>${hu?"Még nincs beírva":"Ešte nezapísané"}`}
+el.className="nh"+(cls?" "+cls:"");
+el.innerHTML=`<div class="nhd"><span>${lab}</span>${live?`<span class="nlv"><i></i>${hu?"élőben":"naživo"}</span>`:""}</div>${tiles}<div class="ndl"><svg viewBox="0 0 250 250" aria-hidden="true"><defs><linearGradient id="ngr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#06b6d4"/></linearGradient><filter id="ngl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter></defs><circle cx="125" cy="125" r="${R}" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="18"/>${tk}<g filter="url(#ngl)" opacity=".5">${arcs}</g>${arcs}${knob}</svg><div class="nct"><div class="nbg${cc}">${ctr}</div><div class="nsb">${nsub}</div>${tag?`<div class="ntg${tc}">${tag}</div>`:""}</div></div>${ncdH()}`;el.hidden=false}
+function wkRender(){const el=$("wkc");if(!el)return;if(true){el.innerHTML="";return}const hu=LG=="hu",n=new Date(),t0=new Date(n.getFullYear(),n.getMonth(),n.getDate()),m0=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()-(t0.getDay()+6)%7),AC=["#a66bff","#38bdf8","#f472b6","#facc15"],q=x=>String(Math.round(x/6)/10).replace(".",",");let tot=0,mx=600;const W=[];
+for(let i=0;i<7;i++){const dt=new Date(m0.getFullYear(),m0.getMonth(),m0.getDate()+i),r=store[dt.getFullYear()+"-"+(dt.getMonth()+1)+"-"+dt.getDate()],c=r?calc(r,dt):{net:0,ot:0},ab=r&&r.a?r.a.find(x=>x<4):undefined;W.push({dt,c,ab});tot+=c.net;mx=Math.max(mx,c.net)}
+el.innerHTML=`<div class="nhd2"><h2>${hu?"Ez a hét":"Tento týždeň"}</h2><span class="npill">${q(tot)} h</span></div><div class="nwk">`+W.map((x,i)=>{const td=x.dt.getTime()==t0.getTime(),rg=Math.max(0,x.c.net-x.c.ot);let b="";if(x.c.net)b=(x.c.ot?`<i class="o" style="height:${(x.c.ot/mx*100).toFixed(1)}%"></i>`:"")+(rg?`<i style="height:${(rg/mx*100).toFixed(1)}%"></i>`:"");else if(x.ab!==undefined)b=`<i style="height:100%;background:${AC[x.ab]};opacity:.5"></i>`;return`<button type="button" class="${td?"t":""}" onclick="openDay(${x.dt.getFullYear()},${x.dt.getMonth()},${x.dt.getDate()})"><span class="br">${b}</span><span class="hh">${x.c.net?q(x.c.net):x.ab!==undefined?ABS[x.ab][1]:"–"}</span><span class="dn">${NM[LG].hd[i]}</span></button>`}).join("")+"</div>"}
+function pvhR(){const el=$("pvh");if(el)el.innerHTML=LG=="hu"?"Fizetés, havi összesítő, éves statisztika és szint: <b>Áttekintés ›</b>":"Výplatu, súhrn mesiaca, ročné štatistiky a level nájdeš v <b>Prehľade ›</b>"}
+function ysY(){let Y=cm.getFullYear();if(NEO()){try{Y=oy}catch(e){}}return Y}
+function neoBars(items,P){const dn=$("ych").querySelector("svg");if(!dn)return;const mx=Math.max(1,...items.map(x=>x.v)),f=x=>P?(x>=1000?String(Math.round(x/100)/10).replace(".",",")+"k":Math.round(x)):Math.round(x);dn.parentNode.outerHTML=`<div class="nbars">${items.map(x=>`<div><b data-nt>${x.v>0?(P&&PH?"•":f(x.v)):""}</b><em><i class="${x.cur?"cur":""}" style="height:${x.v>0?Math.max(2,x.v/mx*100).toFixed(1):0}%"></i></em><span data-nt>${x.n.slice(0,1)}</span></div>`).join("")}</div>`}
+function neoPv(){if(!NEO())return;const h1=document.querySelector("#other header h1");if(h1)h1.textContent=LG=="hu"?"Áttekintés":"Prehľad";try{ystat()}catch(e){}try{lvRender()}catch(e){}try{strk()}catch(e){}}
+function ptopR(){const el=$("ptop"),tt=$("pttl");if(!el)return;const y=pm.getFullYear(),mo=pm.getMonth(),hu=LG=="hu",E=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),A={},f=x=>String(Math.round(x*10)/10).replace(".",",");let tot=0;
+for(let i=1;i<=31;i++){const d=store[y+"-"+(mo+1)+"-"+i];if(!d||!d.o)continue;for(const o of d.o){const h=+o.h||0,k=String(o.n||"").trim();if(!k)continue;tot+=h;if(!A[k]){const[a,c]=String(o.d||"").split(" – ");A[k]={h:0,t:(c&&c.trim())||String(a||"").split(", ")[0].trim()}}A[k].h+=h}}
+const L=Object.entries(A).sort((a,b)=>b[1].h-a[1].h).slice(0,5),mx=L.length&&L[0][1].h>0?L[0][1].h:1;
+if(tt)tt.innerHTML=`<small>${f(tot)} h ${hu?"megrendeléseken":"na zákazkách"}</small><b>${hu?"Megrendelések":"Zákazky"}</b>`;
+el.hidden=!NEO()||!L.length||!!$("sq").value.trim();
+el.innerHTML=`<h2>${hu?"Legtöbb óra":"Najviac hodín"}</h2>`+L.map(([k,v])=>`<div class="ntr"><span><b>${E(k)}</b>${v.t?" · "+E(v.t):""}</span><em>${f(v.h)} h</em></div><div class="npg"><i style="width:${(v.h/mx*100).toFixed(1)}%"></i></div>`).join("")}
+function neoDay(d,c){const w=$("dsw"),tl=$("tlb"),sp=$("tsp");if(!w||!tl||!sp)return;if(!NEO()){w.innerHTML=tl.innerHTML=sp.textContent="";return}const hu=LG=="hu",t0=new Date(day.getFullYear(),day.getMonth(),day.getDate()),m0=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()-(t0.getDay()+6)%7),n=new Date(),tk=new Date(n.getFullYear(),n.getMonth(),n.getDate()).getTime();let h="";
+for(let i=0;i<7;i++){const dt=new Date(m0.getFullYear(),m0.getMonth(),m0.getDate()+i),r=store[dt.getFullYear()+"-"+(dt.getMonth()+1)+"-"+dt.getDate()],wk=r&&calc(r,dt).net>0,ab=r&&r.a&&r.a.some(x=>x<4);h+=`<button type="button" class="${dt.getTime()==t0.getTime()?"on":""}${wk?" w":ab?" a":""}${holName(dt)?" h":""}${dt.getTime()==tk?" td":""}" onclick="openDay(${dt.getFullYear()},${dt.getMonth()},${dt.getDate()})"><span>${NM[LG].hd[i]}</span><b>${dt.getDate()}</b></button>`}
+w.innerHTML=h;let sg="";if(d.s&&d.e&&m(d.e)>m(d.s))for(const[u,v,ot]of neoSeg(d,c,isOff(day)))sg+=`<i class="${ot?"o":""}" style="left:${(u/14.4).toFixed(2)}%;width:${((v-u)/14.4).toFixed(2)}%"></i>`;
+tl.innerHTML=`<div class="ntt">${sg}</div><div class="ntl"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>`;sp.textContent=c.span?hm(c.span)+(hu?" bent":" v práci"):""}
+function neoLayout(){const on=NEO(),pv=$("pvw"),od=$("odz");if(!pv||!od)return;const mv=(id,to,bf)=>{const el=$(id);if(el&&el.parentNode!==to)to.insertBefore(el,bf||null)};
+const sc=$("sh")?$("sh").closest(".card"):null;if(on){mv("lvc",pv);mv("pay",pv);if(sc&&sc.parentNode!==pv)pv.appendChild(sc);mv("str",pv);mv("yst",pv)}else{mv("lvc",od);mv("str",od);const pa=$("payA");if(pa){mv("pay",pa.parentNode,pa.nextSibling);const py=$("pay");if(sc&&sc.parentNode!==pa.parentNode)py.parentNode.insertBefore(sc,py.nextSibling)}const a=$("ysA");if(a)mv("yst",a.parentNode,a.nextSibling)}
+const h1=document.querySelector("#other header h1");if(h1&&!on){h1.textContent="Informácie";try{walk(h1)}catch(e){}}
+try{uiNav()}catch(e){}if(on&&!od.hidden){try{document.querySelector('#nav [data-t="o"]').click()}catch(e){}}}
 function LSset(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 const $=i=>document.getElementById(i),DAYS=["Nedeľa","Pondelok","Utorok","Streda","Štvrtok","Piatok","Sobota"],
 MON=["januára","februára","marca","apríla","mája","júna","júla","augusta","septembra","októbra","novembra","decembra"],
@@ -608,7 +935,7 @@ const save=()=>{try{LSset("pd",JSON.stringify(store))}catch(e){}try{bdgSoon()}ca
 const m=t=>{const[a,b]=t.split(":").map(Number);return a*60+b},hm=x=>Math.floor(x/60)+" h"+(x%60?" "+x%60+" min":"");
 function oz(x){const e=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;"),[a,c]=(x.d||"").split(" – "),ps=(a||"").split(", ").map(t=>t.trim()).filter(Boolean),P=[`<b>${e(x.n)}</b>`,...ps.map(t=>`<span>${e(t)}</span>`)];if(c&&c.trim())P.push(`<span>${e(c.trim())}</span>`);return`<div class="oz" data-nt>${P.join('<i>–</i>')}</div>`}
 function render(){const d=D();$("dt").textContent=dtStr(day);
- const c=calc(d,day),span=c.span,net=c.net,ot=c.ot,nt=c.nt;
+ const c=calc(d,day),span=c.span,net=c.net,ot=c.ot,nt=c.nt;try{neoDay(d,c)}catch(e){}
  $("st").value=d.s||"";$("en").value=d.e||"";$("tot").textContent=hm(span);
  $("bd").textContent=holName(day)||(day.getDay()%6==0?"Víkend":"Pracovný deň");$("net").textContent=hm(net);$("ot").textContent=hm(ot);
  const sg=[[270,390,"var(--o)"],[390,c.E,"var(--g)"],[c.E,c.F,"var(--o)"]],st=[];let acc=0;if(span){const s0=m(d.s),e0=m(d.e);sg.forEach(([a,b,col])=>{const l=Math.max(0,Math.min(b,e0)-Math.max(a,s0));if(l){st.push(col+" "+acc/span*100+"% "+(acc+l)/span*100+"%");acc+=l}})}$("bar").style.background=(span&&isOff(day))?"var(--o)":st.length?"linear-gradient(90deg,"+st.join(",")+")":"var(--g)";
@@ -632,7 +959,7 @@ hu:{mon:["Január","Február","Március","Április","Május","Június","Július"
 let LG="sk";try{LG=localStorage.getItem("pdlang")||"sk";if(LG!="hu")LG="sk"}catch(e){}
 const mtl=(y,mo)=>LG=="hu"?y+". "+NM.hu.mon[mo].toLowerCase():NM[LG].mon[mo]+" "+y;
 const dtStr=dt=>{const n=NM[LG],d=dt.getDate(),y=dt.getFullYear(),mo=dt.getMonth();if(LG=="en")return n.day[dt.getDay()]+", "+n.mon[mo]+" "+d+", "+y;if(LG=="hu")return y+". "+n.mon[mo].toLowerCase()+" "+d+"., "+n.day[dt.getDay()].toLowerCase();return n.day[dt.getDay()]+", "+d+". "+n.monG[mo]+" "+y};
-const TR={"Poloha":["Location","Helyzet"],"Podľa polohy sa ukazuje počasie a názov obce":["Weather and place name are based on your location","Az időjárás és a település neve a helyzeted alapján jelenik meg"],"Prezývka":["Nickname","Becenév"],"Ako ťa má aplikácia oslovovať":["How the app should address you","Hogyan szólítson meg az app"],"Napr. Dávid":["E.g. David","Pl. Dávid"],"Tutoriál":["Tutorial","Bemutató"],"Spustiť tutoriál":["Start tutorial","Bemutató indítása"],"Aplikácia ti krok za krokom vysvetlí všetky časti.":["The app explains every part step by step.","Az app lépésről lépésre elmagyaráz minden részt."],"Elektrikár":["Electrician","Villanyszerelő"],"Rozhranie":["Interface","Felület"],"Farba":["Color","Szín"],"Hlavná farba tlačidiel a zvýraznení.":["Main color of buttons and highlights.","A gombok és kiemelések fő színe."],"Veľkosť písma":["Text size","Betűméret"],"Zväčší alebo zmenší texty v aplikácii.":["Makes text larger or smaller.","Nagyobb vagy kisebb szövegek az alkalmazásban."],"Malé":["Small","Kicsi"],"Stredné":["Medium","Közepes"],"Veľké":["Large","Nagy"],"Sezónne ozdoby":["Seasonal decorations","Évszakos díszek"],"V decembri sneží, v lete svieti slniečko na Domove.":["Snow in December, sunshine in summer on Home.","Decemberben havazik, nyáron süt a nap a Kezdőlapon."],"Zapnuté":["On","Be"],"Vypnuté":["Off","Ki"],"Klasické, iOS alebo Android vzhľad aplikácie.":["Classic, iOS or Android look.","Klasszikus, iOS vagy Android kinézet."],"Klasické":["Classic","Klasszikus"],"Nové":["New","Új"],"Ročné obdobia":["Seasons","Évszakok"],"Predvolený":["Default","Alapértelmezett"],"Ruža":["Rose","Rózsa"],"Futuro":["Futuristic","Futurisztikus"],"Pridať prestávku":["Add break","Szünet hozzáadása"],"Prestávka":["Break","Szünet"],"Príroda":["Nature","Természet"],"Matrix":["Matrix","Matrix"],"Vzhľad":["Appearance","Megjelenés"],"Exportuj si dáta!":["Export your data!","Exportáld az adataidat!"],"Záloha dát":["Data backup", "Adatmentés"],"Export uloží všetky dni do súboru. Na novom zariadení ho cez Import načítaš späť.":["Export saves all days to a file. On a new device, load it back with Import.", "Az exportálás az összes napot fájlba menti. Új eszközön az importálással töltheted vissza."],"Export":["Export", "Exportálás"],"Import":["Import", "Importálás"],"Export hotový ✓":["Export done ✓", "Exportálás kész ✓"],"Zrušené":["Cancelled", "Megszakítva"],"Export sa nepodaril":["Export failed", "Az exportálás nem sikerült"],"Súbor sa nepodarilo načítať":["Could not load the file", "A fájlt nem sikerült betölteni"],"Súbor sa nepodarilo prečítať":["Could not read the file", "A fájlt nem sikerült beolvasni"],"Piatková záloha":["Friday backup", "Pénteki mentés"],"Je piatok. Urob export dát, aby si o ne neprišiel, keby sa telefón alebo prehliadač vymazal.":["It's Friday. Export your data so you don't lose it if the phone or browser gets wiped.", "Péntek van. Exportáld az adataidat, hogy ne veszítsd el őket, ha a telefon vagy a böngésző törlődik."],"Neskôr":["Later", "Később"],"Exportovať":["Export", "Exportálás"],"Pracovný denník":["Work Diary","Munkanapló"],"Odpracované":["Worked","Ledolgozott"],"Nadčas":["Overtime","Túlóra"],"Dovolenka":["Vacation","Szabadság"],"Lekár":["Doctor","Orvos"],"Lekár+":["Doctor+","Orvos+"],"PN-ka":["Sick leave","Betegállomány"],"Sviatok":["Holiday","Ünnepnap"],"Σ týždeň":["Σ week","Σ hét"],"Súhrn mesiaca":["Month summary","Havi összegzés"],"Výplata":["Pay","Fizetés"],"Odpracované dni":["Days worked","Ledolgozott napok"],"Dnešný deň":["Today","Ma"],"PRACOVNÁ ZMENA":["WORK SHIFT","MŰSZAK"],"ZAČIATOK":["START","KEZDÉS"],"KONIEC":["END","VÉGE"],"Bežný čas":["Regular time","Normál idő"],"Čistý pracovný čas":["Net work time","Nettó munkaidő"],"Prestávky":["Breaks","Szünetek"],"Bez prestávok":["No breaks","Nincs szünet"],"Zákazky":["Orders","Megrendelések"],"· len informácia":["· info only","· csak tájékoztató"],"Žiadne zákazky":["No orders","Nincs megrendelés"],"Vyhľadať číslo zákazky":["Search order number","Megrendelésszám keresése"],"napr. 6,5":["e.g. 6.5","pl. 6,5"],"Nenašli sa žiadne zákazky":["No orders found","Nincs találat"],"Bez záznamu":["No entry","Nincs bejegyzés"],"Zaznamenané":["Recorded","Rögzítve"],"Pridať zákazku":["Add order","Megrendelés hozzáadása"],"Upraviť zákazku":["Edit order","Megrendelés szerkesztése"],"Pridať":["Add","Hozzáadás"],"Uložiť":["Save","Mentés"],"Zrušiť":["Cancel","Mégse"],"Odstrániť":["Delete","Törlés"],"Naozaj odstrániť?":["Really delete?","Biztosan törli?"],"Zavrieť":["Close","Bezárás"],"Číslo zákazky":["Order number","Megrendelés száma"],"Činnosť":["Activity","Tevékenység"],"Hodiny":["Hours","Órák"],"Dátum od":["Date from","Kezdő dátum"],"Dátum do":["Date to","Záró dátum"],"Čas od":["Time from","Kezdő idő"],"Čas do":["Time to","Záró idő"],"Dátum do musí byť po dátume od":["End date must be after the start date","A záró dátumnak a kezdő dátum után kell lennie"],"Zapísané zákazky":["Recorded orders","Rögzített megrendelések"],"Víkend":["Weekend","Hétvége"],"Pracovný deň":["Working day","Munkanap"],"Nastavenia":["Settings","Beállítások"],"Pracovný čas":["Working time","Munkaidő"],"Pracovná doba (hodiny za deň)":["Working time (hours per day)","Munkaidő (óra naponta)"],"Prestávka":["Break","Szünet"],"Spolu":["Total","Összesen"],"Naposledy použité":["Recently used","Legutóbb használt"],"Začiatok":["Start","Kezdés"],"Koniec":["End","Vége"],"OD":["FROM","TÓL"],"DO":["TO","IG"],"Prestávka od":["Break start","Szünet kezdete"],"Prestávka do":["Break end","Szünet vége"],"Vymazať":["Clear","Törlés"],"✓ Uložiť":["✓ Save","✓ Mentés"],"Informácie":["Information","Információk"],"Pracovná doba":["Working hours","Munkaidő"],"Hodiny za deň":["Hours per day","Órák naponta"],"Od":["From","Ettől"],"Do":["To","Eddig"],"Druhá prestávka 15:00–15:15 je pevná a pridáva sa automaticky.":["The second break 15:00–15:15 is fixed and added automatically.","A második szünet (15:00–15:15) fix, és automatikusan hozzáadódik."],"Počet dní (na rok)":["Number of days (per year)","Napok száma (évente)"],"Nastaviť dni":["Set days","Napok beállítása"],"Skenovanie dokumentu":["Scan document","Dokumentum szkennelése"],"Pridať do zoznamu":["Add to list","Hozzáadás a listához"],"Zoznam":["List","Lista"],"Pridať položku":["Add item","Tétel hozzáadása"],"Vymazať hotové":["Clear completed","Kész tételek törlése"],"Porovnať":["Compare","Összehasonlítás"],"Porovnať roky":["Compare years","Évek összehasonlítása"],"Porovnať mesiace":["Compare months","Hónapok összehasonlítása"],"Porovnanie mesiacov":["Month comparison","Hónapok összehasonlítása"],"Prvý mesiac":["First month","Első hónap"],"Druhý mesiac":["Second month","Második hónap"],"Porovnanie rokov":["Year comparison","Évek összehasonlítása"],"Prvý rok":["First year","Első év"],"Druhý rok":["Second year","Második év"],"Rozdiel":["Difference","Különbség"],"Slovné zhrnutie":["Summary","Összefoglaló"],"Hodiny po mesiacoch":["Hours by month","Órák havonta"],"Podľa kategórií":["By category","Kategóriák szerint"],"Podľa mesiacov":["By month","Hónapok szerint"],"Ročné štatistiky":["Yearly statistics","Éves statisztika"],"Žiadne záznamy":["No records","Nincs bejegyzés"],"Pred používaním appky":["Before using the app","Az app használata előtt"],"Poznámky":["Notes","Jegyzetek"],"Žiadne poznámky":["No notes","Nincsenek jegyzetek"],"Poznámka":["Note","Megjegyzés"],"Max. dní na rok":["Max days per year","Max. nap évente"],"Zostáva dní":["Days left","Hátralévő napok"],"Počet dní, ktoré ti ešte ostávajú":["Number of days you have left","Hány nap maradt még"],"Nastavte počet dní dovolenky":["Set your number of vacation days","Állítsa be a szabadságnapok számát"],"Notifikácie":["Notifications","Értesítések"],"Pripomienka zápisu zmeny":["Shift entry reminder","Műszak-rögzítési emlékeztető"],"Čas pripomienky":["Reminder time","Emlékeztető ideje"],"Vyskúšať notifikáciu":["Test notification","Értesítés kipróbálása"],"Pripomienka príde v pracovné dni, ak nemáte zapísanú zmenu. Funguje, keď je aplikácia otvorená.":["The reminder arrives on working days if no shift is logged. It works while the app is open.","Az emlékeztető munkanapokon érkezik, ha nincs rögzített műszak. Csak megnyitott alkalmazásnál működik."],"Jazyk":["Language","Nyelv"],"Notifikácie nie sú v tomto prehliadači podporované":["Notifications are not supported in this browser","Ez a böngésző nem támogatja az értesítéseket"],"Notifikácie sú v prehliadači zablokované":["Notifications are blocked in the browser","Az értesítések le vannak tiltva a böngészőben"],"Nezabudnite zapísať dnešnú zmenu":["Don't forget to log today's shift","Ne felejtse el rögzíteni a mai műszakot"],"Skryť klávesnicu":["Hide keyboard","Billentyűzet elrejtése"],
+const TR={"Poloha":["Location","Helyzet"],"Podľa polohy sa ukazuje počasie a názov obce":["Weather and place name are based on your location","Az időjárás és a település neve a helyzeted alapján jelenik meg"],"Prezývka":["Nickname","Becenév"],"Ako ťa má aplikácia oslovovať":["How the app should address you","Hogyan szólítson meg az app"],"Napr. Dávid":["E.g. David","Pl. Dávid"],"Tutoriál":["Tutorial","Bemutató"],"Spustiť tutoriál":["Start tutorial","Bemutató indítása"],"Aplikácia ti krok za krokom vysvetlí všetky časti.":["The app explains every part step by step.","Az app lépésről lépésre elmagyaráz minden részt."],"Elektrikár":["Electrician","Villanyszerelő"],"Dizajn":["Design","Dizájn"],"Rozhranie":["Interface","Felület"],"Farba":["Color","Szín"],"Hlavná farba tlačidiel a zvýraznení.":["Main color of buttons and highlights.","A gombok és kiemelések fő színe."],"Veľkosť písma":["Text size","Betűméret"],"Zväčší alebo zmenší texty v aplikácii.":["Makes text larger or smaller.","Nagyobb vagy kisebb szövegek az alkalmazásban."],"Malé":["Small","Kicsi"],"Stredné":["Medium","Közepes"],"Veľké":["Large","Nagy"],"Sezónne ozdoby":["Seasonal decorations","Évszakos díszek"],"Na jar padajú lupienky, v lete svieti slniečko, na jeseň padá lístie a v decembri sneží.":["Petals in spring, sun in summer, leaves in autumn, snow in December.","Tavasszal szirmok hullanak, nyáron süt a nap, ősszel levelek hullanak, decemberben havazik."],"Zapnuté":["On","Be"],"Vypnuté":["Off","Ki"],"Klasické, iOS alebo Android vzhľad aplikácie.":["Classic, iOS or Android look.","Klasszikus, iOS vagy Android kinézet."],"Klasické":["Classic","Klasszikus"],"Nové":["New","Új"],"Ročné obdobia":["Seasons","Évszakok"],"Predvolený":["Default","Alapértelmezett"],"Ruža":["Rose","Rózsa"],"Futuro":["Futuristic","Futurisztikus"],"Pridať prestávku":["Add break","Szünet hozzáadása"],"Prestávka":["Break","Szünet"],"Príroda":["Nature","Természet"],"Matrix":["Matrix","Matrix"],"Vzhľad":["Appearance","Megjelenés"],"Exportuj si dáta!":["Export your data!","Exportáld az adataidat!"],"Záloha dát":["Data backup", "Adatmentés"],"Export uloží všetky dni do súboru. Na novom zariadení ho cez Import načítaš späť.":["Export saves all days to a file. On a new device, load it back with Import.", "Az exportálás az összes napot fájlba menti. Új eszközön az importálással töltheted vissza."],"Export":["Export", "Exportálás"],"Import":["Import", "Importálás"],"Export hotový ✓":["Export done ✓", "Exportálás kész ✓"],"Zrušené":["Cancelled", "Megszakítva"],"Export sa nepodaril":["Export failed", "Az exportálás nem sikerült"],"Súbor sa nepodarilo načítať":["Could not load the file", "A fájlt nem sikerült betölteni"],"Súbor sa nepodarilo prečítať":["Could not read the file", "A fájlt nem sikerült beolvasni"],"Piatková záloha":["Friday backup", "Pénteki mentés"],"Je piatok. Urob export dát, aby si o ne neprišiel, keby sa telefón alebo prehliadač vymazal.":["It's Friday. Export your data so you don't lose it if the phone or browser gets wiped.", "Péntek van. Exportáld az adataidat, hogy ne veszítsd el őket, ha a telefon vagy a böngésző törlődik."],"Neskôr":["Later", "Később"],"Exportovať":["Export", "Exportálás"],"Pracovný denník":["Work Diary","Munkanapló"],"Odpracované":["Worked","Ledolgozott"],"Nadčas":["Overtime","Túlóra"],"Dovolenka":["Vacation","Szabadság"],"Lekár":["Doctor","Orvos"],"Lekár+":["Doctor+","Orvos+"],"PN-ka":["Sick leave","Betegállomány"],"Sviatok":["Holiday","Ünnepnap"],"Σ týždeň":["Σ week","Σ hét"],"Súhrn mesiaca":["Month summary","Havi összegzés"],"Výplata":["Pay","Fizetés"],"Odpracované dni":["Days worked","Ledolgozott napok"],"Dnešný deň":["Today","Ma"],"PRACOVNÁ ZMENA":["WORK SHIFT","MŰSZAK"],"ZAČIATOK":["START","KEZDÉS"],"KONIEC":["END","VÉGE"],"Bežný čas":["Regular time","Normál idő"],"Čistý pracovný čas":["Net work time","Nettó munkaidő"],"Prestávky":["Breaks","Szünetek"],"Bez prestávok":["No breaks","Nincs szünet"],"Zákazky":["Orders","Megrendelések"],"· len informácia":["· info only","· csak tájékoztató"],"Žiadne zákazky":["No orders","Nincs megrendelés"],"Vyhľadať číslo zákazky":["Search order number","Megrendelésszám keresése"],"napr. 6,5":["e.g. 6.5","pl. 6,5"],"Nenašli sa žiadne zákazky":["No orders found","Nincs találat"],"Bez záznamu":["No entry","Nincs bejegyzés"],"Zaznamenané":["Recorded","Rögzítve"],"Pridať zákazku":["Add order","Megrendelés hozzáadása"],"Upraviť zákazku":["Edit order","Megrendelés szerkesztése"],"Pridať":["Add","Hozzáadás"],"Uložiť":["Save","Mentés"],"Zrušiť":["Cancel","Mégse"],"Odstrániť":["Delete","Törlés"],"Naozaj odstrániť?":["Really delete?","Biztosan törli?"],"Zavrieť":["Close","Bezárás"],"Číslo zákazky":["Order number","Megrendelés száma"],"Činnosť":["Activity","Tevékenység"],"Hodiny":["Hours","Órák"],"Dátum od":["Date from","Kezdő dátum"],"Dátum do":["Date to","Záró dátum"],"Čas od":["Time from","Kezdő idő"],"Čas do":["Time to","Záró idő"],"Dátum do musí byť po dátume od":["End date must be after the start date","A záró dátumnak a kezdő dátum után kell lennie"],"Zapísané zákazky":["Recorded orders","Rögzített megrendelések"],"Víkend":["Weekend","Hétvége"],"Pracovný deň":["Working day","Munkanap"],"Nastavenia":["Settings","Beállítások"],"Pracovný čas":["Working time","Munkaidő"],"Pracovná doba (hodiny za deň)":["Working time (hours per day)","Munkaidő (óra naponta)"],"Prestávka":["Break","Szünet"],"Spolu":["Total","Összesen"],"Naposledy použité":["Recently used","Legutóbb használt"],"Začiatok":["Start","Kezdés"],"Koniec":["End","Vége"],"OD":["FROM","TÓL"],"DO":["TO","IG"],"Prestávka od":["Break start","Szünet kezdete"],"Prestávka do":["Break end","Szünet vége"],"Vymazať":["Clear","Törlés"],"✓ Uložiť":["✓ Save","✓ Mentés"],"Informácie":["Information","Információk"],"Pracovná doba":["Working hours","Munkaidő"],"Hodiny za deň":["Hours per day","Órák naponta"],"Od":["From","Ettől"],"Do":["To","Eddig"],"Druhá prestávka 15:00–15:15 je pevná a pridáva sa automaticky.":["The second break 15:00–15:15 is fixed and added automatically.","A második szünet (15:00–15:15) fix, és automatikusan hozzáadódik."],"Počet dní (na rok)":["Number of days (per year)","Napok száma (évente)"],"Nastaviť dni":["Set days","Napok beállítása"],"Skenovanie dokumentu":["Scan document","Dokumentum szkennelése"],"Pridať do zoznamu":["Add to list","Hozzáadás a listához"],"Zoznam":["List","Lista"],"Pridať položku":["Add item","Tétel hozzáadása"],"Vymazať hotové":["Clear completed","Kész tételek törlése"],"Porovnať":["Compare","Összehasonlítás"],"Porovnať roky":["Compare years","Évek összehasonlítása"],"Porovnať mesiace":["Compare months","Hónapok összehasonlítása"],"Porovnanie mesiacov":["Month comparison","Hónapok összehasonlítása"],"Prvý mesiac":["First month","Első hónap"],"Druhý mesiac":["Second month","Második hónap"],"Porovnanie rokov":["Year comparison","Évek összehasonlítása"],"Prvý rok":["First year","Első év"],"Druhý rok":["Second year","Második év"],"Rozdiel":["Difference","Különbség"],"Slovné zhrnutie":["Summary","Összefoglaló"],"Hodiny po mesiacoch":["Hours by month","Órák havonta"],"Podľa kategórií":["By category","Kategóriák szerint"],"Podľa mesiacov":["By month","Hónapok szerint"],"Ročné štatistiky":["Yearly statistics","Éves statisztika"],"Žiadne záznamy":["No records","Nincs bejegyzés"],"Pred používaním appky":["Before using the app","Az app használata előtt"],"Poznámky":["Notes","Jegyzetek"],"Žiadne poznámky":["No notes","Nincsenek jegyzetek"],"Poznámka":["Note","Megjegyzés"],"Max. dní na rok":["Max days per year","Max. nap évente"],"Zostáva dní":["Days left","Hátralévő napok"],"Počet dní, ktoré ti ešte ostávajú":["Number of days you have left","Hány nap maradt még"],"Nastavte počet dní dovolenky":["Set your number of vacation days","Állítsa be a szabadságnapok számát"],"Notifikácie":["Notifications","Értesítések"],"Pripomienka zápisu zmeny":["Shift entry reminder","Műszak-rögzítési emlékeztető"],"Čas pripomienky":["Reminder time","Emlékeztető ideje"],"Vyskúšať notifikáciu":["Test notification","Értesítés kipróbálása"],"Pripomienka príde v pracovné dni, ak nemáte zapísanú zmenu. Funguje, keď je aplikácia otvorená.":["The reminder arrives on working days if no shift is logged. It works while the app is open.","Az emlékeztető munkanapokon érkezik, ha nincs rögzített műszak. Csak megnyitott alkalmazásnál működik."],"Jazyk":["Language","Nyelv"],"Notifikácie nie sú v tomto prehliadači podporované":["Notifications are not supported in this browser","Ez a böngésző nem támogatja az értesítéseket"],"Notifikácie sú v prehliadači zablokované":["Notifications are blocked in the browser","Az értesítések le vannak tiltva a böngészőben"],"Nezabudnite zapísať dnešnú zmenu":["Don't forget to log today's shift","Ne felejtse el rögzíteni a mai műszakot"],"Skryť klávesnicu":["Hide keyboard","Billentyűzet elrejtése"],
 };
 const TS=[["využitých hodín z maxima na rok",["hours used of the yearly maximum","felhasznált óra az éves maximumból"]],["využitých dní z maxima na rok",["days used of the yearly maximum","felhasznált nap az éves maximumból"]],["dní PN-ky v roku",["sick-leave days this year","betegállományos nap idén"]],["dní zostáva · využité",["days left · used","nap maradt · felhasznált"]],["Zákazka č.",["Order no.","Megrendelés sz."]]].sort((a,b)=>b[0].length-a[0].length);
 const TX=[[/Import hotový ✓ \((\d+) dní\)/g,["Import done ✓ ($1 days)","Importálás kész ✓ ($1 nap)"]],[/(\d+) z (\d+)/g,["$1 of $2","$1 / $2"]],[/\(\+ (\d+) prenesených\)/g,["(+ $1 carried over)","(+ $1 átvitt)"]]];
@@ -690,7 +1017,7 @@ const d=document.createElement("div");d.id="lp";d.setAttribute("data-nt","");d.s
 d.innerHTML=`<div style="font-size:22px;font-weight:800;text-align:center;line-height:1.3">Vyber jazyk<div style="font-size:15px;font-weight:600;color:var(--mu);margin-top:4px">Válassz nyelvet</div></div><div style="display:flex;flex-direction:column;gap:12px;width:100%;max-width:320px;margin-top:14px">`+[["sk","🇸🇰","Slovenčina"],["hu","🇭🇺","Magyar"]].map(([c,fl,n])=>`<button type="button" data-l="${c}" style="display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:20px;border:1px solid var(--bd);background:var(--card2);color:var(--tx);font:700 18px inherit;font-family:inherit"><span style="font-size:30px">${fl}</span>${n}</button>`).join("")+"</div>";
 document.body.appendChild(d);requestAnimationFrame(()=>d.style.opacity=1);
 d.querySelectorAll("button").forEach(b=>b.onclick=()=>{setLang(b.dataset.l);d.style.opacity=0;setTimeout(()=>{d.remove();},360)})}
-function openSet(){langBtns();try{accRender();fsRender();dcRender()}catch(e){}$("work").hidden=true;$("other").hidden=true;$("detail").hidden=true;$("settings").hidden=false;setTab("s");curT="s";anim($("settings"),1);scrollTo(0,0)}
+function openSet(){langBtns();try{dsRender()}catch(e){}try{accRender();fsRender();dcRender()}catch(e){}$("work").hidden=true;$("other").hidden=true;$("detail").hidden=true;$("settings").hidden=false;setTab("s");curT="s";anim($("settings"),1);scrollTo(0,0)}
 function closeSet(){$("settings").hidden=true;$("nav").hidden=false;$("work").hidden=false;for(const k in VWS)$(VWS[k]).hidden=k!="h";$("other").hidden=true;setTab("h");curT="h";anim($("work"),-1);render();home();scrollTo(0,0)}
 
 
@@ -740,26 +1067,28 @@ function hiRender(){const el=$("hi");if(!el)return;const n=nick();if(!n){el.hidd
 const TUT=[
 ["h",null,["Vitaj v appke","Üdv az appban"],["Krátko ti ukážem, čo všetko appka vie. Ďalej prejdeš tlačidlom, kedykoľvek môžeš skončiť.","Röviden megmutatom, mit tud az app. A gombbal lépsz tovább, bármikor kiléphetsz."]],
 ["h","#ioh",["Dnešná zmena","Mai műszak"],["Karta ukazuje dnešnú zmenu: od kedy do kedy, koľko z nej už prešlo (krúžok) a kedy začína nadčas. Ťuknutím na kartu alebo na tlačidlo + Zapísať deň dole otvoríš dnešný deň.","A kártya a mai műszakot mutatja: mettől meddig, mennyi telt el belőle (kör) és mikor kezdődik a túlóra. A kártyára vagy a lenti + gombra koppintva megnyílik a mai nap."]],
-["h","#cdn",["Odpočítavanie","Visszaszámlálás"],["Hore vidíš, koľko dní ostáva do víkendu, najbližšieho sviatku, dovolenky a v decembri aj do Vianoc. ","Fent látod, hány nap van hátra a hétvégéig, a következő ünnepig, a szabadságig, decemberben pedig karácsonyig."]],
-["h","#wx",["Počasie","Időjárás"],["Počasie pre Komárno: ikonka, aktuálna teplota a minimum ↓ a maximum ↑ dňa. Ťuknutím sa otvorí podrobná predpoveď na 24 hodín a 7 dní.","Komárno időjárása: ikon, aktuális hőmérséklet, a nap minimuma ↓ és maximuma ↑. Koppintásra részletes 24 órás és 7 napos előrejelzés nyílik."]],
+["h","#cdn",["Odpočítavanie","Visszaszámlálás"],["Hore vidíš, koľko dní ostáva do víkendu, najbližšieho sviatku, dovolenky a v decembri aj do Vianoc. ","Fent látod, hány nap van hátra a hétvégéig, a következő ünnepig, a szabadságig, decemberben pedig karácsonyig."],()=>!NEO()],
+["h","#wx",["Počasie","Időjárás"],["Počasie pre Komárno: ikonka, aktuálna teplota a minimum ↓ a maximum ↑ dňa. Ťuknutím sa otvorí podrobná predpoveď na 24 hodín a 7 dní.","Komárno időjárása: ikon, aktuális hőmérséklet, a nap minimuma ↓ és maximuma ↑. Koppintásra részletes 24 órás és 7 napos előrejelzés nyílik."],()=>!NEO()],
+["h","#ntk",["Meniny a počasie","Névnap és időjárás"],["Pás pod dátumom dookola ukazuje, kto má dnes meniny na Slovensku a v Maďarsku, a počasie pre Komárno. Ťuknutím sa otvorí podrobná predpoveď.","A dátum alatti sáv körbe mutatja, ki ünnepli ma a névnapját Szlovákiában és Magyarországon, valamint Komárom időjárását. Koppintásra részletes előrejelzés nyílik."],()=>NEO()],
 ["h","#cal",["Kalendár","Naptár"],["Ťukni na deň a zapíš začiatok, koniec, prestávky a zákazky. Číslo zákazky, POZ a činnosť sa píšu veľkými písmenami. Pridať môžeš aj Dovolenku, Lekára, PN-ku alebo viac Poznámok, ktoré sa dajú opakovať (iba raz, denne, týždenne, mesačne, ročne). Farby dní vysvetľuje legenda pod kalendárom.","Koppints egy napra, és rögzítsd a kezdést, végét, szüneteket és megrendeléseket. A megrendelésszám, a POZ és a tevékenység nagybetűvel íródik. Felvehetsz szabadságot, orvost, betegszabadságot vagy több jegyzetet, amelyek ismételhetők (egyszer, naponta, hetente, havonta, évente). A színeket a naptár alatti jelmagyarázat mutatja."]],
 ["h","#obc",["Obedy","Ebédek"],["Tlačidlo otvorí stránku gratis.sk s denným menu reštaurácie Fiesta.","A gomb megnyitja a gratis.sk oldalt a Fiesta étterem napi menüjével."]],
 ["h","#pay",["Výplata v čistom","Nettó fizetés"],["Zapíš výplatu za mesiac. Ukazuje sa vždy výplata za predchádzajúci mesiac. Ikonka oka skryje sumy všade v appke.","Rögzítsd a havi fizetést. Mindig az előző hónap fizetése látszik. A szem ikon mindenhol elrejti az összegeket."]],
 ["h",()=>$("sh").closest(".card"),["Súhrn mesiaca","Havi összesítő"],["Odpracované hodiny, nadčasy a dni vybraného mesiaca. Tlačidlom dole porovnáš mesiace.","A kiválasztott hónap ledolgozott óráit, túlóráit és napjait mutatja. Az alsó gombbal hónapokat hasonlíthatsz össze."]],
-["h","#yst",["Ročné štatistiky","Éves statisztika"],["Súčty za celý rok, graf po mesiacoch a porovnanie rokov. Tlačidlo Tvoj rok spustí animované zhrnutie roka, na konci decembra sa ukáže samo.","Az egész év összegei, havi grafikon és évek összehasonlítása. A „te éved” gomb animált évösszefoglalót indít, december végén magától is megjelenik."]],
+["h","#yst",["Ročné štatistiky","Éves statisztika"],["Súčty za celý rok, graf po mesiacoch a porovnanie rokov. Tlačidlo Tvoj rok spustí animované zhrnutie roka, na konci decembra sa ukáže samo.","Az egész év összegei, havi grafikon és évek összehasonlítása. A „te éved” gomb animált évösszefoglalót indít, december végén magától is megjelenik."],()=>!NEO()],
 ["w",()=>$("sq").closest(".card"),["Práca – zákazky","Munka – megrendelések"],["Tu nájdeš všetky zapísané zákazky mesiaca. Vyhľadať ich môžeš podľa čísla zákazky. Zákazku pridáš v detaile dňa.","Itt látod a hónap rögzített megrendeléseit, szám alapján kereshetsz. Megrendelést a nap részleteinél adhatsz hozzá."]],
 ["d","#lvc",["Level","Szint"],["Každý deň, keď otvoríš appku, získaš 1 level. Levely nemajú koniec, menia sa s nimi tituly (Nováčik až Titán).","Minden nap, amikor megnyitod az appot, kapsz 1 szintet. A szinteknek nincs vége, a címek változnak velük (Újonctól Titánig)."]],
-["d","#str",["Séria","Sorozat"],["Séria počíta dni po sebe, čo máš zapísané. Víkendy a sviatky ju neprerušia. Čísla 3, 5, 10, 20, 50 a 100 sú ciele, ktoré môžeš dosiahnuť.","A sorozat az egymás utáni rögzített napokat számolja. Hétvégék és ünnepek nem szakítják meg. A 3, 5, 10, 20, 50 és 100 elérhető célok."]],
+["d","#str",["Séria","Sorozat"],["Séria počíta dni po sebe, čo máš zapísané. Víkendy a sviatky ju neprerušia. Čísla 3, 5, 10, 20, 50 a 100 sú ciele, ktoré môžeš dosiahnuť.","A sorozat az egymás utáni rögzített napokat számolja. Hétvégék és ünnepek nem szakítják meg. A 3, 5, 10, 20, 50 és 100 elérhető célok."],()=>!NEO()],
+["o","#yst",["Ročné štatistiky","Éves statisztika"],["Súčty za celý rok, graf po mesiacoch a porovnanie rokov. Tlačidlo Tvoj rok spustí animované zhrnutie roka, na konci decembra sa ukáže samo.","Az egész év összegei, havi grafikon és évek összehasonlítása. A „te éved” gomb animált évösszefoglalót indít, december végén magától is megjelenik."],()=>NEO()],
 ["o",()=>$("oyt").parentElement,["Informácie","Információk"],["Prehľad za rok: sviatky, dovolenky, lekár, PN-ky a poznámky.","Éves áttekintés: ünnepnapok, szabadságok, orvos, betegszabadság és jegyzetek."]],
-["s",()=>$("lg").closest(".card"),["Nastavenia","Beállítások"],["Tu zmeníš jazyk, nastavíš prezývku (appka ťa ňou osloví na Domove), vyberieš vzhľad a spustíš tento tutoriál. Dole je záloha: Export uloží dáta do súboru, Import ich načíta späť.","Itt válthatsz nyelvet, megadhatod a becenevedet (az app ezzel köszönt a Kezdőlapon), kiválaszthatod a megjelenést, és újraindíthatod ezt a bemutatót. Lent a mentés: az Export fájlba menti az adatokat, az Import visszatölti."]],
-["s",()=>$("fsg").closest(".card"),["Písmo a ozdoby","Betűméret és díszek"],["Tu zväčšíš alebo zmenšíš písmo v celej appke a zapneš či vypneš sezónne ozdoby – v decembri sneh, v lete slniečko na Domove.","Itt nagyíthatod vagy kicsinyítheted a betűket az egész appban, és be- vagy kikapcsolhatod az évszakos díszeket – decemberben hó, nyáron napsütés a Kezdőlapon."]],
-["s",()=>$("thg")?$("thg").closest(".card"):document.querySelector(".thg").closest(".card"),["Vzhľad","Megjelenés"],["Tu si vyberieš farebný dizajn: Predvolený, Starfield, Ročné obdobia alebo Elektrikár.","Itt választhatsz színes dizájnt: Alapértelmezett, Starfield, Évszakok vagy Villanyszerelő."]],
+["s",()=>$("lg").closest(".card"),["Nastavenia","Beállítások"],["Tu zmeníš jazyk, vyberieš vzhľad a spustíš tento tutoriál. Dole je záloha: Export uloží dáta do súboru, Import ich načíta späť.","Itt válthatsz nyelvet, kiválaszthatod a megjelenést, és újraindíthatod ezt a bemutatót. Lent a mentés: az Export fájlba menti az adatokat, az Import visszatölti."]],
+["s",()=>$("fsg").closest(".card"),["Písmo a ozdoby","Betűméret és díszek"],["Tu zväčšíš alebo zmenšíš písmo v celej appke a zapneš či vypneš sezónne ozdoby – na jar lupienky, v lete slniečko, na jeseň lístie a v decembri sneh na Domove.","Itt nagyíthatod vagy kicsinyítheted a betűket az egész appban, és be- vagy kikapcsolhatod az évszakos díszeket – tavasszal szirmok, nyáron napsütés, ősszel levelek, decemberben hó a Kezdőlapon."]],
+["s",()=>$("thg")?$("thg").closest(".card"):document.querySelector(".thg").closest(".card"),["Vzhľad","Megjelenés"],["Tu si vyberieš farebný dizajn: Predvolený, Starfield, Ročné obdobia alebo Elektrikár.","Itt választhatsz színes dizájnt: Alapértelmezett, Starfield, Évszakok vagy Villanyszerelő."],()=>!NEO()],
 ["h",null,["Hotovo","Kész"],["To je všetko. Tutoriál môžeš kedykoľvek spustiť znova v Nastaveniach.","Ennyi. A bemutatót bármikor újraindíthatod a Beállításokban."]]];
 let tutI=-1;
 function tutEnd(){const fin=tutI==TUT.length-1;const o=$("tutO");if(o)o.remove();tutI=-1;if(fin){LSset("pdtutd","1");setTimeout(()=>{try{bdgSoon()}catch(e){}},900)}try{LSset("pdtut","1");document.querySelector('#nav [data-t="h"]').click()}catch(e){}}
 const tutOk=t=>!t[4]||t[4]();
 function tutGo(i){if(i<0)i=0;if(i>=TUT.length){tutEnd();return}if(!tutOk(TUT[i])){const dir=i<tutI?-1:1,j=i+dir;if(j<0)return tutGo(i+1);return tutGo(j)}tutI=i;const T=TUT[i],hu=LG=="hu",L=hu?1:0;
-try{document.querySelector('#nav [data-t="'+T[0]+'"]').click()}catch(e){}
+try{document.querySelector('#nav [data-t="'+(NEO()&&(T[0]=="d"||T[1]=="#pay"||T[2][0]=="Súhrn mesiaca")?"o":T[0])+'"]').click()}catch(e){}
 let o=$("tutO");if(!o){o=document.createElement("div");o.id="tutO";o.setAttribute("data-nt","");o.style.cssText="position:fixed;inset:0;z-index:99990;touch-action:none";o.innerHTML='<div id="tutH" style="position:fixed;border-radius:16px;border:2px solid var(--g);box-shadow:0 0 0 9999px rgba(0,0,0,.74);transition:all .35s ease;pointer-events:none"></div><div id="tutC" style="position:fixed;left:10px;right:12px;max-width:440px;margin:0 auto;padding:0;background:transparent;color:#eef6f3;padding:0;font-family:inherit"></div>';document.body.appendChild(o)}
 const c=$("tutC"),hl=$("tutH"),last=i==TUT.length-1,nm=nick();
 const ttl=T[2][L],tx0=T[3][L]+(i==0&&nm?"":"");
@@ -933,7 +1262,7 @@ $("payE").onclick=payTog;$("payB").onclick=()=>{const hu=LG=="hu",v=PAY[payKey()
 $("d7c").onclick=()=>$("d7").close();
 $("d7s").onclick=()=>{const raw=$("d7i").value.replace(/\s/g,"").replace(",","."),v=parseFloat(raw);if(!raw||isNaN(v)||v<0||v>10000000){$("d7e").textContent=LG=="hu"?"Adj meg érvényes összeget":"Zadaj platnú sumu";return}PAY[payKey()]=Math.round(v*100)/100;paySave();$("d7").close();payRender()};
 $("d7x").onclick=()=>{delete PAY[payKey()];paySave();$("d7").close();payRender()};
-function home(){try{hiRender()}catch(e){}try{iosRender()}catch(e){}try{cdnRender()}catch(e){}strk();payRender();const y=cm.getFullYear(),mo=cm.getMonth(),n=new Date(y,mo+1,0).getDate(),f=(new Date(y,mo,1).getDay()+6)%7,now=new Date();let N=0,O=0,T=0,WD=0,WK=0,h="";
+function home(){try{hiRender()}catch(e){}try{iosRender()}catch(e){}try{cdnRender()}catch(e){}try{ncdR()}catch(e){}try{wkRender()}catch(e){}try{pvhR()}catch(e){}try{ntkR()}catch(e){}strk();payRender();const y=cm.getFullYear(),mo=cm.getMonth(),n=new Date(y,mo+1,0).getDate(),f=(new Date(y,mo,1).getDay()+6)%7,now=new Date();let N=0,O=0,T=0,WD=0,WK=0,h="";
 {const E=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),R=[];for(let i=1;i<=n;i++){const d=store[y+"-"+(mo+1)+"-"+i];for(const q of [1,2])if(d&&d.a&&d.a.includes(q)){const t=(d.at||{})[q]||{},nm=docName(t),nf=ndF(y,mo,i,{n:"doc"+q+nm,f:t.f,t:t.t});R.push(`<div class="row${nf.dn?" nd":""}" style="cursor:pointer;gap:10px" onclick="openDay(${y},${mo},${i})"><span data-nt style="color:var(--mu);white-space:nowrap">${NM[LG].hd[(new Date(y,mo,i).getDay()+6)%7]} ${i}. ${mo+1}.</span><span data-nt style="flex:1;white-space:normal;overflow-wrap:anywhere">${nf.dn?`<span class="nxs${nf.an?" an":""}">`:""}${ABS[q][1]} ${q==2?(LG=="hu"?"Orvos+":"Lekár+"):(LG=="hu"?"Orvos":"Lekár")}${nm?" · "+E(nm):""}${t.vt?` <span style="color:var(--mu);font-size:12px">🕘 ${E(t.vt)}</span>`:""}${nf.dn?"</span>":""}</span>${t.f||t.t?`<span data-nt style="color:var(--mu);white-space:nowrap">${E(t.f||"")}–${E(t.t||"")}</span>`:""}</div>`)}for(const t of d?CU(d):[])if(t&&(t.n||t.f||t.t)){const nf=t.r&&t.r!="o"?{dn:false,an:false}:ndF(y,mo,i,t);R.push(`<div class="row${nf.dn?" nd":""}" style="cursor:pointer;gap:10px" onclick="openDay(${y},${mo},${i})"><span data-nt style="color:var(--mu);white-space:nowrap">${NM[LG].hd[(new Date(y,mo,i).getDay()+6)%7]} ${i}. ${mo+1}.</span><span data-nt style="flex:1;white-space:normal;overflow-wrap:anywhere">${nf.dn?`<span class="nxs${nf.an?" an":""}">`:""}${t.n?E(t.n):"📝"}${RLS(t)}${nf.dn?"</span>":""}</span>${t.f||t.t?`<span data-nt style="color:var(--mu);white-space:nowrap">${E(t.f||"")}–${E(t.t||"")}</span>`:""}</div>`)}for(const v of VN(y,mo,i))R.push(VR(y,mo,i,v))}$("vln").hidden=!R.length;$("vlnl").innerHTML=R.join("")}
 $("mt").textContent=mtl(y,mo);$("wh").innerHTML=NM[LG].hd.map(x=>"<span>"+x+"</span>").join("");
 for(let i=0;i<f;i++)h+='<div class="c e"></div>';
@@ -1020,17 +1349,17 @@ function vacCalc(y){const Vt=t=>vmax(t)||0,r2=x=>Math.round(x*100)/100,A=LS.vacA
 if(A&&y>=A.y){let b=r2(A.rem-(cnt(0,A.y)-A.c)),cin=0,tot=r2(b+cnt(0,A.y));for(let t=A.y+1;t<=y;t++){cin=r2(Math.max(0,b));b=r2(Vt(t)+cin-cnt(0,t));tot=r2(Vt(t)+cin)}return{b,cin,tot}}
 const y0=Math.min(LS.vacY||y,y);let carry=0,cin=0,b=0;for(let t=y0;t<=y;t++){cin=carry;b=Vt(t)+cin-cnt(0,t);b=r2(b);carry=Math.max(0,b)}return{b,cin,tot:r2(Vt(y)+cin)}}
 let ysv="k";
-function ystat(){const Y=cm.getFullYear();$("ysy").textContent=Y;try{$("wrB").textContent="🎁 "+(LG=="hu"?"A te éved: ":"Tvoj rok ")+Y}catch(e){}const M=Array.from({length:12},()=>({r:0,o:0})),f=x=>String(Math.round(x*10)/10).replace(".",",");let D=0;
+function ystat(){const Y=ysY();$("ysy").textContent=Y;try{$("wrB").textContent="🎁 "+(LG=="hu"?"A te éved: ":"Tvoj rok ")+Y}catch(e){}const M=Array.from({length:12},()=>({r:0,o:0})),f=x=>String(Math.round(x*10)/10).replace(".",",");let D=0;
 for(const k in store){const[y,mo,d]=k.split("-").map(Number);if(y!=Y)continue;const c=calc(store[k],new Date(y,mo-1,d));if(c.net>0){D++;M[mo-1].r+=c.reg/60;M[mo-1].o+=c.ot/60}}
 const R=M.reduce((a,x)=>a+x.r,0),O=M.reduce((a,x)=>a+x.o,0),now=new Date();
 $("yh").textContent=f(R+O)+" h";$("yo").textContent=f(O)+" h";$("yd").textContent=D;
 const mcol=i=>`hsl(${(i*30+150)%360} 68% 60%)`;
-const K=[["Bežný čas",R,"#34d399"],["Nadčas",O,"var(--o)"],["Dovolenka",cnt(0,Y)*LIM,"#a66bff"],["Lekár",hrs(1,Y)/60,"#38bdf8"],["Lekár+",hrs(2,Y)/60,"#f472b6"],["PN-ka",cnt(3,Y)*LIM,"#facc15"]];
+const K=[["Bežný čas",R,"var(--wk,#34d399)"],["Nadčas",O,"var(--o)"],["Dovolenka",cnt(0,Y)*LIM,"#a66bff"],["Lekár",hrs(1,Y)/60,"#38bdf8"],["Lekár+",hrs(2,Y)/60,"#f472b6"],["PN-ka",cnt(3,Y)*LIM,"#facc15"]];
 const pv=i=>PAY[Y+"-"+(i+1)]||0,fm=x=>PH?"•••":new Intl.NumberFormat(LG=="hu"?"hu-HU":"sk-SK",{maximumFractionDigits:2}).format(x),P=ysv=="p",fv=P?fm:f,items=ysv=="k"?K.map(([n,v,c])=>({n,v,c,t:1})):P?Array.from({length:12},(_,i)=>({n:NM[LG].mon[i].slice(0,3),v:pv(i),c:mcol(i),cur:Y==now.getFullYear()&&i==now.getMonth()})):M.map((x,i)=>({n:NM[LG].mon[i].slice(0,3),v:x.r+x.o,c:mcol(i),cur:Y==now.getFullYear()&&i==now.getMonth()})),TT=items.reduce((a,x)=>a+x.v,0);
 const chip=(k,t)=>`<button type="button" onclick="ysv='${k}';ystat()" style="flex:1;padding:8px 6px;border-radius:12px;border:1px solid var(--bd);background:${ysv==k?"var(--card2)":"transparent"};color:${ysv==k?"var(--tx)":"var(--mu)"};font:600 12px inherit;font-family:inherit">${t}</button>`;
 const hd=`<div style="display:flex;gap:6px;margin-bottom:14px">${chip("k","Podľa kategórií")}${chip("m","Podľa mesiacov")}${chip("p",tx("Výplata"))}</div>`;
 $("ych").innerHTML=hd+((()=>{const r=62,C=2*Math.PI*r;let off=0,sg="";items.forEach(x=>{if(x.v<=0)return;const L=x.v/TT*C,g=Math.min(2,L*.5);sg+=`<circle cx="80" cy="80" r="${r}" fill="none" style="stroke:${x.c}" stroke-width="22" stroke-dasharray="${(L-g).toFixed(2)} ${(C-L+g).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 80 80)"/>`;off+=L});
-return `<div style="display:flex;justify-content:center"><svg viewBox="0 0 160 160" width="170" height="170" role="img"><circle cx="80" cy="80" r="${r}" fill="none" stroke="var(--card2)" stroke-width="22"/>${sg}<text x="80" y="78" text-anchor="middle" fill="var(--tx)" font-size="${P?19:22}" font-weight="700" font-family="inherit">${P?fm(Math.round(TT)):Math.round(TT)}</text><text x="80" y="96" text-anchor="middle" fill="var(--mu)" font-size="11" font-family="inherit">${P?"€":"h"}</text></svg></div><div style="display:grid;grid-template-columns:${ysv=="k"?"1fr":"1fr 1fr"};gap:7px 14px;margin-top:12px">`+items.map(x=>`<div style="display:flex;align-items:center;gap:7px;font-size:12.5px;min-width:0"><i style="flex:none;width:9px;height:9px;border-radius:50%;background:${x.c}"></i><span ${x.t?"":"data-nt "}style="color:var(--mu)">${x.n}</span><b data-nt style="margin-left:auto;font-variant-numeric:tabular-nums${x.cur?";color:var(--g)":""}">${fv(x.v)}${P?" €":" h"}${x.t&&x.n!="Bežný čas"&&x.n!="Nadčas"&&x.n!="Lekár"&&x.n!="Lekár+"?" ("+f(x.v/LIM)+" "+(LG=="hu"?"nap":x.v/LIM==1?"deň":x.v/LIM>1&&x.v/LIM<5&&Number.isInteger(x.v/LIM)?"dni":"dní")+")":""} · ${TT>0?Math.round(x.v/TT*100):0}%</b></div>`).join("")+"</div>"})())}
+return `<div style="display:flex;justify-content:center"><svg viewBox="0 0 160 160" width="170" height="170" role="img"><circle cx="80" cy="80" r="${r}" fill="none" stroke="var(--card2)" stroke-width="22"/>${sg}<text x="80" y="78" text-anchor="middle" fill="var(--tx)" font-size="${P?19:22}" font-weight="700" font-family="inherit">${P?fm(Math.round(TT)):Math.round(TT)}</text><text x="80" y="96" text-anchor="middle" fill="var(--mu)" font-size="11" font-family="inherit">${P?"€":"h"}</text></svg></div><div style="display:grid;grid-template-columns:${ysv=="k"?"1fr":"1fr 1fr"};gap:7px 14px;margin-top:12px">`+items.map(x=>`<div style="display:flex;align-items:center;gap:7px;font-size:12.5px;min-width:0"><i style="flex:none;width:9px;height:9px;border-radius:50%;background:${x.c}"></i><span ${x.t?"":"data-nt "}style="color:var(--mu)">${x.n}</span><b data-nt style="margin-left:auto;font-variant-numeric:tabular-nums${x.cur?";color:var(--g)":""}">${fv(x.v)}${P?" €":" h"}${x.t&&x.n!="Bežný čas"&&x.n!="Nadčas"&&x.n!="Lekár"&&x.n!="Lekár+"?" ("+f(x.v/LIM)+" "+(LG=="hu"?"nap":x.v/LIM==1?"deň":x.v/LIM>1&&x.v/LIM<5&&Number.isInteger(x.v/LIM)?"dni":"dní")+")":""} · ${TT>0?Math.round(x.v/TT*100):0}%</b></div>`).join("")+"</div>"})());if(NEO()&&ysv!="k")neoBars(items,P)}
 function docBreak(i,y,col){const M={};for(const k in store){const q=k.split("-");if(+q[0]!=y)continue;const d=store[k];if(!d.a||!d.a.includes(i))continue;const t=(d.at||{})[i]||{},nm=docName(t)||(LG=="hu"?"Nincs megadva":"Nezadané");const mn=t.f&&t.t&&m(t.t)>m(t.f)?m(t.t)-m(t.f):LIM*60;M[nm]=M[nm]||{n:0,mn:0};M[nm].n++;M[nm].mn+=mn}
 const R=Object.entries(M).sort((a,b)=>b[1].mn-a[1].mn);if(!R.length)return "";const E=x=>String(x).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 return `<div data-nt style="margin-top:12px;border-top:1px solid var(--bd);padding-top:10px"><div style="font-size:12px;color:var(--mu);margin-bottom:6px">${LG=="hu"?"Vizsgálat szerint":"Podľa vyšetrenia"}</div>`+R.map(([n,v])=>`<div style="display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:3px 0"><span>${E(n)}</span><b style="color:${col};white-space:nowrap">${v.n}× · ${String(Math.round(v.mn/6)/10).replace(".",",")} h</b></div>`).join("")+"</div>"}
@@ -1042,7 +1371,7 @@ if(i==0){if(oy<startY()){big="0";sub="Pred používaním appky"}else if(mx==null
 else if(key){const hh=Math.round(hrs(i,oy)/6)/10,f=x=>String(Math.round(x*10)/10).replace(".",","),dn=LG=="hu"?"nap":"dní";big=f(hh)+" / "+mx+" h";sub="využitých hodín z maxima na rok";extra=`<div class="ov2" data-nt style="color:${col}">${f(hh/LIM)} / ${f(mx/LIM)} ${dn}</div><div class="os" data-nt>${LG=="hu"?"8 óra = 1 nap":"8 hodín = 1 deň"}</div><div class="ob"><i style="width:${Math.min(100,hh/mx*100)}%;background:${col}"></i></div>`+docBreak(i,oy,col)}
 else{big=u;sub="dní PN-ky v roku"}
 if(key=="vac"&&(mx>0||LS.vacA))bar=`<div class="ob"><i style="width:${Math.min(100,u/(i==0?vacCalc(oy).tot:mx)*100)}%;background:${col}"></i></div>`;
-return `<div class="card oc"><div class="oh"><b><span class="oi">${ABS[i][1]}</span>${nm}</b>${key=="vac"?`<span class="ob2"><button class="ol2" onclick="setLim('vac','${nm}')">Max. dní na rok</button><button class="ol2" onclick="setLim('vacR','${nm}')">Zostáva dní</button></span>`:""}</div><div class="ov" style="color:${c}">${big}</div><div class="os">${sub}</div>${bar}${extra}</div>`}).join("")}
+return `<div class="card oc"><div class="oh"><b><span class="oi">${ABS[i][1]}</span>${nm}</b>${key=="vac"?`<span class="ob2"><button class="ol2" onclick="setLim('vac','${nm}')">Max. dní na rok</button><button class="ol2" onclick="setLim('vacR','${nm}')">Zostáva dní</button></span>`:""}</div><div class="ov" style="color:${c}">${big}</div><div class="os">${sub}</div>${bar}${extra}</div>`}).join("");neoPv()}
 function setLim(k,nm){slk=k;$("d5t").textContent=nm;const R=k=="vacR";$("d5l").textContent=R?"Počet dní, ktoré ti ešte ostávajú":"Počet dní (na rok)";$("d5i").value=R?(LS.vacA||vmax(oy)!=null?String(vacCalc(new Date().getFullYear()).b).replace(".",","):""):(k=="vac"?vmax(oy):LS[k])==null?"":String(k=="vac"?vmax(oy):LS[k]).replace(".",",");try{walk($("d5"))}catch(e){}$("d5").showModal()}
 $("d5s").onclick=()=>{const v=$("d5i").value.trim().replace(",",".");if(slk=="vacR"){const cy=new Date().getFullYear();if(v==="")delete LS.vacA;else{const n=Math.round((isNaN(+v)?0:+v)*100)/100;LS.vacA={y:cy,rem:n,c:cnt(0,cy)};if(LS.vacY==null)LS.vacY=cy}try{LSset("pdlim",JSON.stringify(LS))}catch(e){}$("d5").close();other();return}{const nv=v===""?null:Math.max(0,isNaN(+v)?0:Math.round(+v*100)/100);if(slk=="vac"){if(!LS.vacM){LS.vacM={};if(LS.vac!=null)LS.vacM[Math.min(LS.vacY||oy,oy)]=LS.vac}if(nv==null)delete LS.vacM[oy];else LS.vacM[oy]=nv;LS.vac=nv==null?(Object.keys(LS.vacM).length?LS.vac:null):nv}else LS[slk]=nv}if(slk=="vac"&&LS.vac!=null&&LS.vacY==null)LS.vacY=new Date().getFullYear();try{LSset("pdlim",JSON.stringify(LS))}catch(e){}$("d5").close();other()};
 $("oy1").onclick=()=>{oy--;other()};$("oy2").onclick=()=>{if(oy<new Date().getFullYear()+1){oy++;other()}};
@@ -1059,22 +1388,22 @@ h+=R.map(({k,t,m})=>`<div class="pd"><button class="ph${holName(t)?" hl":""}${is
 $("pt").textContent=mtl(pm.getFullYear(),pm.getMonth());$("pl").innerHTML=h;return true}
 function sg(k){const[y,mo]=k.split("-").map(Number);pm=new Date(y,mo-1,1);openK=k;$("sq").value="";prace();scrollTo(0,0)}
 $("sq").oninput=()=>prace();
-function prace(){if(srch())return;const y=pm.getFullYear(),mo=pm.getMonth(),n=new Date(y,mo+1,0).getDate();let h="";$("pt").textContent=mtl(y,mo);
+function prace(){try{ptopR()}catch(e){}if(srch())return;const y=pm.getFullYear(),mo=pm.getMonth(),n=new Date(y,mo+1,0).getDate();let h="";$("pt").textContent=mtl(y,mo);
 for(let i=1;i<=n;i++){const dt=new Date(y,mo,i),k=y+"-"+(mo+1)+"-"+i,d=store[k],o=d?d.o:[],t=o.reduce((a,x)=>a+(+x.h||0),0),op=openK==k;
 h+=`<div class="pd${op?" op":""}"><button class="ph${holName(dt)?" hl":""}${isOff(dt)?" of":""}" onclick="tp('${k}')"><span>${NM[LG].day[dt.getDay()]} ${i}.${holName(dt)?` · <small style="font-weight:500">${holName(dt)}</small>`:""}</span><span class="${t?"pv":"pz"}">${t?Math.round(t*10)/10+" h":"—"}</span></button>`+(op?`<div class="pb">${o.length?o.map((x,j)=>`<div class="row ord" style="cursor:pointer" onclick="editOrd('${k}',${j})">${oz(x)}<span class="h">${x.h} h ›</span></div>`).join(""):'<div class="row">Žiadne zákazky</div>'}</div>`:"")+`</div>`}
 $("pl").innerHTML=h}
 function tp(k){openK=openK==k?"":k;prace()}
 $("pp").onclick=()=>{pm.setMonth(pm.getMonth()-1);openK="";prace()};$("pn").onclick=()=>{pm.setMonth(pm.getMonth()+1);openK="";prace()};
 const VWS={h:"home",w:"prace",d:"odz"};
-document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(t=="s"){if($("settings").hidden)openSet();return}$("settings").hidden=true;$("other").hidden=t!="o";$("work").hidden=t=="o";if(t!="o"){$("detail").hidden=true;for(const k in VWS)$(VWS[k]).hidden=k!=t;if(t=="h")home();if(t=="w")prace();if(t=="d")odz()}if(t=="o")other();setTab(t);scrollTo(0,0);const ni=ord.indexOf(t),pi=ord.indexOf(curT);if(ni!=pi)anim($(t=="o"?"other":VWS[t]),ni>pi?1:-1);curT=t});
-(function(){const order=["d","w","h","o"],VW={w:"prace",h:"home",d:"odz",o:"other"};let sx=0,sy=0,ok=false,lk=0,busy=false;
-const cur=()=>!$("other").hidden?"o":!$("prace").hidden?"w":!$("odz").hidden?"d":"h";
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(t=="s"){if($("settings").hidden)openSet();return}$("settings").hidden=true;$("other").hidden=t!="o";$("work").hidden=t=="o";if(t!="o"){$("detail").hidden=true;for(const k in VWS)$(VWS[k]).hidden=k!=t;if(t=="h")home();if(t=="w")prace();if(t=="d")odz()}if(t=="o")other();setTab(t);scrollTo(0,0);const OD=NEO()?["h","w","o","d","p"]:ord,ni=OD.indexOf(t),pi=OD.indexOf(curT);if(ni!=pi)anim($(t=="o"?"other":VWS[t]),ni>pi?1:-1);curT=t});
+(function(){const OR0=["d","w","h","o","s"],OR1=["h","w","o","s"],VW={w:"prace",h:"home",d:"odz",o:"other",s:"settings"};let sx=0,sy=0,ok=false,lk=0,busy=false;
+const cur=()=>!$("settings").hidden?"s":!$("other").hidden?"o":!$("prace").hidden?"w":!$("odz").hidden?"d":"h";
 const S=(el,x,o)=>{el.style.setProperty("--tx",x+"px");el.style.setProperty("--op",o)};
-["home","prace","odz","other"].forEach(id=>{const el=$(id);el.classList.add("vw");
+["home","prace","odz","other","settings"].forEach(id=>{const el=$(id);el.classList.add("vw");
 el.addEventListener("touchstart",e=>{if(busy)return;const t=e.touches[0];sx=t.clientX;sy=t.clientY;lk=0;ok=!e.target.closest("input,dialog,textarea")},{passive:true});
 el.addEventListener("touchmove",e=>{if(!ok||busy)return;const t=e.touches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(!lk){if(Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.3){lk=1;el.classList.remove("in","go");el.classList.add("dg")}else if(Math.abs(dy)>12)lk=2}
 if(lk==1)S(el,Math.sign(dx)*Math.pow(Math.abs(dx),.88),1-Math.min(.55,Math.abs(dx)/380))},{passive:true});
-el.addEventListener("touchend",e=>{if(!ok||busy||lk!=1){el.classList.remove("dg");return}const dx=e.changedTouches[0].clientX-sx,d=dx<0?1:-1,i=order.indexOf(cur())+d;el.classList.remove("dg");
+el.addEventListener("touchend",e=>{const order=NEO()?OR1:OR0;if(!ok||busy||lk!=1){el.classList.remove("dg");return}const dx=e.changedTouches[0].clientX-sx,d=dx<0?1:-1,i=order.indexOf(cur())+d;el.classList.remove("dg");
 if(Math.abs(dx)>70&&i>=0&&i<order.length){busy=true;el.classList.add("go");S(el,-d*innerWidth*.45,0);setTimeout(()=>{document.querySelector('#nav button[data-t="'+order[i]+'"]').click();el.classList.remove("go");S(el,0,1);const n=$(VW[order[i]]);n.classList.add("vw");S(n,d*innerWidth*.35,0);void n.offsetWidth;n.classList.add("in");S(n,0,1);setTimeout(()=>{n.classList.remove("in");busy=false},330)},170)}
 else{el.classList.add("in");S(el,0,1);setTimeout(()=>el.classList.remove("in"),330)}},{passive:true})})})();
 (function(){let sx=0,sy=0,ok=false,lk=0,busy=false;const dv=$("detail"),S=(x,o)=>{dv.style.setProperty("--tx",x+"px");dv.style.setProperty("--op",o)};
@@ -1096,7 +1425,7 @@ setInterval(()=>{if(!kb.hidden)pos()},150)})();
 
 (function(){const M=$("bkM");const say=(t,c)=>{M.style.color=c||"var(--mu)";M.textContent=t};
 const tk=()=>{const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()};function mark(){try{LSset("pdexp",tk());localStorage.removeItem("pdpend")}catch(e){}xbUpd();try{bdgSoon()}catch(e){}}
-const EXK=["pdlim","pdlang","pdth","pdrem","pdst","pdpayh","pdseen","pdeye","pdcmp","pdbrc","pdlv","pdlvl","pdnick","pdtut","pdtutd","pdwxo","pdobo","pdpay2","pdwrv","pdwra","pdconf","pdfs","pddeco","pdexp","pdnd"];
+const EXK=["pdlim","pdlang","pdth","pdrem","pdst","pdpayh","pdseen","pdeye","pdcmp","pdbrc","pdlv","pdlvl","pdnick","pdtut","pdtutd","pdwxo","pdobo","pdpay2","pdwrv","pdwra","pdconf","pdfs","pddeco","pdds","pdexp","pdnd"];
 function data(){const o={};for(const k in store){const d=store[k];if(d&&(d.s||d.e||(d.b&&d.b.length)||(d.o&&d.o.length)||(d.a&&d.a.length)||(d.cu&&d.cu.length)))o[k]=d}
 const all={};try{for(const k of EXK){const v=localStorage.getItem(k);if(v!==null)all[k]=v}all.pdexp=tk()}catch(e){}
 return JSON.stringify({app:"pracovny-dennik",v:2,pd:o,lim:LIM,ls:LS,lang:LG,pay:PAY,nick:nick(),all})}
@@ -1212,14 +1541,31 @@ const CL=[["2.43",[["Odstránený Zoznam (skener textu)","A Lista (szövegszkenn
 ["3.44",[["Pri Lekár a Lekár+ sa dá zapísať čas vyšetrenia (len informačne)","Orvos és Orvos+ esetén megadható a vizsgálat időpontja (csak tájékoztató)"]]],
 ["3.45",[["Políčko Čas vyšetrenia sa zmestí do okna","A vizsgálat időpontja mező belefér az ablakba"]]],
 ["3.46",[["Lekár a Lekár+ sa zobrazujú v zozname pod kalendárom spolu s poznámkami","Az Orvos és Orvos+ a naptár alatti listában is megjelenik a jegyzetekkel együtt"]]],
-["3.47",[["Opravený výpočet: nadčas sa počíta celý, nie len prvé 2 hodiny","Javított számítás: a teljes túlóra beleszámít, nem csak az első 2 óra"]]]];
+["3.47",[["Opravený výpočet: nadčas sa počíta celý, nie len prvé 2 hodiny","Javított számítás: a teljes túlóra beleszámít, nem csak az első 2 óra"]]],
+["3.48",[["Nová sekcia Dizajn v Nastaveniach: Predvolený alebo nový dizajn Neo","Új Dizájn rész a Beállításokban: Alapértelmezett vagy az új Neo dizájn"]]],
+["4.0",[["Úplne nový dizajn Neo: živý ciferník dnešnej zmeny, graf Tento týždeň, heatmapa v kalendári a plávajúci dock s tlačidlom +","Teljesen új Neo dizájn: élő óralap a mai műszakról, Ez a hét grafikon, hőtérképes naptár és lebegő dokk + gombbal"],["Nová záložka Prehľad: level, séria, ročné štatistiky a dovolenka, lekár, PN na jednom mieste","Új Áttekintés fül: szint, sorozat, éves statisztika és szabadság, orvos, betegszabadság egy helyen"],["Deň má prepínač dní v týždni a časovú os, Zákazky majú prehľad Najviac hodín","A napnál heti napváltó és idővonal, a Megrendeléseknél Legtöbb óra összesítő"]]],
+["4.01",[["Neo: čas začiatku a konca v detaile dňa je zarovnaný na stred","Neo: a nap részleteinél a kezdés és a vége középre igazítva"]]],
+["4.02",[["Neo: meniny a počasie sú v páse pod dátumom, ktorý sa dookola posúva","Neo: a névnap és az időjárás a dátum alatti, körbe gördülő sávban"]]],
+["4.03",[["Neo: odstránený pozdrav a graf Tento týždeň z Domova","Neo: a köszöntés és az Ez a hét grafikon eltávolítva a Kezdőlapról"]]],
+["4.04",[["Neo: výplata a súhrn mesiaca sú v Prehľade, séria odstránená","Neo: a fizetés és a havi összesítő az Áttekintésben, a sorozat eltávolítva"]]],
+["4.05",[["Neo: odpočítavanie (víkend, sviatok, dovolenka) je priamo pri ciferníku Dnešnej zmeny","Neo: a visszaszámlálás (hétvége, ünnep, szabadság) közvetlenül a mai műszak óralapjánál"]]],
+["4.06",[["Neo: začiatok, koniec a nadčas sú nad ciferníkom bez políčok","Neo: a kezdés, a vége és a túlóra az óralap felett, keret nélkül"]]],
+["4.07",[["Neo: nová úvodná obrazovka so žiariacim ciferníkom a aktuálnym časom","Neo: új nyitóképernyő világító óralappal és a pontos idővel"]]],
+["4.09",[["Obedy – Fiesta: tlačidlo opäť otvára stránku gratis.sk v prehliadači","Ebédek – Fiesta: a gomb ismét a böngészőben nyitja meg a gratis.sk oldalt"]]],
+["4.10",[["Neo: pás s meninami a počasím je na každej záložke aj v Nastaveniach; do Nastavení sa dá prejsť posunutím prsta","Neo: a névnap- és időjárássáv minden fülön és a Beállításokban is látszik; a Beállításokba ujjal húzva is át lehet lépni"]]],
+["4.11",[["Neo: dátum je hore na každej záložke","Neo: a dátum minden fülön fent látszik"]]],
+["4.12",[["Neo: spodná lišta je posunutá nižšie","Neo: az alsó sáv lejjebb került"]]],
+["4.13",[["Dizajn Neo je teraz jediný dizajn aplikácie, výber dizajnu v Nastaveniach je odstránený","A Neo dizájn mostantól az app egyetlen dizájnja, a dizájnválasztás eltávolítva a Beállításokból"]]],
+["4.14",[["Prezývka je odstránená z Nastavení","A becenév eltávolítva a Beállításokból"]]],
+["4.15",[["Sezónne ozdoby: na jar padajú ružové lupienky, na jeseň farebné lístie","Évszakos díszek: tavasszal rózsaszín szirmok, ősszel színes levelek hullanak"]]],
+["4.16",[["Jednorazové oznámenie o novom dizajne s možnosťou zapnúť alebo vypnúť sezónne ozdoby","Egyszeri értesítés az új dizájnról az évszakos díszek be- vagy kikapcsolásának lehetőségével"]]]];
 function wnew(){try{try{localStorage.setItem("pdseen",VER)}catch(e){}return;let sn=null;try{sn=localStorage.getItem("pdseen")}catch(e){}const sv=v=>{try{localStorage.setItem("pdseen",v)}catch(e){}};
 if($("lp")){sv(VER);return}if(sn==VER)return;const cv=v=>v.split(".").map(Number),gt=(a,b)=>{const x=cv(a),y=cv(b);return x[0]!=y[0]?x[0]>y[0]:x[1]>y[1]};
 let L=sn?CL.filter(c=>gt(c[0],sn)):CL.slice(-4);if(!L.length){sv(VER);return}const hu=LG=="hu",E=x=>String(x).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 $("dNwt").textContent=hu?"Újdonságok":"Čo je nové";$("dNwo").textContent=hu?"Rendben":"Rozumiem";
 $("dNwb").innerHTML=L.slice().reverse().map(c=>`<div style="margin:10px 0"><div style="font-size:12px;color:var(--mu);font-weight:700;letter-spacing:.04em">${hu?"VERZIÓ":"VERZIA"} ${c[0]}</div>${c[1].map(t=>`<div style="display:flex;gap:8px;margin-top:4px;font-size:15px;line-height:1.35"><span style="color:var(--g)">●</span><span>${E(t[hu?1:0])}</span></div>`).join("")}</div>`).join("");
 $("dNwo").onclick=()=>{sv(VER);$("dNw").close();try{bdgSoon()}catch(e){}};$("dNw").addEventListener("cancel",()=>sv(VER),{once:true});$("dNw").showModal()}catch(e){}}
-const VER="3.47",VERD="18. 11. 2026";
+const VER="4.16",VERD="29. 11. 2026";
 $("ver").textContent=(LG=="hu"?"Verzió ":"Verzia ")+VER+" · "+VERD;
 let mxI=null,mxC=null;
 function mxStop(){clearInterval(mxI);mxI=null;if(mxC){mxC.remove();mxC=null}}
@@ -1323,11 +1669,12 @@ for(let i=0;i<170;i++){const l=i%2?-1:1;P.push({x:l<0?W*.1:W*.9,y:H*.62,vx:-l*(6
 let t=0;(function f(){t++;x.clearRect(0,0,W,H);for(const p of P){p.vy+=.75;p.vx*=.985;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.globalAlpha=t>110?Math.max(0,1-(t-110)/40):1;x.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.r*2)));x.restore()}if(t<150)requestAnimationFrame(f);else c.remove()})();try{if(navigator.vibrate)navigator.vibrate([20,40,20])}catch(e){}}
 /* 11 sezonne ozdoby */
 let dcRun=0;
-function decoMode(){let on="1";try{on=localStorage.getItem("pddeco")||"1"}catch(e){}if(on=="0")return "";const h=document.documentElement;if(!h.dataset.ui&&h.dataset.th=="seasons")return "";const n=new Date(),M=window.__decoM!=null?window.__decoM:n.getMonth(),D=n.getDate();if(M==11||(M==0&&D<=6&&window.__decoM==null))return "snow";if(M>=5&&M<=7)return "sun";return ""}
-function decoInit(){let c=$("sdeco");const md=decoMode();if(!md){if(c)c.classList.remove("on");return}if(!c){c=document.createElement("canvas");c.id="sdeco";c.setAttribute("aria-hidden","true");document.body.appendChild(c)}c.classList.add("on");c.dataset.m=md;if(dcRun)return;dcRun=1;const x=c.getContext("2d");let W,H,F=[],t=0;const rs=()=>{W=c.width=innerWidth*2;H=c.height=innerHeight*2;F=[];for(let i=0;i<70;i++)F.push({x:Math.random()*W,y:Math.random()*H,r:2+Math.random()*5,s:.6+Math.random()*1.6,o:Math.random()*6.3,a:.35+Math.random()*.55})};rs();addEventListener("resize",rs);
+function decoMode(){let on="1";try{on=localStorage.getItem("pddeco")||"1"}catch(e){}if(on=="0")return "";const h=document.documentElement;if(!h.dataset.ui&&h.dataset.th=="seasons")return "";const n=new Date(),M=window.__decoM!=null?window.__decoM:n.getMonth(),D=n.getDate();if(M==11||(M==0&&D<=6&&window.__decoM==null))return "snow";if(M>=5&&M<=7)return "sun";if(M>=2&&M<=4)return "spring";if(M>=8&&M<=10)return "autumn";return ""}
+function decoInit(){let c=$("sdeco");const md=decoMode();if(!md){if(c)c.classList.remove("on");return}if(!c){c=document.createElement("canvas");c.id="sdeco";c.setAttribute("aria-hidden","true");document.body.appendChild(c)}c.classList.add("on");c.dataset.m=md;if(dcRun)return;dcRun=1;const x=c.getContext("2d");let W,H,F=[],t=0;const rs=()=>{W=c.width=innerWidth*2;H=c.height=innerHeight*2;F=[];for(let i=0;i<70;i++)F.push({x:Math.random()*W,y:Math.random()*H,r:2+Math.random()*5,s:.6+Math.random()*1.6,o:Math.random()*6.3,a:.35+Math.random()*.55,rt:Math.random()*6.3,vr:(Math.random()-.5)*.05,k:Math.floor(Math.random()*4)})};rs();addEventListener("resize",rs);
 (function f(){requestAnimationFrame(f);if(document.hidden||getComputedStyle(c).display=="none")return;t++;x.clearRect(0,0,W,H);
 if(c.dataset.m=="snow"){x.fillStyle="#fff";for(const p of F){p.y+=p.s;p.x+=Math.sin(t*.01+p.o)*.7;if(p.y>H+10){p.y=-10;p.x=Math.random()*W}x.globalAlpha=p.a;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}x.globalAlpha=1}
-else if(c.dataset.m=="sun"){const cx=W-90,cy=110,g=x.createRadialGradient(cx,cy,10,cx,cy,260);g.addColorStop(0,"rgba(255,214,90,.55)");g.addColorStop(1,"rgba(255,214,90,0)");x.fillStyle=g;x.fillRect(0,0,W,H*.5);x.save();x.translate(cx,cy);x.rotate(t*.003);x.strokeStyle="rgba(255,200,60,.55)";x.lineWidth=6;x.lineCap="round";for(let i=0;i<12;i++){x.rotate(Math.PI/6);x.beginPath();x.moveTo(62,0);x.lineTo(84+Math.sin(t*.04+i)*8,0);x.stroke()}x.restore();x.fillStyle="#ffd34d";x.beginPath();x.arc(cx,cy,48,0,7);x.fill();x.fillStyle="rgba(255,255,255,.35)";x.beginPath();x.arc(cx-14,cy-14,16,0,7);x.fill()}})()}
+else if(c.dataset.m=="sun"){const cx=W-90,cy=110,g=x.createRadialGradient(cx,cy,10,cx,cy,260);g.addColorStop(0,"rgba(255,214,90,.55)");g.addColorStop(1,"rgba(255,214,90,0)");x.fillStyle=g;x.fillRect(0,0,W,H*.5);x.save();x.translate(cx,cy);x.rotate(t*.003);x.strokeStyle="rgba(255,200,60,.55)";x.lineWidth=6;x.lineCap="round";for(let i=0;i<12;i++){x.rotate(Math.PI/6);x.beginPath();x.moveTo(62,0);x.lineTo(84+Math.sin(t*.04+i)*8,0);x.stroke()}x.restore();x.fillStyle="#ffd34d";x.beginPath();x.arc(cx,cy,48,0,7);x.fill();x.fillStyle="rgba(255,255,255,.35)";x.beginPath();x.arc(cx-14,cy-14,16,0,7);x.fill()}
+else if(c.dataset.m=="spring"||c.dataset.m=="autumn"){const sp=c.dataset.m=="spring",PC=sp?["#ffc6dd","#ffb3d1","#ffe4ef","#f9a8d4"]:["#f97316","#dc2626","#f59e0b","#b45309"];for(let i=0;i<(sp?34:24);i++){const p=F[i];p.y+=p.s*(sp?.7:.9);p.x+=Math.sin(t*.012+p.o)*(sp?1.1:1.4);p.rt+=p.vr+Math.sin(t*.02+p.o)*.01;if(p.y>H+30){p.y=-30;p.x=Math.random()*W}x.save();x.translate(p.x,p.y);x.rotate(p.rt);x.globalAlpha=sp?.85:.8;x.fillStyle=PC[p.k];const R=sp?5+p.r*1.4:9+p.r*2.2;x.beginPath();if(sp){x.ellipse(0,0,R,R*.62,0,0,7);x.fill();x.fillStyle="rgba(255,255,255,.35)";x.beginPath();x.ellipse(-R*.3,-R*.15,R*.35,R*.2,0,0,7);x.fill()}else{x.moveTo(0,-R);x.quadraticCurveTo(R*.9,-R*.2,0,R);x.quadraticCurveTo(-R*.9,-R*.2,0,-R);x.fill();x.strokeStyle="rgba(0,0,0,.25)";x.lineWidth=1.6;x.beginPath();x.moveTo(0,-R*.8);x.lineTo(0,R*1.25);x.stroke()}x.restore()}x.globalAlpha=1}})()}
 /* 13 farba, 14 pismo, 11 prepinac */
 const ACC=[["","Predvolená"],["#0a84ff","Modrá"],["#30d158","Zelená"],["#ff9f0a","Oranžová"],["#bf5af2","Fialová"],["#ff453a","Červená"],["#40c8e0","Tyrkysová"],["#ff375f","Ružová"]];
 function accApply(){const h=document.documentElement;let c="";try{c=localStorage.getItem("pdacc")||""}catch(e){}h.style.removeProperty("--ac");h.style.removeProperty("--g")}
@@ -1336,7 +1683,7 @@ function fsRender(){let f="";try{f=localStorage.getItem("pdfs")||""}catch(e){}do
 document.querySelectorAll("#fsg button").forEach(b=>b.onclick=()=>{const f=b.dataset.f;LSset("pdfs",f);if(f)document.documentElement.dataset.fs=f;else delete document.documentElement.dataset.fs;fsRender()});
 function dcRender(){let d="1";try{d=localStorage.getItem("pddeco")||"1"}catch(e){}document.querySelectorAll("#dcg button").forEach(b=>b.classList.toggle("on",b.dataset.d==d))}
 document.querySelectorAll("#dcg button").forEach(b=>b.onclick=()=>{LSset("pddeco",b.dataset.d);dcRender();decoInit()});
-function uiNav(){const ui=document.documentElement.dataset.ui||"",hu=LG=="hu",N={d:["Level","Szint"],w:["Práca","Munka"],h:["Domov","Főoldal"],o:["Info","Infó"],s:["Nastavenia","Beállítás"]};document.querySelectorAll("#nav button").forEach(b=>{const sv=b.querySelector("svg");if(sv){if(!sv.dataset.o)sv.dataset.o=sv.innerHTML;const ic=NVI[ui]&&NVI[ui][b.dataset.t];sv.innerHTML=ic||sv.dataset.o;if(ui=="md"){sv.setAttribute("stroke-width","2");sv.setAttribute("stroke-linecap","butt");sv.setAttribute("stroke-linejoin","round")}else if(ui=="ios"){sv.setAttribute("stroke-width","1.7");sv.setAttribute("stroke-linecap","round");sv.setAttribute("stroke-linejoin","round")}else{sv.setAttribute("stroke-width","2");sv.setAttribute("stroke-linecap","round")}}let l=b.querySelector(".nlb");if(!l){l=document.createElement("span");l.className="nlb";l.setAttribute("data-nt","");b.appendChild(l)}const t=N[b.dataset.t];if(t)l.textContent=t[hu?1:0]})}
+function uiNav(){const ui=document.documentElement.dataset.ui||"",hu=LG=="hu",N={d:["Level","Szint"],w:["Práca","Munka"],h:["Domov","Főoldal"],o:NEO()?["Prehľad","Áttekintés"]:["Info","Infó"],s:["Nastavenia","Beállítás"]};document.querySelectorAll("#nav button").forEach(b=>{if(b.dataset.t=="o")b.setAttribute("aria-label",NEO()?(hu?"Áttekintés":"Prehľad"):"Informácie");const sv=b.querySelector("svg");if(sv){if(!sv.dataset.o)sv.dataset.o=sv.innerHTML;const ic=(NEO()&&NVN[b.dataset.t])||NVI[ui]&&NVI[ui][b.dataset.t];sv.innerHTML=ic||sv.dataset.o;if(ui=="md"){sv.setAttribute("stroke-width","2");sv.setAttribute("stroke-linecap","butt");sv.setAttribute("stroke-linejoin","round")}else if(ui=="ios"){sv.setAttribute("stroke-width","1.7");sv.setAttribute("stroke-linecap","round");sv.setAttribute("stroke-linejoin","round")}else{sv.setAttribute("stroke-width","2");sv.setAttribute("stroke-linecap","round")}}let l=b.querySelector(".nlb");if(!l){l=document.createElement("span");l.className="nlb";l.setAttribute("data-nt","");b.appendChild(l)}const t=N[b.dataset.t];if(t)l.textContent=t[hu?1:0]})}
 function iosRender(){const h=document.documentElement;uiNav();const hu=LG=="hu",now=new Date(),el=$("ioh"),f=$("iof"),hi=$("hi");
 if(hi){const MH=["január","február","március","április","május","június","július","augusztus","szeptember","október","november","december"],DH=["vasárnap","hétfő","kedd","szerda","csütörtök","péntek","szombat"];const ih=$("ihi");ih.textContent=hi.hidden?(hu?"Szia!":"Ahoj!"):hi.textContent;ih.dataset.d=hi.dataset.d=hu?now.getFullYear()+". "+MH[now.getMonth()]+" "+now.getDate()+"., "+DH[now.getDay()]:DAYS[now.getDay()]+" "+now.getDate()+". "+MON[now.getMonth()]}
 f.textContent=hu?"＋ Mai nap":"＋ Zapísať deň";
@@ -1351,15 +1698,18 @@ if(d&&d.s){const s=m(d.s),c=calc(d,t0),e=d.e?m(d.e):Math.max(c.E,s+60);big=d.s+"
 else if(ab!==undefined){cls="va";big=ABS[ab][1]+" "+(hu?["Szabadság","Orvos","Orvos+","Betegállomány"][ab]:ABS[ab][0]);sub=hu?"Ma nem dolgozol":"Dnes nepracuješ";pct=100;ring="✓"}
 else if(isOff(t0)){cls="off";big=holName(t0)||(hu?"Szabadnap":"Voľný deň");sub=hu?"Pihenj, megérdemled 😌":"Oddychuj, zaslúžiš si to 😌";pct=100;ring="😌"}
 else{big=hu?"Még nincs beírva":"Ešte nezapísané";sub=hu?"Koppints és írd be a mai napot":"Ťukni a zapíš dnešný deň";pct=0}
-const C=207;el.className=cls;el.innerHTML=`<div class="rg"><svg width="78" height="78" viewBox="0 0 78 78"><circle cx="39" cy="39" r="33" stroke="rgba(255,255,255,.25)" stroke-width="8" fill="none"/><circle cx="39" cy="39" r="33" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C-C*pct/100}"/></svg><div>${/^\D/.test(ring)&&ring.length<3?ring:pct+"%"}<small>${/^\D/.test(ring)&&ring.length<3?"":ring}</small></div></div><div class="tx"><small>${lab}</small><b>${big}</b><span>${sub}</span></div>`;el.hidden=false}
+if(NEO()){neoHero(d,t0,nm,ab,hu,lab,sub,cls,pct);return}const C=207;el.className=cls;el.innerHTML=`<div class="rg"><svg width="78" height="78" viewBox="0 0 78 78"><circle cx="39" cy="39" r="33" stroke="rgba(255,255,255,.25)" stroke-width="8" fill="none"/><circle cx="39" cy="39" r="33" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C-C*pct/100}"/></svg><div>${/^\D/.test(ring)&&ring.length<3?ring:pct+"%"}<small>${/^\D/.test(ring)&&ring.length<3?"":ring}</small></div></div><div class="tx"><small>${lab}</small><b>${big}</b><span>${sub}</span></div>`;el.hidden=false}
 function goToday(){const n=new Date();try{document.querySelector('#nav [data-t="h"]').click()}catch(e){}openDay(n.getFullYear(),n.getMonth(),n.getDate())}
 $("ioh").onclick=goToday;$("iof").onclick=goToday;
 try{if(localStorage.getItem("pdui"))localStorage.setItem("pdui","");localStorage.removeItem("pdacc")}catch(e){}
+function dsRender(){const v=document.documentElement.dataset.ds||"";document.querySelectorAll("#dsg button").forEach(b=>b.classList.toggle("on",b.dataset.d==v))}
+function setDs(v){const h=document.documentElement;if(v)h.dataset.ds=v;else delete h.dataset.ds;LSset("pdds",v||"");let t="";try{t=localStorage.getItem("pdth")||""}catch(e){}setTh(t);dsRender();try{neoLayout()}catch(e){}try{home()}catch(e){}try{prace()}catch(e){}try{render()}catch(e){}try{other()}catch(e){}try{decoInit()}catch(e){}try{const mt=document.querySelector('meta[name="theme-color"]');if(mt)mt.content=v=="neo"?"#07090d":"#07090d"}catch(e){}}
+document.querySelectorAll("#dsg button").forEach(b=>b.onclick=()=>setDs(b.dataset.d));
 function setUi(u){const h=document.documentElement;if(u)h.dataset.ui=u;else delete h.dataset.ui;LSset("pdui",u||"");let t="";try{t=localStorage.getItem("pdth")||""}catch(e){}setTh(t);document.querySelectorAll("#uig button").forEach(b=>b.classList.toggle("on",b.dataset.u==(u||"")));try{iosRender()}catch(e){}try{uiNav()}catch(e){}try{accApply();accRender()}catch(e){}try{decoInit()}catch(e){}try{bdgSoon()}catch(e){}}
 document.querySelectorAll("#uig button").forEach(b=>b.onclick=()=>setUi(b.dataset.u));
 document.querySelectorAll("#uig button").forEach(b=>b.classList.toggle("on",b.dataset.u==(document.documentElement.dataset.ui||"")));
 setInterval(()=>{try{iosRender()}catch(e){}},60000);
-function setTh(t){const h=document.documentElement,io=!!h.dataset.ui;h.dataset.lg=LG;if(t=="seasons"&&!io)seStart();else seStop();prStop();if(t=="starfield"&&!io)fxStart(t);else fxStop();mxStop();if(t&&!io)h.dataset.th=t;else delete h.dataset.th;try{LSset("pdth",t||"")}catch(e){}try{bdgSoon()}catch(e){}document.querySelectorAll(".thb").forEach(b=>b.classList.toggle("on",b.dataset.th==(t||"")))}
+function setTh(t){const h=document.documentElement,io=!!h.dataset.ui||h.dataset.ds=="neo";h.dataset.lg=LG;if(t=="seasons"&&!io)seStart();else seStop();prStop();if(t=="starfield"&&!io)fxStart(t);else fxStop();mxStop();if(t&&!io)h.dataset.th=t;else delete h.dataset.th;try{LSset("pdth",t||"")}catch(e){}try{bdgSoon()}catch(e){}document.querySelectorAll(".thb").forEach(b=>b.classList.toggle("on",b.dataset.th==(t||"")))}
 document.querySelectorAll(".thb").forEach(b=>b.onclick=()=>setTh(b.dataset.th));
 setTh((()=>{try{const t=localStorage.getItem("pdth")||"";return ["starfield","seasons","elektro"].includes(t)?t:""}catch(e){return ""}})());
 function xbUpd(){try{$("xb").hidden=localStorage.getItem("pdpend")!="1"}catch(e){}}
@@ -1382,5 +1732,6 @@ for(const p of P){p.t+=.04;p.ph+=.06;p.y+=p.vy;p.x+=Math.sin(p.t)*p.sw;p.rot+=p.
 if(se=="summer"){x.shadowColor="rgba(255,215,90,.95)";x.shadowBlur=10;x.fillStyle="rgba(255,228,110,"+(.35+.65*Math.abs(Math.sin(p.ph)))+")";x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill();x.shadowBlur=0}
 else{x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.font=p.sz+"px serif";if(se=="winter")x.fillStyle="rgba(255,255,255,.92)";x.fillText(p.g,0,0);x.restore()}}})()}catch(e){}}
 const wait=Math.max(0,(rm?500:se?2200:1500)-(window.performance?performance.now():0));setTimeout(()=>{sp.classList.add("out");setTimeout(()=>{sp.remove();try{langPick()}catch(e){}try{["pdbs","pdbc","pdpali","pdpacc","pdgame","pdwd","pdpon","pdgm","pdgm2","pdacc","pdui"].forEach(k=>localStorage.removeItem(k))}catch(e){}try{cfInit()}catch(e){}try{decoInit()}catch(e){}try{wnew()}catch(e){}setTimeout(()=>{try{lvTouch()}catch(e){}try{bdgSoon()}catch(e){}setTimeout(wrAuto,2600)},1500);try{wxInit()}catch(e){}},520)},wait)})();
+(function(){const nv=$("nav");if(nv&&!$("npl")){const b=document.createElement("button");b.id="npl";b.type="button";b.setAttribute("aria-label","Zapísať deň");b.innerHTML='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>';b.onclick=goToday;nv.insertBefore(b,nv.querySelector('[data-t="o"]'))}try{neoLayout()}catch(e){}try{if(NEO())home()}catch(e){}(function(){let seen=null;try{seen=localStorage.getItem("pdneo1")}catch(e){}if(seen||document.documentElement.dataset.fresh)return;LSset("pdneo1","1");function go(){if(document.querySelector("dialog[open]")||$("splash")||$("tutO")){setTimeout(go,900);return}const hu=LG=="hu",d=document.createElement("dialog");d.id="dNeo";d.setAttribute("data-nt","");let dc="1";try{dc=localStorage.getItem("pddeco")||"1"}catch(e){}d.innerHTML=`<div class="nnI"><i>✨</i></div><h2>${hu?"Megújult az app!":"Appka v novom šate!"}</h2><p>${hu?"A Munkanapló teljesen új, modern dizájnt kapott: élő óralap a mai műszakról, névnap- és időjárássáv, új Áttekintés fül a fizetéssel, statisztikákkal és szabadsággal, valamint gyors + gomb a nap rögzítéséhez. Minden adatod megmaradt.":"Pracovný denník dostal úplne nový moderný dizajn: živý ciferník dnešnej zmeny, pás s meninami a počasím, novú záložku Prehľad s výplatou, štatistikami a dovolenkou a rýchle tlačidlo + na zapísanie dňa. Všetky tvoje dáta ostali tak, ako boli."}</p><div class="nnS"><b>${hu?"❄️ Évszakos díszek":"❄️ Sezónne ozdoby"}</b><p>${hu?"Kis animációk a Kezdőlapon az évszak szerint: tavasszal szirmok, nyáron napsütés, ősszel levelek, decemberben hó. Csak díszítés, az adataidat nem befolyásolja. Később a Beállításokban is módosíthatod.":"Malé animácie na Domove podľa ročného obdobia: na jar lupienky, v lete slniečko, na jeseň lístie a v decembri sneh. Sú len na ozdobu, na tvoje údaje nemajú vplyv. Zmeniť to môžeš kedykoľvek v Nastaveniach."}</p><div class="lg" id="nnG"><button type="button" data-d="1">${hu?"Bekapcsolva":"Zapnuté"}</button><button type="button" data-d="0">${hu?"Kikapcsolva":"Vypnuté"}</button></div></div><button type="button" class="ok" id="nnOk" autofocus>${hu?"Értem, gyerünk!":"Rozumiem, poďme na to"}</button>`;document.body.appendChild(d);const R=()=>d.querySelectorAll("#nnG button").forEach(b=>b.classList.toggle("on",b.dataset.d==dc));R();d.querySelectorAll("#nnG button").forEach(b=>b.onclick=()=>{dc=b.dataset.d;LSset("pddeco",dc);R();try{dcRender()}catch(e){}try{decoInit()}catch(e){}});$("nnOk").onclick=()=>{d.close();setTimeout(()=>d.remove(),300)};d.addEventListener("cancel",e=>e.preventDefault());d.showModal()}setTimeout(go,2600)})();try{const a=wxRender,b=nameDay;wxRender=function(){a.apply(this,arguments);try{ntkR()}catch(e){}};nameDay=function(){b.apply(this,arguments);try{ntkR()}catch(e){}}}catch(e){}$("ntk").onclick=()=>{try{if(wxD)wxOpen()}catch(e){}}})();
 if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 </script></body></html>
