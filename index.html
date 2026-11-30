@@ -600,11 +600,11 @@ html[data-ds=neo] .c.v2{background:rgba(244,114,182,.32)!important}
 html[data-ds=neo] .c.v3{background:rgba(250,204,21,.28)!important}
 html[data-ds=neo] .c.v4{background:rgba(203,213,225,.12)!important}
 html[data-ds=neo] .c.v small{color:#fff!important}
-html[data-ds=neo] .c.t{background:#fff!important;color:#04121a!important}
-html[data-ds=neo] .c.t small,html[data-ds=neo] .c.t small *{color:#04121a!important}
+html[data-ds=neo] .c.t{box-shadow:inset 0 0 0 2.5px #fff,0 0 18px rgba(255,255,255,.28)!important;color:#fff!important}
+html[data-ds=neo] .c.t:not(.w):not(.o):not(.m):not(.v){background:rgba(255,255,255,.1)!important}
 html[data-ds=neo] .c.h{color:#ff6b6b}
 html[data-ds=neo] .c.cu::after{content:"";position:absolute;top:5px;right:5px;width:5px;height:5px;border-radius:50%;background:#cbd5e1}
-html[data-ds=neo] .c.t.cu::after{background:#04121a}
+
 html[data-ds=neo] .leg{font-size:10.5px!important;color:var(--mu);font-weight:600;justify-content:center}
 html[data-ds=neo] .leg i{width:8px!important;height:8px!important;margin-right:5px!important}
 /* zoznamy */
@@ -1559,14 +1559,15 @@ const CL=[["2.43",[["Odstránený Zoznam (skener textu)","A Lista (szövegszkenn
 ["4.14",[["Prezývka je odstránená z Nastavení","A becenév eltávolítva a Beállításokból"]]],
 ["4.15",[["Sezónne ozdoby: na jar padajú ružové lupienky, na jeseň farebné lístie","Évszakos díszek: tavasszal rózsaszín szirmok, ősszel színes levelek hullanak"]]],
 ["4.16",[["Jednorazové oznámenie o novom dizajne s možnosťou zapnúť alebo vypnúť sezónne ozdoby","Egyszeri értesítés az új dizájnról az évszakos díszek be- vagy kikapcsolásának lehetőségével"]]],
-["4.17",[["Neo: farby pod dňami v detaile dňa podľa legendy kalendára (odpracované, nadčas, dovolenka, lekár, lekár+, PN, poznámka)","Neo: a napok alatti színek a nap részleteinél a naptár jelmagyarázata szerint"]]]];
+["4.17",[["Neo: farby pod dňami v detaile dňa podľa legendy kalendára (odpracované, nadčas, dovolenka, lekár, lekár+, PN, poznámka)","Neo: a napok alatti színek a nap részleteinél a naptár jelmagyarázata szerint"]]],
+["4.18",[["Neo: dnešný deň v kalendári má biely rámik a zachová farbu podľa legendy","Neo: a mai nap a naptárban fehér keretet kap, és megtartja a jelmagyarázat szerinti színt"]]]];
 function wnew(){try{try{localStorage.setItem("pdseen",VER)}catch(e){}return;let sn=null;try{sn=localStorage.getItem("pdseen")}catch(e){}const sv=v=>{try{localStorage.setItem("pdseen",v)}catch(e){}};
 if($("lp")){sv(VER);return}if(sn==VER)return;const cv=v=>v.split(".").map(Number),gt=(a,b)=>{const x=cv(a),y=cv(b);return x[0]!=y[0]?x[0]>y[0]:x[1]>y[1]};
 let L=sn?CL.filter(c=>gt(c[0],sn)):CL.slice(-4);if(!L.length){sv(VER);return}const hu=LG=="hu",E=x=>String(x).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 $("dNwt").textContent=hu?"Újdonságok":"Čo je nové";$("dNwo").textContent=hu?"Rendben":"Rozumiem";
 $("dNwb").innerHTML=L.slice().reverse().map(c=>`<div style="margin:10px 0"><div style="font-size:12px;color:var(--mu);font-weight:700;letter-spacing:.04em">${hu?"VERZIÓ":"VERZIA"} ${c[0]}</div>${c[1].map(t=>`<div style="display:flex;gap:8px;margin-top:4px;font-size:15px;line-height:1.35"><span style="color:var(--g)">●</span><span>${E(t[hu?1:0])}</span></div>`).join("")}</div>`).join("");
 $("dNwo").onclick=()=>{sv(VER);$("dNw").close();try{bdgSoon()}catch(e){}};$("dNw").addEventListener("cancel",()=>sv(VER),{once:true});$("dNw").showModal()}catch(e){}}
-const VER="4.17",VERD="29. 11. 2026";
+const VER="4.18",VERD="29. 11. 2026";
 $("ver").textContent=(LG=="hu"?"Verzió ":"Verzia ")+VER+" · "+VERD;
 let mxI=null,mxC=null;
 function mxStop(){clearInterval(mxI);mxI=null;if(mxC){mxC.remove();mxC=null}}
