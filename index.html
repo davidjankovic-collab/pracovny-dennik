@@ -1132,8 +1132,8 @@ function closeSet(){$("settings").hidden=true;$("nav").hidden=false;$("work").hi
 const MN=["Január","Február","Marec","Apríl","Máj","Jún","Júl","August","September","Október","November","December"];
 let cm=new Date(new Date().getFullYear(),new Date().getMonth(),1);
 function bov(d,a,b){let t=0;for(const x of d.b||[]){const[p,q]=x.split("-").map(v=>m(v));t+=Math.max(0,Math.min(b,q)-Math.max(a,p))}return t}
-function calc(d,dt){let E=390+LIM*60,F;for(let n=0;n<6;n++){const v=390+LIM*60+bov(d,390,E);if(v==E)break;E=v}F=E+120;for(let n=0;n<6;n++){const v=E+120+bov(d,E,F);if(v==F)break;F=v}const r={net:0,ot:0,nt:0,reg:0,span:0,E,F};if(!d.s||!d.e||m(d.e)<=m(d.s))return r;const s=m(d.s),e=m(d.e);r.span=e-s;if(dt&&isOff(dt)){let t=e-s;for(const x of d.b){const[p,q]=x.split("-").map(v=>m(v));t-=Math.max(0,Math.min(e,q)-Math.max(s,p))}r.ot=Math.max(0,t);r.net=r.ot;return r}
-for(const[a,b,k]of[[0,390,"ot"],[390,E,"reg"],[E,1440,"ot"]]){const lo=Math.max(a,s),hi=Math.min(b,e);if(hi<=lo)continue;let t=hi-lo;for(const x of d.b){const[p,q]=x.split("-").map(v=>m(v));t-=Math.max(0,Math.min(hi,q)-Math.max(lo,p))}r[k]+=Math.max(0,t)}
+function calc(d,dt){let E=390+LIM*60,F;for(let n=0;n<6;n++){const v=390+LIM*60+bov(d,390,E);if(v==E)break;E=v}F=E+120;for(let n=0;n<6;n++){const v=E+120+bov(d,E,F);if(v==F)break;F=v}const r={net:0,ot:0,nt:0,reg:0,span:0,E,F};if(!d.s||!d.e||m(d.e)<=m(d.s))return r;const s=m(d.s),e=m(d.e);r.span=e-s;const X=(d.b||[]).map(x=>x.split("-").map(v=>m(v)));for(const i of d.a||[]){const a=(d.at||{})[i];if(a&&a.f&&a.t&&m(a.t)>m(a.f))X.push([m(a.f),m(a.t)])}X.sort((p,q)=>p[0]-q[0]);const U=[];for(const[p,q]of X){const l=U[U.length-1];if(l&&p<=l[1])l[1]=Math.max(l[1],q);else U.push([p,q])}const cut=(lo,hi)=>{let t=hi-lo;for(const[p,q]of U)t-=Math.max(0,Math.min(hi,q)-Math.max(lo,p));return Math.max(0,t)};if(dt&&isOff(dt)){r.ot=cut(s,e);r.net=r.ot;return r}
+for(const[a,b,k]of[[0,390,"ot"],[390,E,"reg"],[E,1440,"ot"]]){const lo=Math.max(a,s),hi=Math.min(b,e);if(hi<=lo)continue;r[k]+=cut(lo,hi)}
 r.net=r.nt+r.ot+r.reg;return r}
 const BG=[];
 const BGC={};
